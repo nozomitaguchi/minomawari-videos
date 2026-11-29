@@ -83,8 +83,8 @@
 
 | タイトル案 | 冒頭で見せるもの | 状態 |
 |---|---|---|
-| ストローの下は開いてるのに、水が落ちないのはなぜ？ | 透明なストローを持ち上げ、上をふさいだ指を離す瞬間を撮る。 [参考資料](https://interactivetextbooks.tudelft.nl/showthephysics/external/content/Liquids.html) | 候補 |
-| ハトの頭、歩いているのに止まる瞬間がある？ | 横から撮って、頭の位置に目印を重ねる。動く体と一瞬とどまる頭をスローで見る。 [参考資料](https://doi.org/10.1242/jeb.74.1.187) | 候補 |
+| ストローの下は開いてるのに、水が落ちないのはなぜ？ | 透明なストローを持ち上げ、上をふさいだ指を離す瞬間を撮る。 [参考資料](https://interactivetextbooks.tudelft.nl/showthephysics/external/content/Liquids.html) | 見送り（`straw` の記事と動画で「指でふさぐと落ちない」まで扱っている。2026-11-29） |
+| ハトの頭、歩いているのに止まる瞬間がある？ | 横から撮って、頭の位置に目印を重ねる。動く体と一瞬とどまる頭をスローで見る。 [参考資料](https://doi.org/10.1242/jeb.74.1.187) | 制作一覧へ追加（`pigeon-head-bob`） |
 | 透明な水から作ったのに、氷の真ん中はなぜ白い？ | 白くにごった氷と透き通った氷を、同じ模様の上に並べる。 [参考資料](https://engineering.purdue.edu/MSE/aboutus/gotmaterials/Other/yoder.html) | 候補 |
 | シャボン玉は、割れる前に黒く見えることがある？ | 同じ膜をアップで撮り、虹色から暗い部分が現れるまで追う。 [参考資料](https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html) | 候補 |
 | 透明な水でぬらしたのに、服の色が濃く見えるのはなぜ？ | 色つきの布を半分だけぬらして、乾いた側と並べる。 [参考資料](https://opg.optica.org/ao/abstract.cfm?uri=ao-27-7-1278) | 候補 |
