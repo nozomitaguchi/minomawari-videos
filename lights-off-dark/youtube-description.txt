@@ -1,0 +1,42 @@
+【タイトル案】
+電気を消すと、どうして部屋が暗くなるの？｜みのまわり図鑑 でんき
+
+【概要欄】
+夜、スイッチをパチッと切ると、部屋は一瞬でまっくら。さっきまで部屋じゅうにあった光は、どこへ行ったのでしょう？
+ものが見えるのは、あかりの光がものに当たってはね返り、目にとどくから。でも光は、壁や天井や家具に当たるたびに、少しずつ吸いこまれて、熱などに変わります。光は1秒で地球を7周半もする速さなので、新しい光が来なくなると、残っていた光は、まばたきよりずっと短いあいだに吸いこまれてしまいます。壁がぜんぶ鏡の部屋でも100万分の4秒、という計算や、窓を閉めても暗くなるわけを、親子で見られるようにアニメにしました。
+
+0:00 オープニング
+0:04 電気を消すと、まっくら。光はどこへ？
+0:26 どこへ行ったと思う？（予想）
+0:51 ものが見えるのは、光がはね返って目にとどくから
+1:26 光は、1秒で地球を7周半
+1:40 スイッチを切ると、新しい光が出てこない
+2:02 当たるたびに吸いこまれて、熱などに変わる
+2:25 鏡の部屋でも、100万分の4秒
+2:55 窓を閉めても、暗くなる
+3:08 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「でんきを けすと、どうして へやが くらく なるの？」）
+https://nozomitaguchi.github.io/everyday-trivia/i/lights/
+https://nozomitaguchi.github.io/everyday-trivia/t/lights-off-dark/
+
+▼ 出典
+・キヤノン サイエンスラボ・キッズ「色ってなに？」（ものは光をはね返して見える。緑の葉は緑色の光だけをはね返す）
+  https://global.canon/ja/technology/kids/mystery/m_04_01.html
+・キヤノン サイエンスラボ・キッズ「光の速度を測れ！」（光は1秒間に地球を7周半する速さ）
+  https://global.canon/ja/technology/kids/mystery/m_01_03.html
+・Christopher S. Baird「Why does my room get dark when I turn the lights off, even if my window is shut?」（ウエストテキサスA&M大学、2014年。光は外へもれるのではなく、すばやく吸収されて熱などに変わる。長さ5mの部屋の壁を97%はね返す鏡にしても、約200回の反射で0.2%しか残らず、100万分の4秒で起きる）
+  https://wtamu.edu/~cbaird/sq/2014/01/23/why-does-my-room-get-dark-when-i-turn-the-lights-off-even-if-my-window-is-shut/
+・Christopher S. Baird「How long does it take our eyes to fully adapt to darkness?」（ウエストテキサスA&M大学、2013年。目が暗さになれるまで）
+  https://www.wtamu.edu/~cbaird/sq/2013/08/09/how-long-does-it-take-our-eyes-to-fully-adapt-to-darkness/
+・UCSB Science Line（カリフォルニア大学サンタバーバラ校。黒いものは光を吸収して熱に変え、白いものははね返す）
+  https://scienceline.ucsb.edu/getkey.php?key=3873
+・パナソニック 照明設計資料（室内の壁・天井・床が光をはね返す割合の目安）
+  https://www2.panasonic.biz/jp/lighting/plam/manual/basic/lighting-requirements/
+
+※ 「100万分の4秒」は、壁がぜんぶ鏡の部屋（長さ5m）という、たとえの計算です。
+※ スイッチは大人がさわり、暗い中では歩きまわらないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #電気 #光 #雑学 #親子で学ぶ

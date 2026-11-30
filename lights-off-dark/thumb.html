@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>でんき：電気を消すと、どうして部屋が暗くなるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  const LITP = '0,0 1130,0 830,1080 0,1080', DARKP = '1130,0 1920,0 1920,1080 830,1080';
+  let o = DEFS + dimDef(1);
+  o += `<clipPath id="cl"><polygon points="${LITP}"/></clipPath><clipPath id="cr"><polygon points="${DARKP}"/></clipPath>`;
+  // ひだり：でんきが ついた へや ／ みぎ：けした へや（あかりは まんなかで はんぶんずつ）
+  const things = lit => roomFront(lit) + (lit ? '' : `<rect width="1920" height="1080" fill="${LO.dark}" opacity="0.3"/>`);
+  o += `<g clip-path="url(#cl)">${things(1)}</g><g clip-path="url(#cr)">${things(0)}</g>`;
+  o += `<line x1="1130" y1="0" x2="830" y2="1080" stroke="#fffaf0" stroke-width="14"/>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(560, `でんきを <tspan fill="${C.ochre}">けす</tspan>と`, 176);
+  o += T(790, `なぜ <tspan fill="#3a4c8a">まっくら</tspan>？`, 190);
+  o += `<g transform="translate(1640 1075) scale(1.1)">${brother(0.3, { pose: 'think', eyes: 'wide', mouth: 'o', look: [-3, -8] })}</g>`;
+  o += g(bubble(190, 150, '？', { size: 100, tail: 'left' }), { x: 1770, y: 470 });
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 300, y: 980 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
