@@ -87,7 +87,7 @@
 | ハトの頭、歩いているのに止まる瞬間がある？ | 横から撮って、頭の位置に目印を重ねる。動く体と一瞬とどまる頭をスローで見る。 [参考資料](https://doi.org/10.1242/jeb.74.1.187) | 制作一覧へ追加（`pigeon-head-bob`） |
 | 透明な水から作ったのに、氷の真ん中はなぜ白い？ | 白くにごった氷と透き通った氷を、同じ模様の上に並べる。 [参考資料](https://engineering.purdue.edu/MSE/aboutus/gotmaterials/Other/yoder.html) | 制作一覧へ追加（`ice-white`。元記事は既存の ice-white.md） |
 | シャボン玉は、割れる前に黒く見えることがある？ | 同じ膜をアップで撮り、虹色から暗い部分が現れるまで追う。 [参考資料](https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html) | 制作一覧へ追加（`bubble-colors`） |
-| 透明な水でぬらしたのに、服の色が濃く見えるのはなぜ？ | 色つきの布を半分だけぬらして、乾いた側と並べる。 [参考資料](https://opg.optica.org/ao/abstract.cfm?uri=ao-27-7-1278) | 候補 |
+| 透明な水でぬらしたのに、服の色が濃く見えるのはなぜ？ | 色つきの布を半分だけぬらして、乾いた側と並べる。 [参考資料](https://opg.optica.org/ao/abstract.cfm?uri=ao-27-7-1278) | 制作一覧へ追加（`wet-clothes-dark`） |
 | お風呂で歌うと、どうして声がよく響く？ | お風呂と布の多い部屋で、同じ手拍子の音がどれくらい残るか聞き比べる。 [参考資料](https://assets.ctfassets.net/pc40tpn1u6ef/file-14032/3ce1b65524797f49d2e2b76ac5f1c9c3/7991-Noise.pdf) | 候補 |
 
 ## 食卓・台所
