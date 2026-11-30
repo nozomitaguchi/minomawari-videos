@@ -1,0 +1,52 @@
+【タイトル案】
+冬にドアをさわると、どうしてバチッとなるの？｜みのまわり図鑑 せいでんき
+
+【概要欄】
+冬、ドアノブに手をのばすと、指が当たる前に「バチッ！」。夏や雨の日にはあまり起きないのに、どうして冬にドアをさわるとバチッとなるのでしょう？
+ものの中にはプラスとマイナスの電気のつぶが同じ数だけあってつりあっていること、2つのものがくっついてはなれるとマイナスのつぶ「電子」が引っこしして、つりあいがくずれること（これが静電気）、歩くたびにくつとゆかのあいだでそれが起きて体に電気がたまり、ゴムのくつ底と冬のかわいた空気ではにげにくいこと、金属のドアノブに近づくと、たまった電気がすきまの空気をとびこえて一気に流れること（とても小さなかみなり）、そして、バチッをふせぐ大人のくふうを、親子で見られるようにアニメにしました。
+
+0:00 オープニング
+0:04 冬、ドアノブでバチッ！
+0:30 どうしてだと思う？
+0:54 プラスとマイナスのつぶ
+1:24 歩くと、体に電気がたまる
+1:44 どうして冬に多いの？
+2:18 空気をとびこえる、小さなかみなり
+2:56 どれくらいの電気？ かぎの先でタッチ
+3:18 正解と、みてみよう
+（チャプターの時刻は仮です。ナレーションが入ったあとに計算しなおします）
+
+▼ もっとくわしく（みのまわり図鑑「せいでんき」）
+https://nozomitaguchi.github.io/everyday-trivia/i/static-electricity/
+https://nozomitaguchi.github.io/everyday-trivia/t/static-shock-door/
+
+▼ 出典
+・アメリカ議会図書館 Everyday Mysteries "How does static electricity work?"
+  https://www.loc.gov/everyday-mysteries/physics/item/how-does-static-electricity-work/
+・厚生労働省 職場のあんぜんサイト「静電気」
+  https://anzeninfo.mhlw.go.jp/yougo/yougo76_1.html
+・EOS/ESD Association "Fundamentals of Electrostatic Discharge, Part One"
+  https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/
+・McGill University Office for Science and Society "How can I stop getting static shocks?"
+  https://www.mcgill.ca/oss/article/environment-general-science/how-can-i-stop-getting-static-shocks
+・産業安全研究所 技術資料 RIIS-TN-71-2「静電靴の抵抗値とその測定法」
+・KEYENCE "Nature and Level of Static Electricity" ほか
+  https://www.keyence.co.uk/ss/products/static/static-electricity/basic/nature.jsp
+・群馬県産業技術センター「静電気とは」
+・埼玉県 危険物事故防止連絡会「静電気火災を防ぐために」
+  https://www.pref.saitama.lg.jp/documents/80304/10935_1.pdf
+・ノイズ研究所「静電気試験のポイントと対策のヒント」
+・総務省消防庁「セルフスタンドにおける安全な給油について」（消防の動き 2018年12月号）
+  https://www.fdma.go.jp/publication/ugoki/items/3012_34.pdf
+（出典の全体は、サイトの記事にあります）
+
+※ 動画では、カーペットを歩いて体に電子（マイナスのつぶ）がたまる例で描いています。体がプラスになるかマイナスになるかは、服やゆかの組み合わせで変わります。
+※ 「1500ボルト」「3万5000ボルト」は、EOS/ESD協会の表にある、カーペットの上を歩いたときの値です（しめった日＝相対湿度65〜90%、かわいた日＝10〜25%）。いつもこの数になるわけではありません。また、湿度が高くても静電気が生まれなくなるわけではありません。
+※ 「チクッと感じるのは3000ボルトくらいから」は、静電気安全指針をもとにしたキーエンスの表と、産業安全研究所の技術資料によります。体にたまる電圧は数千〜数万ボルトと高くても、流れる電気は1〜数ミリアンペアとごく小さく、命にかかわることはありません（群馬県 東毛産業技術センター）。
+※ つぶの数や動きは、見やすいように描いています。
+※ かぎの先で先にドアノブにさわるのは、大人がしてください。わざとバチッとさせる遊びはしないでください。
+※ 静電気の火花は、ガソリンの蒸気に火をつけることがあります。ガソリンスタンドでは、静電気除去シートにさわるのも給油も大人がして、子どもは車の中で待つか、機械からはなれてください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #静電気 #せいでんき #冬 #ドアノブ #電気 #雑学 #親子で学ぶ #なぜなに

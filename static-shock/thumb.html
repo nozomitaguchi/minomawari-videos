@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>せいでんき：冬にドアをさわると、どうしてバチッとなるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  NOW = { i: 1, t: 3 };
+  let o = DEFS + `<rect width="1920" height="1080" fill="${ST.wall}"/>`;
+  // ドア（右）と ドアノブ
+  o += `<rect x="1290" y="0" width="30" height="1080" fill="${ST.wood}"/><rect x="1320" y="0" width="600" height="1080" fill="${ST.door}"/>`;
+  o += `<rect x="1560" y="-40" width="420" height="380" rx="16" fill="none" stroke="${ST.doorDk}" stroke-width="12"/><rect x="1560" y="900" width="420" height="300" rx="16" fill="none" stroke="${ST.doorDk}" stroke-width="12"/>`;
+  o += knob(1520, 620, 135);
+  // おとうと と、のばした て（ゆびさきと ノブの あいだに ひばな）
+  const FX = 1196, FY = 620, AN = -14;
+  o += `<circle cx="${(FX + 1336) / 2}" cy="${FY}" r="150" fill="#fff3a8" opacity="0.6" filter="url(#glow)"/>`;
+  o += `<g transform="translate(${FX} ${FY}) rotate(${AN}) scale(-1 1)">${handL(0, 0, 0.62, { len: 1190 })}`;
+  o += [[70, -4], [200, 10], [520, -30], [760, 30], [1000, -20]].map(([x, y]) => sign(x * 0.62, y * 0.62, false, 24)).join('') + `</g>`;
+  o += `<g transform="translate(250 1078) scale(1.2)">${brother(1.3, { pose: 'stand', eyes: 'wide', mouth: 'o', look: [9, -6] })}</g>`;
+  o += burst((FX + 1336) / 2, FY, 210).replace(/<circle[^>]*filter="url\(#glow\)"\/>/, '') + spark(FX + 4, FY, 1338, FY, 12, 4);
+  // 題
+  const T = (x, y, inner, size) => `<text x="${x}" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="28" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(50, 170, `ドアノブで`, 170);
+  o += T(50, 390, `なぜ <tspan fill="#e09a00">バチッ</tspan>？`, 170);
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 900, y: 985 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
