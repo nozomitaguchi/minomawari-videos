@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>スーパーの たまご：スーパーの たまごを あたためたら、ひよこは うまれる？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  NOW = { i: 1, t: 0.3 };
+  let o = DEFS + `<linearGradient id="thbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#ffd9a0"/></linearGradient><rect width="1920" height="1080" fill="url(#thbg)"/>`;
+  // 右：あたためている パックの たまご と、ひよこ？
+  o += `<circle cx="1560" cy="600" r="420" fill="#fff" opacity="0.6" filter="url(#glow)"/>`;
+  o += warmWaves(1540, 650, 0.4, 1.6) + warmWaves(1670, 640, 1.1, 1.6) + warmWaves(1800, 650, 0.8, 1.6);
+  o += pack(1560, 830, 1.8);
+  o += `<ellipse cx="1620" cy="270" rx="180" ry="168" fill="#fff" stroke="${C.ochre}" stroke-width="12" stroke-dasharray="30 24"/>` + chick(1592, 384, 2.4, { t: 0.2 });
+  o += `<text x="1838" y="150" font-size="210" font-weight="900" fill="${C.red}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" dominant-baseline="middle">？</text>`;
+  o += `<g transform="translate(940 1180) scale(1.0)">${brother(0.3, { pose: 'point', eyes: 'wide', mouth: 'o', look: [8, -2] })}</g>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="30" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(250, `スーパーの <tspan fill="${EG.yolkD}">たまご</tspan>`, 152);
+  o += T(560, `<tspan fill="#d18a00">ひよこ</tspan> うまれる？`, 172);
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 330, y: 970 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>

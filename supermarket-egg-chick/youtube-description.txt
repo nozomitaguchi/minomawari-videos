@@ -1,0 +1,50 @@
+【タイトル案】
+スーパーの たまごを あたためたら、ひよこは うまれる？｜みのまわり図鑑 スーパーの たまご
+
+【概要欄】
+スーパーで買ってきた、たまご。ニワトリのたまごだから、温めたら、ひよこが生まれるのでしょうか？
+答えは「ほとんど生まれない」。めんどり（めすのニワトリ）は、おんどりがいなくても、1日にだいたい1個たまごを産みます。スーパーにならぶたまごは、めんどりだけの農場で産まれた、受精していない「無精卵」がほとんどです。ひよこになるたまごは、おんどりもいる別の農場で産まれ、ふ化場で21日間、およそ37度で温められます。たまごが体の中でできる順番、黄身の上の白い点「胚」の見分け方、白いひも「カラザ」のことも、親子で見られるようにアニメにしました。
+
+0:00 オープニング・スーパーのたまご
+0:25 温めたら、どうなる？（予想）
+0:49 めんどりは、おんどりがいなくても産む
+1:10 たまごができるまで・受精は入り口で
+1:42 スーパーのたまごと、ひよこになるたまご
+2:09 黄身の上の白い点「胚」とカラザ
+2:45 光を当てると、中が見える
+3:07 正解と、みてみよう
+（チャプターの時刻は仮です）
+
+▼ もっとくわしく（みのまわり図鑑「スーパーの たまごを あたためたら、ひよこは うまれる？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/egg-supermarket-chick/
+https://nozomitaguchi.github.io/everyday-trivia/i/egg/
+
+▼ 出典
+・農林水産省「新鮮なたまごを届けてくれるニワトリ」（aff 2024年4月号）
+  https://www.maff.go.jp/j/pr/aff/2404/spe1_03.html
+・農林水産省「疑問解消！ たまごのヒミツQ&A」（aff 2024年4月号）
+  https://www.maff.go.jp/j/pr/aff/2404/spe1_01.html
+・鶏卵公正取引協議会「鶏卵の表示に関する公正競争規約及び施行規則」
+  https://www.jfftc.org/kiyaku/pdf/c12_H_egg.pdf
+・ケンタッキー大学 Jacob J.「Avian Reproductive System — Female」
+  https://poultry.extension.org/articles/poultry-anatomy/avian-reproductive-female/
+・Australian Eggs「How does a rooster fertilize an egg?」
+  https://australianeggs.org.au/questions/how-does-a-rooster-fertilize-an-egg
+・アルバータ州農業省 Fasenko GM「Hatching Egg Breakout: Is it Fertile?」
+  https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/ba3468a2a8681f69872569d60073fde1/467a4357eef48d5d87256b9d005f8e68!OpenDocument
+・Pas Reform「Establishing true fertility in hatching eggs」
+  https://www.pasreform.com/en/knowledge/44/establishing-true-fertility-in-hatching-eggs
+・メリーランド大学 Extension「Hatching Eggs at Home」（FS-1114）
+  https://extension.umd.edu/resource/hatching-eggs-home-fs-1114
+（出典の全体は、サイトの記事にあります）
+
+※ スーパーのたまごが「ぜったいに」ひよこにならない、という意味ではありません。お店には「有精卵」と表示されたたまごもあります（めす20羽に対して、おす1羽以上の割合でいっしょに飼ったときだけ表示できます。全部が受精しているとはかぎりません）。
+※ めんどりは1日に約1個産みますが、産まない日もあり、1年間では300個ほどです。1個のたまごは、黄身が送り出されてから25〜26時間ほどでできあがります。
+※ 「お父さんのもと」は精子、「お母さんのもと」は黄身の上の胚（はい）のところのことです。受精は、卵管のいちばん最初の入り口で起きます。
+※ 黄身の上の白い点の見え方は、たまごごとにちがいます。形だけで、かならず見分けられるわけではありません。絵は、わかりやすく大きくかいています。
+※ 光を当てて中を見る場面は、ふ化させるたまごを温めはじめて10日ほどたったときのようすです。
+※ たまごを割るのは大人がしてください。生のたまごをさわったら手をあらいましょう。たまごは暑いところに置くとすぐに悪くなるので、温めてためすことはしないでください。ひよこが生まれるところは、本や動画、動物園などで見てください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #たまご #卵 #ひよこ #ニワトリ #無精卵 #雑学 #親子で学ぶ #なぜなに
