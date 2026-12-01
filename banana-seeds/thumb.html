@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>バナナ：バナナには たねが ないのに、つぎの バナナは どうやって そだつの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  NOW = { i: 1, t: 0.3 };
+  let o = DEFS + `<linearGradient id="thbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c2"/><stop offset="1" stop-color="#ffe08a"/></linearGradient><rect width="1920" height="1080" fill="url(#thbg)"/>`;
+  // 土と、親の かぶ・ねもとの こども
+  o += `<path d="M 560 1080 L 560 930 Q 900 880 1240 930 L 1240 1080 Z" fill="${BN.soil}"/><path d="M 560 930 Q 900 880 1240 930" fill="none" stroke="${BN.grassD}" stroke-width="22" stroke-linecap="round"/>`;
+  o += bplant(830, 912, 330, { t: 0.4, bunch: 1, ripe: 1 }) + bplant(1050, 916, 130, { t: 1.2, sword: 1, nLeaf: 3 });
+  // わぎり（まん中に 黒い つぶ）
+  o += `<circle cx="1580" cy="668" r="310" fill="#fff" opacity="0.7" filter="url(#glow)"/>` + slice(1580, 668, 270, { rot: 0.4 });
+  o += `<circle cx="1580" cy="668" r="120" fill="none" stroke="${C.red}" stroke-width="12" stroke-dasharray="26 18"/>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="30" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(170, `バナナには <tspan fill="#b3541e">たね</tspan>が ない？`, 150);
+  o += T(370, `つぎの バナナは <tspan fill="${BN.leafD}">どこから？</tspan>`, 124);
+  o += `<g transform="translate(270 1200) scale(1.05)">${sister(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [8, 0] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 1560, y: 1010 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
