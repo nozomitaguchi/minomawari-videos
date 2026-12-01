@@ -1,3 +1,4 @@
-# strawberry-seeds ナレーションの耳レビュー
+# strawberry-seeds ナレーションの耳レビュー（AI Studio の画面、台本を見せずに書き起こしてから照合）
 
-未レビュー（RuntimeError）。
+32行のうち、問題 0行。 OK
+- 12/1 20:2x AI Studio の画面で区間ごとに書き起こして照合。切れ目・読みまちがいなし。
