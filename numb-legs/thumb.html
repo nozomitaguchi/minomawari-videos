@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>しびれ：せいざを していると、どうして あしが しびれるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  const FY = 940, KX = 1550, S = 1.33;
+  let o = DEFS + `<rect width="1920" height="1080" fill="#fff3df"/>`;
+  o += `<circle cx="1400" cy="760" r="430" fill="${NB.zapLt}" opacity="0.85"/>`;
+  o += `<rect x="0" y="${FY}" width="1920" height="${1080 - FY}" fill="${NB.tatami}"/><rect x="0" y="${FY - 16}" width="1920" height="16" fill="#c9a876"/>`;
+  o += zabuton(KX + 20, FY + 4, 440);
+  const J = jointsAt(POSES.seiza, KX, FY - 20, S);
+  o += putKid(sideKid(0.3, POSES.seiza, { eyes: 'wide', mouth: 'o', look: [-5, 6] }), KX, FY - 20, S);
+  const fx = (J.A[0] + J.T[0]) / 2, fy = J.A[1];
+  [[-170, -110, -35], [-290, -10, -80], [-60, -210, -5], [-320, -190, -50], [-200, -300, -25]].forEach(([dx, dy, r]) => { o += zig(fx + dx, fy + dy, 1.7, r, NB.zap); });
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="30" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(160, `せいざで <tspan fill="${NB.zapDk}">あしが</tspan>`, 170);
+  o += T(370, `<tspan fill="${NB.zapDk}">しびれる</tspan>のは なぜ？`, 170);
+  o += `<g transform="translate(300 1075) scale(1.05)">${sister(0.3, { pose: 'shrug', eyes: 'wide', mouth: 'o', look: [8, 2] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 800, y: 1000 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
