@@ -1,0 +1,50 @@
+【タイトル案】
+冬にいなくなった蚊は、春になるとどこから来るの？｜みのまわり図鑑 ふゆの か
+
+【概要欄】
+夏にはあんなにいた蚊。冬になると見かけなくなるのに、春から夏になると、また出てきます。冬のあいだ、蚊はどうしているのでしょう？
+冬のこし方は蚊の種類でちがうこと、昼にさすヒトスジシマカは、秋に日が短くなると産まれる「すぐにはかえらない卵（休む卵）」のすがたで、水がたまる入れものの水ぎわの少し上で冬をこすこと、夜にさすアカイエカのなかまは、おとなのメスだけが、血をすわずに花のみつなどで体にあぶらをためて、縁の下やほら穴などにかくれて冬をこすこと、春の蚊は近くで冬をこしていたことを、親子で見られるようにアニメにしました。
+
+0:00 オープニング
+0:04 冬になると、蚊がいない
+0:26 冬のあいだ、どうしている？
+0:55 冬のこし方は、種類でちがう
+1:19 ヒトスジシマカの「休む卵」
+1:39 卵は、水ぎわの少し上に
+1:57 かわきにも寒さにも強い卵
+2:20 アカイエカは、メスがかくれて冬をこす
+2:56 春の蚊は、近くにいた
+3:15 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「か」）
+https://nozomitaguchi.github.io/everyday-trivia/i/mosquito/
+https://nozomitaguchi.github.io/everyday-trivia/t/mosquito-winter/
+
+▼ 出典
+・東京都健康安全研究センター 蚊対策講習会資料（武藤敦彦「蚊の生態 ―ヒトスジシマカの生態を中心に―」）
+  https://www.tmiph.metro.tokyo.lg.jp/files/kj_kankyo/mosq/mosq_kousyuukai/9a62cb847821a38e70da7827459362c9.pdf
+・千葉市保健所「蚊の生態と防除方法等」
+  https://www.city.chiba.jp/hokenfukushi/iryoeisei/hokenjo/kankyo/mosquito.html
+・奈良県「蚊の対策」
+  https://www.pref.nara.jp/secure/29843/KAtaisaku.pdf
+・森章夫・小田力・和田義人「長崎産ヒトスジシマカの卵休眠と越冬について」熱帯医学 23(2): 79–90, 1981
+  https://nagasaki-u.repo.nii.ac.jp/records/24928
+・ECDC（欧州疾病予防管理センター）Aedes albopictus – Factsheet for experts
+  https://www.ecdc.europa.eu/en/disease-vectors/facts/mosquito-factsheets/aedes-albopictus
+・Lacour G, et al.（2015）Seasonal Synchronization of Diapause Phases in Aedes albopictus. PLoS ONE 10(12): e0145311
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC4686165/
+・Sim C, Denlinger DL.（2009）Transcription profiling and regulation of fat metabolism genes in diapausing adults of the mosquito Culex pipiens. Physiological Genomics 39(3): 202–209
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC2789672/
+・Koenraadt CJM, et al.（2019）Effect of overwintering on survival and vector competence of the West Nile virus vector Culex pipiens. Parasites & Vectors 12: 147
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC6437999/
+
+※ 冬のこし方を確かめたのは、ヒトスジシマカ（卵）、アカイエカ（おとなのメス）、チカイエカ（冬も休まない）の3つです。蚊の種類によって、ちがいます。
+※ マイナス10℃の寒さを生きのびたのは、ヨーロッパのヒトスジシマカの「休む卵（休眠卵）」をしらべた研究の結果です。
+※ 卵が3月なかばから5月のおわりにかえったのは、長崎での研究の結果です。場所や年によって、ちがいます。
+※ アカイエカの、秋にオスがいなくなることや、花のみつなどで脂肪（あぶら）をためることは、アカイエカのなかま（Culex pipiens）の研究によります。
+※ 卵、ボウフラ、蚊、おなかのあぶらは、わかりやすくするために、とても大きくかいています。
+※ 水がたまる入れものを見るときは、大人といっしょに。入れものや卵にはさわらず、見るだけにしましょう。たまった水は、大人がすててください。縁の下やほら穴などには、入ったり、のぞきこんだりしないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #蚊 #冬ごし #ヒトスジシマカ #アカイエカ #生きもの #虫 #雑学 #親子で学ぶ #なぜなに
