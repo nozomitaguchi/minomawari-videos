@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ねぐせ：あさ おきると、どうして ねぐせが つくの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  NOW = { i: 1, t: 0.3 };
+  let o = DEFS + `<rect width="1920" height="1080" fill="${BH.wall}"/><rect y="900" width="1920" height="180" fill="${BH.wallD}"/>`;
+  o += `<circle cx="1500" cy="700" r="470" fill="#fff" opacity="0.55"/>`;
+  // ねぐせの ついた 子
+  o += g(bust(0.3, { k: 1, a: 36, eyes: 'wide', mouth: 'o', look: [8, -10] }), { x: 1480, y: 810, s: 2.4 });
+  o += big(1080, 690, 'ぴょん', 120, C.redUi, { r: -10, sw: 22 });
+  o += `<path d="M 1690 300 q 22 -30 44 0 M 1742 264 q 22 -30 44 0" fill="none" stroke="${C.redUi}" stroke-width="12" stroke-linecap="round"/>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="30" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(170, 'あさ、どうして', 160);
+  o += T(390, `<tspan fill="${C.redUi}">ねぐせ</tspan>が つくの？`, 170);
+  o += `<g transform="translate(300 1210) scale(1.05)">${sister(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [8, -6] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 800, y: 990 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
