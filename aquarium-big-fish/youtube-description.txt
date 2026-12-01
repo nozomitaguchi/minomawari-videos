@@ -1,0 +1,44 @@
+【タイトル案】
+すいぞくかんの おおきな さかなは、となりの ちいさな さかなを たべちゃわないの？｜みのまわり図鑑 すいぞくかん
+
+【概要欄】
+水族館の大きな水そう。サメのすぐそばを、小さな魚がすいすい泳いでいます。海のサメは魚を食べるのに、水そうの小さな魚は、どうして食べられないのでしょう？
+ひみつは、飼育係の人の工夫です。サメに決まってごはんをあげて食べたようすを記録すること（おなかがいっぱいのサメは、すばやい魚をわざわざ追いかけません）、1匹ずつ決まった場所でごはんをあげて食べた量を数えること、いっしょにくらす相手を種類と大きさでえらぶこと。それでも「ゼロにはならない」と水族館自身が書いていて、だから毎日、魚のようすを見ています。親子で見られるようにアニメにしました。
+
+0:00 オープニング・サメのそばを泳ぐ小さな魚
+0:30 どうして食べられないの？（予想）
+0:56 海のサメは、夜に群れを取りかこむ
+1:25 工夫①：サメをおなかいっぱいにする
+1:48 工夫②：1匹ずつ、決まった場所でごはん
+2:11 工夫③：いっしょにくらす相手をえらぶ
+2:40 それでもゼロではない。だから毎日見る
+2:57 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「すいぞくかんの おおきな さかなは、となりの ちいさな さかなを たべちゃわないの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/fish-aquarium-tankmates/
+https://nozomitaguchi.github.io/everyday-trivia/i/fish/
+
+▼ 出典
+・Aquarium of the Pacific「Sand Tiger Shark」
+  https://aquariumofpacific.org/onlinelearningcenter/species/sand_tiger_shark
+・新潟市水族館 マリンピア日本海「海の生き物なんでも相談室」回答集
+  https://www.marinepia.or.jp/midokoro/entry-4297.html
+・Two Oceans Aquarium（2021年9月1日）
+  https://aquarium.co.za/news/we-just-added-50-new-fish-to-the-save-our-seas-foundation-shark-exhibit-how-do-we-stop-the-sharks-f
+・National Aquarium「Predators and Prey Living in Harmony」（2026年2月9日）
+  https://aqua.org/stories/2026-02-09-predators-and-prey-living-in-harmony
+・Toronto Life「How Ripley's Aquarium keeps its sharks from eating anything they aren't supposed to」
+  https://torontolife.com/?p=311377
+・Mihalitsis & Bellwood（2017）PLoS ONE 12(9): e0184679
+  https://doi.org/10.1371/journal.pone.0184679
+（出典の全体は、サイトの記事にあります）
+
+※ シロワニが夜に、なかまと魚の群れを取りかこんで狩りをするのは、海（野生）での話です（Aquarium of the Pacific）。
+※ 「おなかがいっぱいのサメは追いかけない」は南アフリカのツー・オーシャンズ水族館、「決まった場所でごはんをもらう練習（ターゲット・トレーニング）」「専門にねらう生きものは、そのえものといっしょにしない」「弱った魚がまれに食べられることがある」「毎日ようすを見て、けがをした魚などは水そうから出す」はアメリカの国立水族館（National Aquarium）、「小さな魚にはサメからはなれたところでごはん」はカナダのリプリーズ水族館の例です。やり方は水族館ごとにちがいます。
+※ 「口に入らない大きさの魚は飲みこめない」は、えものを丸のみにするハタのなかまなどの実験によるものです（Mihalitsis & Bellwood 2017）。「くちの はば」は、口を横にいっぱいに広げたときの幅のことで、絵ではわかりやすくするために横から見た形でかいています。
+※ 絵の魚の色や形、えさの数、目じるしの形、あみやバケツは、わかりやすくするための絵です。
+※ 水族館では、水そうのガラスをたたかないでください。ごはん（えさ）の時間は、水族館の案内でたしかめてください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #水族館 #すいぞくかん #サメ #さかな #いきもの #雑学 #親子で学ぶ #なぜなに
