@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>いちご：いちごの つぶつぶ、ひとつぶ わったら なかには なにが あるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  NOW = { i: 1, t: 0.3 };
+  let o = DEFS + `<linearGradient id="thbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1ee"/><stop offset="1" stop-color="#ffd3cc"/></linearGradient><rect width="1920" height="1080" fill="url(#thbg)"/>`;
+  // いちご（つぶつぶ）
+  const BX = 1010, BY = 764, BS = 290;
+  o += `<ellipse cx="${BX}" cy="1046" rx="240" ry="26" fill="#000" opacity="0.1"/>` + g(berry(BS), { x: BX, y: BY });
+  // 1つぶを 大きく：わったら なかは？
+  const [hx, hy] = bSpots()[HK], AX = BX + hx * BS, AY = BY + hy * BS, ZX = 1590, ZY = 640, ZR = 250;
+  o += `<circle cx="${AX}" cy="${AY}" r="34" fill="none" stroke="${C.ochre}" stroke-width="8"/>` + zoomLines(AX + 30, AY, ZX, ZY, ZR, 1);
+  o += `<circle cx="${ZX}" cy="${ZY}" r="${ZR + 24}" fill="#fff" filter="url(#shadow)"/><circle cx="${ZX}" cy="${ZY}" r="${ZR}" fill="#fff8e6" stroke="${C.ochre}" stroke-width="8"/>`;
+  o += g(achBig(180), { x: ZX, y: ZY, r: 12 });
+  o += `<line x1="${ZX - 190}" y1="${ZY - 14}" x2="${ZX + 190}" y2="${ZY + 14}" stroke="${C.red}" stroke-width="10" stroke-dasharray="22 14" stroke-linecap="round"/>`;
+  o += text(ZX, ZY + 8, '？', { size: 230, w: 900, fill: '#fff', extra: `stroke="${SB.achD}" stroke-width="20" paint-order="stroke" stroke-linejoin="round"` });
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="30" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(170, `いちごの <tspan fill="${SB.achD}">つぶつぶ</tspan>`, 160);
+  o += T(370, `わったら <tspan fill="${SB.red}">なかは？</tspan>`, 150);
+  o += `<g transform="translate(300 1200) scale(1.05)">${sister(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [8, 0] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 1590, y: 1000 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
