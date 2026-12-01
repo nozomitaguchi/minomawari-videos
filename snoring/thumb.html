@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>いびき：寝ているとき、どうしていびきをかくの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  const FY = 860;
+  let o = DEFS + `<rect width="1920" height="1080" fill="${SN.night}"/>`;
+  o += `<path transform="translate(1700 190) scale(1.5)" d="M 20 -48 A 50 50 0 1 0 20 48 A 38 38 0 1 1 20 -48 Z" fill="${C.yellow}"/>` + [[1420, 120], [1540, 300], [1830, 360], [1300, 250], [1180, 90]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${5 + (i % 2) * 3}" fill="#fff" opacity="0.85"/>`).join('');
+  o += `<rect x="0" y="${FY + 40}" width="1920" height="${1080 - FY - 40}" fill="#39445c"/>`;
+  o += sleeper(0.3, 760, FY, { mode: 'back', s: 0.5, len: 1040, breath: 1, mouth: 1 });
+  o += waves(966, 590, -62, 0.2, { n: 3, r0: 44, dr: 44, w: 14 });
+  const B = (x, y, str, size, r) => { const w = tw(str, size, 900) / 2 + 70, h = size * 1.05, n = 18; let d = ''; for (let i = 0; i < n * 2; i++) { const a = i / (n * 2) * Math.PI * 2, rr = i % 2 ? 1 : 1.16; d += (i ? ' L ' : 'M ') + (Math.cos(a) * w * rr).toFixed(1) + ' ' + (Math.sin(a) * h * rr).toFixed(1); } return g(`<path d="${d} Z" fill="${SN.vibLt}" stroke="${SN.vibDk}" stroke-width="10" stroke-linejoin="round"/>` + ctext(0, 4, str, { size, w: 900, fill: SN.vibDk }), { x, y, r }); };
+  o += B(1570, 585, 'グーッ', 100, -6);
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="#fff" stroke="${SN.night2}" stroke-width="30" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(150, `ねると どうして`, 170);
+  o += T(350, `<tspan fill="#ffb45c">いびき</tspan>を かくの？`, 170);
+  o += `<g transform="translate(300 1078) scale(1.0)">${sister(0.3, { pose: 'shrug', eyes: 'wide', mouth: 'o', look: [8, 2] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 50, pad: 46 }), { x: 680, y: 1010 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
