@@ -1,0 +1,5 @@
+{
+  "_note": "YouTube の動画ID。tools/youtube_ids.py（Actions「YouTubeの動画IDと再生リストを記録」）が書く。手で直してもよい（id が残っていれば次の実行でも消えない）。",
+  "videos": {},
+  "unmatched": []
+}

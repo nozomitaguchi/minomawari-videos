@@ -7,6 +7,8 @@ import re
 import subprocess
 from pathlib import Path
 
+from related import insert_related
+
 REPOSITORY = "nozomitaguchi/minomawari-videos"
 CHANNEL_ID = "UCqZe9KhfVAEqn28cTl8hZmg"
 SCOPES = [
@@ -37,7 +39,8 @@ def video_metadata(slug):
     if not match:
         raise SystemExit("youtube-description.txt に【タイトル案】と【概要欄】が必要です。")
     title, description = (field.strip() for field in match.groups())
-    description = fit_description(description)
+    # おなじテーマの再生リストと公開ずみの回（playlists.json / youtube-ids.json）を出典の前に入れる
+    description = fit_description(insert_related(slug, description))
     if not title or not description or len(title) > 100 or len(description.encode()) > 5000:
         raise SystemExit("YouTube のタイトルまたは概要欄の長さを確認してください。")
     if any(ch in title or ch in description for ch in "<>"):

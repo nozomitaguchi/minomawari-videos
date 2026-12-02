@@ -1,0 +1,39 @@
+name: YouTubeの動画IDと再生リストを記録
+
+# 読み取りだけ。@minomawari-zukan の動画ID・公開状態と再生リストURLを
+# youtube-ids.json と playlists.json に書いて main に commit する。
+# 動画を公開したあとや、再生リストを作ったあとに Run workflow で動かす。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-ids
+  cancel-in-progress: false
+
+jobs:
+  record:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'google-api-python-client>=2,<3'
+      - name: Read video IDs and playlists
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: python tools/youtube_ids.py
+      - name: Check themes
+        run: python tools/related.py check | sed "s/^/- /" >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add youtube-ids.json playlists.json
+          git diff --cached --quiet || git commit -m "YouTubeの動画IDと再生リストを記録"
+          git pull --rebase && git push
