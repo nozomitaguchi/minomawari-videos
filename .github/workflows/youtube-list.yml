@@ -1,0 +1,27 @@
+name: YouTube の動画ID一覧を読み取る（読み取りのみ）
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-e8vd13]
+    paths: ['tools/youtube_list.py', '.github/workflows/youtube-list.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install 'google-api-python-client>=2,<3'
+      - name: List channel videos
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: python tools/youtube_list.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: youtube-ids
+          path: youtube-ids.tsv
