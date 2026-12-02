@@ -1,0 +1,35 @@
+{
+  "_note": "テーマごとの再生リスト。1本は1テーマ。name は YouTube の再生リスト名と同じにする（tools/youtube_ids.py が名前で探して url を入れる）。新しい動画は下書きのときに videos に足す。",
+  "themes": [
+    {
+      "key": "karada",
+      "name": "からだのふしぎ",
+      "url": "",
+      "videos": ["scab", "tummy-rumble", "eye-tears-blink", "cold", "nails-and-hair", "digestion", "baby-teeth", "mosquito-bite", "recorded-voice", "finger-wrinkles", "goosebumps", "sneeze", "poop-color", "cold-mucus-color", "hiccup", "heartbeat-running", "sweat", "navel", "itch", "numb-legs", "bed-hair", "motion-sickness", "snoring"]
+    },
+    {
+      "key": "sora",
+      "name": "そら・てんき・しぜん",
+      "url": "",
+      "videos": ["sora", "moon", "sky-cloud-white", "rain-snow", "rainbow", "thunder", "rain-ground-water", "wind", "snow-white", "star-twinkle", "moon-follows-car", "shadow", "sea-salty"]
+    },
+    {
+      "key": "ikimono",
+      "name": "いきもの・しょくぶつ",
+      "url": "",
+      "videos": ["pill-bug", "autumn-leaves", "winter-trees", "ant", "dandelion", "honeycomb", "cicada", "fish-gills", "bird-fly", "dog-panting", "supermarket-egg-chick", "aquarium-big-fish", "pigeon-babies", "snail-first-shell", "banana-seeds", "strawberry-seeds", "fish-thirsty", "mosquito-winter", "mikan-white-threads"]
+    },
+    {
+      "key": "ouchi",
+      "name": "おうちのふしぎ",
+      "url": "",
+      "videos": ["mirror", "futon-warmth", "toilet", "pencil", "faucet", "ice-melt", "soap-bubble", "soap", "lights-off-dark", "fridge", "washing-machine", "mochi-puff", "static-shock", "white-breath-steam"]
+    },
+    {
+      "key": "norimono",
+      "name": "のりもの・まちのしくみ",
+      "url": "",
+      "videos": ["shingou", "elevator", "power-lines", "escalator", "airplane", "train-wheel-curve"]
+    }
+  ]
+}

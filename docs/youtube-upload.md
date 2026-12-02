@@ -14,6 +14,15 @@
 - アップロードする場合は、その動画がYouTube Studioにまだ無いことを確認し、`upload-private` を選びます。子ども向け設定と[リアルな改変・合成コンテンツの申告](https://support.google.com/youtube/answer/14328491)をそれぞれ選択して実行します。タイトルと概要欄は、動画フォルダの `youtube-description.txt` から取得します。サムネイルの選択と公開はStudioで行います。
 - 同じIDの再送を防ぐため、送信直前に `youtube-upload/<動画ID>` タグを作ります。タグ作成後に失敗した場合は、Studioに動画が無いことを確認したうえで該当タグを削除して再実行します。Studioに動画がある場合はその動画を使ってください。
 
+## 概要欄の「おなじテーマの回」
+
+アップロードのとき、概要欄の出典の前に、その動画のテーマ（`playlists.json`）の再生リストと、同じテーマで**公開ずみ**の回を3本まで、チャンネルの動画一覧へのリンクを自動で入れます。動画IDと公開状態は `youtube-ids.json` から読みます。
+
+- [Actionsの「YouTubeの動画IDと再生リストを記録」](https://github.com/nozomitaguchi/minomawari-videos/actions/workflows/youtube-ids.yml) を **Run workflow** すると、チャンネルの動画（タイトルを `youtube-description.txt` と照らす）と再生リストを読み取って、両方のファイルに書いて commit します。YouTube 側は何も変えません。動画を公開したあと・再生リストを作ったあとに動かします。
+- 再生リストは YouTube Studio で、`playlists.json` の `name` と同じ名前で作ります。動画を再生リストに入れるのも Studio で行います。
+- タイトルが合わずに結びつかなかった動画は `youtube-ids.json` の `unmatched` に残ります。`videos` に `"<動画ID>": {"id": "...", "privacy": "public", "title": "..."}` の形で移せば、次から使われます。
+- 公開ずみの動画の概要欄は自動では変わりません。`python3 tools/related.py <動画ID>` で貼りつけ用のブロックが出るので、Studio で貼ります。
+
 ## 初回だけ行うGoogle連携
 
 1. [Google Cloud](https://console.cloud.google.com/) のプロジェクトで [YouTube Data API v3](https://console.cloud.google.com/apis/library/youtube.googleapis.com) を有効にします。
