@@ -1,0 +1,46 @@
+【タイトル案】
+人は、どうして何回もまばたきをするの？｜みのまわり図鑑 まばたき
+
+【概要欄】
+ぱちっ、ぱちっ。人は、起きているあいだ、気づかないうちに何回もまばたきをしています。大人は1分に15〜20回ほど、数秒に1回です。どうして、こんなに何回もするのでしょう？
+目の表面は、うすいなみだの膜でおおわれています。目を開けたままにしていると、この膜はだんだんうすくなり、ところどころ切れて、かわいた点ができます。まばたきをすると、まぶたが、なみだを目の表面にもう一度広げます。まぶたは、なみだをぬりなおすワイパーのようなもの。閉じるのは0.1秒くらいと速く、開けるのはゆっくりなこと、まばたきのあいだ目の前がまっ暗にならないのは脳のはたらきだと考えられていること、生まれたばかりの赤ちゃんは1分に2〜3回しかまばたきをしないことも、親子で見られるようにアニメにしました。
+
+0:00 オープニング・ぱちっ、ぱちっ。何回もまばたき
+0:33 どうして何回もするの？（予想）
+0:58 目の表面の、なみだの膜
+1:19 ぱちっ！ まぶたは、なみだのワイパー
+1:52 閉じるのは速く、開けるのはゆっくり
+2:17 まっ暗にならないのは、なぜ？
+2:47 赤ちゃんは、まばたきが少ない
+3:11 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「どうして なんかいも まばたきを するの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/eye-blink-why/
+
+▼ 出典
+・日本眼科医会 第11回記者懇談会 資料（川島素子、2018年）
+  https://www.gankaikai.or.jp/press/20180607_1.pdf
+・MSDマニュアル家庭版「眼の保護機能」
+  https://www.msdmanuals.com/ja-jp/home/20-眼の病気/眼の生物学/眼の保護機能
+・Willett ほか「The perceptual consequences and neurophysiology of eye blinks」Frontiers in Systems Neuroscience（2023年）
+  https://www.frontiersin.org/articles/10.3389/fnsys.2023.1242654
+・Thomas & Irwin「Voluntary eyeblinks disrupt iconic memory」Perception & Psychophysics（2006年）
+  https://www.ndsu.edu/fileadmin/lthomas/Thomas_Irwin_2006_.pdf
+・Nakano ほか「Synchronization of spontaneous eyeblinks while viewing video stories」Proceedings of the Royal Society B（2009年）
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC2817301/
+・大阪大学「Clarifying the role of eyeblinks and brain network activity levels」（2012年）
+  https://resou.osaka-u.ac.jp/en/research/2012/20121225_1
+・Lawrenson ほか「Tear-film lipid layer morphology and corneal sensation in the development of blinking in neonates and infants」Journal of Anatomy（2005年）
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC1571478/
+（出典の全体は、サイトの記事にあります）
+
+※ 「なみだの膜」は涙液層（るいえきそう）のことです。目を開けてから膜がこわれて「かわいた点」が出るまでの時間は、健康な目では10秒以上がふつうで、5秒以下はドライアイの目安の1つとされています（日本眼科医会の資料）。
+※ まぶたを閉じる動きは0.075〜0.1秒ほどで、開ける動きのおよそ2倍の速さです。下まぶたは上下にはほとんど動かず、鼻のほうへ3〜5mmほど横にすべります（Willett ほか、2023年）。動画では、動きをゆっくりにして、目のまわりもかんたんにして描いています。
+※ 「合わせておよそ1時間」は、まばたきが平均4秒に1回、1回が約0.25秒、1日16時間起きているとした、ある論文の見積もりです（Thomas & Irwin、2006年）。
+※ 脳は、まばたきが始まる0.05秒ほど前から、目から入る情報を受けとるはたらきを弱めています（まばたき抑制）。動画では、わかりやすいように、時間の差を大きくして描いています。
+※ 赤ちゃんのまばたきは、2005年のイギリスの研究で、生後0〜17週が平均1分に約2回でした。少ないわけは、完全にはわかっていません。数秒ごとにまばたきをする理由も、すべてがわかっているわけではありません（大阪大学のグループ、2012年）。
+※ 目にさわったり、指や物を目に近づけたりしないでください。まばたきをがまんして、目を開けたままにしつづけることもしないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #まばたき #目 #なみだ #からだのふしぎ #自由研究 #雑学 #親子で学ぶ #なぜなに
