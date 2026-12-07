@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>みみあか：耳の中には、どうして耳あかがたまるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS + `<rect width="1920" height="1080" fill="#ffe9c4"/><circle cx="1540" cy="760" r="470" fill="#fff6e3"/>`;
+  // 大きな 耳と、入り口の 耳あか
+  o += g(earFront(1), { x: 1540, y: 750, s: 1.55 });
+  o += `<circle cx="1576" cy="812" r="116" fill="none" stroke="${C.blueUi}" stroke-width="16" stroke-dasharray="34 22"/>`;
+  o += g(waxLump(0, 0, 40, EW.waxDry, EW.waxDryLn, 30), { x: 1300, y: 990 }) + g(flake(0, 0, 3, EW.waxDry, 40), { x: 1200, y: 1030 });
+  o += g(text(0, 0, '？', { size: 230, w: 900, fill: C.ochre }), { x: 1810, y: 560, r: 12 });
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="30" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(170, `<tspan fill="${EW.waxD}">みみあか</tspan>は`, 200);
+  o += T(420, `どうして たまるの？`, 158);
+  o += `<g transform="translate(760 1078) scale(1.2)">${brother(0.3, { pose: 'shrug', eyes: 'wide', mouth: 'o', look: [8, -2] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 50, pad: 46 }), { x: 300, y: 960 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>

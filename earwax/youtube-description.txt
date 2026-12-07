@@ -1,0 +1,48 @@
+【タイトル案】
+耳の中には、どうして耳あかがたまるの？｜みのまわり図鑑 みみあか
+
+【概要欄】
+おふろあがりに耳の入り口をのぞくと、耳あかが、ちょこんとついています。でも、おくのほうにはたまっていません。耳あかは、どうして入り口にたまるのでしょう？
+耳あかを作るところは、耳の穴の入り口に近い3分の1にしかありません。そこから出るあぶらに、はがれた古い皮ふやほこりがまざったものが、耳あかです。そして、耳の穴の皮ふは、鼓膜のまん中から外へ向かって、ベルトコンベアのようにゆっくり動いています。鼓膜につけたインクの点が外へ動いていく実験、つめがのびるのと同じくらいの速さ、ばいきんや虫から耳を守る役目、カサカサとベタベタのちがいまで、親子で見られるようにアニメにしました。
+
+0:00 オープニング・おふろあがりに耳をのぞくと
+0:30 耳あかは、どうして入り口にたまる？（予想）
+0:57 耳の穴の中（耳あかを作るのは入り口がわだけ）
+1:17 耳あかは、何でできている？
+1:33 鼓膜につけたインクの点が、外へ動く
+1:53 耳の皮ふはベルトコンベア（つめと同じ速さ）
+2:22 かわいて、ぽろっ。耳あかの役目
+2:42 カサカサと、ベタベタ
+3:06 正解と、みてみよう（耳そうじの注意）
+
+▼ もっとくわしく（みのまわり図鑑「みみの なかには、どうして みみあかが たまるの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/ear-earwax/
+
+▼ 出典
+・日本耳鼻咽喉科頭頸部外科学会「耳垢」（2022年）
+  https://www.jibika.or.jp/modules/disease_kids/index.php?content_id=2
+・M. Mozaffari ほか「Anatomy and Development of the Mammalian External Auditory Canal」Frontiers in Cell and Developmental Biology 8（2021年）
+  https://www.frontiersin.org/articles/10.3389/fcell.2020.617354/full
+・S. M. Frumm ほか「A hierarchy of proliferative and migratory keratinocytes maintains the tympanic membrane」Cell Stem Cell 28(2)（2020年）
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC8962966/
+・N. Prepageran ほか「The rate and pattern of otic epithelial migration: systematic review」The Journal of Laryngology & Otology 136(10)（2021年）
+  https://www.cambridge.org/core/product/7C3A88C73C6905D65EE87282CCD76B14
+・StatPearls「Cerumen Impaction Removal」（2023年）
+  https://www.ncbi.nlm.nih.gov/books/NBK448155/
+・ENT Health「Earwax (Cerumen Impaction)」（アメリカ耳鼻咽喉科・頭頸部外科学会財団、2018年）
+  https://www.enthealth.org/conditions/earwax-cerumen-impaction/
+・科学技術振興機構・長崎大学「ヒトの耳垢型がABCC11遺伝子の一塩基の変化で決定されることを発見」（2006年）
+  https://www.jst.go.jp/pr/info/info248/index.html
+・消費者庁「Vol.620 耳掃除中のけがに注意!」（2023年）
+  https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20230228/
+（出典の全体は、サイトの記事にあります）
+
+※ 耳の穴の長さ（約2.5センチ）は、大人の長さです。耳の穴の絵は、見やすいようにかんたんにして描いています。
+※ 耳あかを作るのは、あぶらを出す「皮脂腺」と、汗の腺のなかまの「耳垢腺（じこうせん）」です。耳あかの重さの約6割は、はがれた皮ふの細胞です（StatPearls）。
+※ 耳の穴の皮ふが動く速さは、それまでの研究をまとめると平均で1日に約0.14ミリ（1週間で約1ミリ）でした（Prepageran ほか）。
+※ 日本人の70〜80％はカサカサの耳あかです。どちらになるかは、ABCC11という遺伝子の1か所のちがいで決まります。カサカサでもベタベタでも、まったく問題はありません（日本耳鼻咽喉科頭頸部外科学会、科学技術振興機構・長崎大学）。
+※ 耳の穴に、ぼうや指を入れないでください。おくまでいじると、耳あかをおしこんで、耳の穴がふさがることがあります。耳そうじは、大人が、入り口の目で見えるところをそっとふくくらいにして、綿棒や耳かきは、小さな子の手がとどくところに置かないでください（日本耳鼻咽喉科頭頸部外科学会、消費者庁）。耳あかが気になるときは、耳鼻咽喉科でみてもらってください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #耳あか #みみ #耳そうじ #からだのふしぎ #自由研究 #雑学 #親子で学ぶ #なぜなに
