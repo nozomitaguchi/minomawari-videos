@@ -1,0 +1,47 @@
+【タイトル案】
+強くぶつけると、どうして青あざができるの？｜みのまわり図鑑 あおあざ
+
+【概要欄】
+すねをテーブルのかどにゴツン！ 血は出ていないのに、次の日、そこが青くなっています。ぶつけただけなのに、どうして青いあざができるのでしょう？
+強くぶつけると、皮ふの下の細い血管がプチッと切れて、もれた血が皮ふの下にたまります。皮ふは切れていないので、血は外に出ません。これが、あざです。血は赤いのに、皮ふが光を散らしたり吸ったりするので、皮ふごしには青っぽく見えます。そのあと、集まってきたおそうじの細胞「マクロファージ」が血を少しずつこわしていきます。血の赤い色のもとは、こわされると緑のもの、次に黄色いものに変わるので、あざも青から緑、黄色へと色を変えて、たいてい2週間くらいで消えていきます。歩くようになった子は、すねとひざにあざができやすいことも、親子で見られるようにアニメにしました。
+
+0:00 オープニング・すねをゴツン！
+0:28 どうして青くなる？（予想）
+0:54 皮ふの下で、細い血管がプチッ
+1:20 赤い血なのに、どうして青い？
+1:58 おそうじの細胞「マクロファージ」
+2:19 青 → 緑 → 黄色。色のバトン
+2:46 すねとひざに、できやすい
+3:01 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「つよく ぶつけると、どうして あおあざが できるの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/bruise-color/
+
+▼ 出典
+・MedlinePlus Medical Encyclopedia「Bruise」（アメリカ国立医学図書館、2025年）
+  https://medlineplus.gov/ency/article/007213.htm
+・MedlinePlus「Bruises」（アメリカ国立医学図書館、2025年）
+  https://medlineplus.gov/bruises.html
+・Cleveland Clinic「Bruises (Ecchymosis)」（2023年）
+  https://my.clevelandclinic.org/health/diseases/15235-bruises
+・A. Kienle ほか「Why do veins appear blue? A new look at an old question」Applied Optics 35(7)（1996年）
+  https://opg.optica.org/abstract.cfm?URI=ao-35-7-1151
+・StatPearls「Biochemistry, Biliverdin」（2023年）
+  https://www.statpearls.com/point-of-care/18284
+・N. E. I. Langlois ほか「Heme oxygenase-1 and heme oxygenase-2 expression in bruises」Forensic Sci Med Pathol 11(4)（2015年）
+  https://pubmed.ncbi.nlm.nih.gov/25772118/
+・N. F. Sugar ほか「Bruises in Infants and Toddlers: Those Who Don't Cruise Rarely Bruise」Arch Pediatr Adolesc Med 153（1999年）
+  https://www.thecapcenter.org/medical/pdf/toolkit/NonCruisersRarelyBruiseSugar1999.pdf
+（出典の全体は、サイトの記事にあります）
+
+※ 動画の「血の赤い色のもと」は、ヘモグロビンからはずれた「ヘム」のことです。「緑のもの」は「ビリベルジン」、「黄色いもの」は「ビリルビン」といいます（StatPearls）。
+※ 赤い血が皮ふごしに青っぽく見えるわけは、皮ふが光の色ごとに光を散らしたり吸ったりするしかた、血がもつ酸素の量、血管の太さと深さ、目と脳の色の感じ方で決まります（Kienle ほか、1996年）。皮ふの中や光の絵は、かんたんにして描いています。
+※ あざの色の変わり方や速さは、人やあざによってちがいます。色を見ても、何日目のあざかは、はっきりわかりません。肌の色によっては、紫、こげ茶、黒っぽく見えることもあります（Cleveland Clinic）。
+※ 「すねとひざ」は、アメリカで3歳未満の子ども973人を調べた研究です（Sugar ほか、1999年）。あざがあったのは、まだ歩かない子2.2％、伝い歩きの子17.8％、自分で歩く子51.9％。あざ466個のうち434個は、皮ふのすぐ下に骨があるところにありました。
+※ あざは、押したり、たたいたり、わざとぶつけたりしないでください。
+※ 冷やすときは、大人といっしょに。氷は清潔なタオルでつつみ、直接皮ふにつけないで、1時間に15分までにします（MedlinePlus）。
+※ ふつうのあざは、たいてい2週間くらいで消えます。ぶつけていないのにあざができる、ひどくはれて痛い・強く張った感じがする、2週間たっても消えない、といったときは、お医者さんにみてもらってください（MedlinePlus、Cleveland Clinic）。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #あおあざ #あざ #内出血 #からだのふしぎ #自由研究 #雑学 #親子で学ぶ #なぜなに
