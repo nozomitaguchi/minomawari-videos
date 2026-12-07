@@ -1,0 +1,46 @@
+【タイトル案】
+どうして大人になると、背がのびなくなるの？｜みのまわり図鑑 せの たかさ
+
+【概要欄】
+子どもは毎年ぐんぐん背がのびるのに、お父さんやお母さんは、去年と同じ高さのまま。どうして大人になると、背がのびなくなるのでしょう？（子どもから出た問いです）
+背の高さは、頭の骨・背骨・足の骨をたてに積みかさねた長さです。足の骨の両はしの近くには、うすくてやわらかい板（骨端線）があって、その中で小さなつぶ（細胞）がふえ、コインを積んだようにならびます。骨のまん中に近いほうから順にかたい骨に入れかわるので、骨は少しずつ長くなります。大人に近づくと、体の合図でつぶがふえるのをやめ、板はぜんぶ骨に入れかわって、なくなります。だから、もうのびません。子どもの手と大人の手のレントゲンの絵をくらべるところまで、親子で見られるようにアニメにしました。
+
+0:00 オープニング・子どもはのびるのに
+0:27 どうしてだと思う？（予想）
+0:54 背の高さは、骨のつみかさね
+1:14 骨のどこがのびる？
+1:35 やわらかい板の中をのぞく
+2:04 いちばん速くのびるのは、赤ちゃん
+2:22 大人に近づくと、板がなくなる
+2:51 手のレントゲンの絵でくらべる
+3:16 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「ほねの はしっこの やわらかい いたの ひみつ」）
+https://nozomitaguchi.github.io/everyday-trivia/t/height-growth-plate/
+▼ みのまわり図鑑「せが のびるって どういう こと？」
+https://nozomitaguchi.github.io/everyday-trivia/t/growing-taller/
+
+▼ 出典
+・Histology Guide「Epiphyseal plate」
+  https://histologyguide.com/slideview/MH-029b-bone/05-slide-1.html
+・OpenStax Anatomy and Physiology 6.4「Bone Formation and Development」
+  https://openstax.org/books/anatomy-and-physiology/pages/6-4-bone-formation-and-development
+・Smith, Specker, Korach「Recent experimental and clinical findings in the skeleton associated with loss of estrogen hormone or estrogen receptor activity」J Steroid Biochem Mol Biol（2010年）
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC4782142
+・こども家庭庁「令和5年乳幼児身体発育調査 結果の概要」
+  https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/b32105e4-fa26-42eb-97d0-2e5cbaef703a/25a6391e/20241225_policies_boshihoken_r5-nyuuyoujityousa_10.pdf
+・Radiopaedia「Radiographic atlas of skeletal development of the hand and wrist」
+  https://www.radiopaedia.org/articles/radiographic-atlas-of-skeletal-development-of-the-hand-and-wrist
+・日本小児内分泌学会「低身長」
+  https://jspe.umin.jp/public/teisinchou.html
+（出典の全体は、サイトの記事にあります）
+
+※ 動画の「やわらかい板」は、軟骨でできた「骨端線（こったんせん）」のことです。成長板ともいいます。軟骨がそのまま骨に「なる」のではなく、軟骨を足場にして、新しい骨と入れかわります。
+※ 「体の合図」はホルモンのことです。板がとじる合図の中心は「エストロゲン」というホルモンで、男の人の体の中でも作られています。
+※ 49センチ・74センチは、2023年の国の調査の、男の子のまん中（50パーセンタイル）の数字（生まれたとき49.4cm、1歳73.6cm）を丸めたものです。2歳までは、動画の絵のように寝かせてはかります。
+※ 骨・板の中・手のレントゲンの絵は、見やすいようにかんたんにして描いています。
+※ 背の高さは人それぞれで、家族から受けつぐ体質が大きく関わります。高いほどよい、というものではありません。「よく寝れば必ずのびる」「これを飲めばのびる」というものでもありません。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #身長 #背がのびる #骨 #骨端線 #からだのふしぎ #自由研究 #雑学 #親子で学ぶ #なぜなに
