@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>むしめがね：虫めがねでのぞくと、どうして大きく見えるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS;
+  o += `<rect width="1920" height="1080" fill="#eef7e6"/>`;
+  o += `<path d="M 760 1010 C 860 420 1500 160 2000 330 C 1960 760 1420 1120 760 1010 Z" fill="${M.leaf}"/><path d="M 780 1000 C 1080 740 1520 500 1990 336" fill="none" stroke="${M.leafD}" stroke-width="14" stroke-linecap="round"/>`;
+  const lx = 1440, ly = 570, R = 330;
+  o += g(ladybug(0.5, 0.2), { x: 1040, y: 850, r: 60 });
+  o += lensView('th', lx, ly, R, `<rect width="1920" height="1080" fill="#6fb76c"/><path d="M 900 760 C 1200 560 1500 440 1800 360" fill="none" stroke="${M.leafD}" stroke-width="30" stroke-linecap="round"/>` + g(ladybug(3.3, 0.2), { x: lx + 10, y: ly + 20, r: 60 }), { handle: 52 });
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(250, `<tspan fill="${C.blueUi}">虫めがね</tspan>で`, 190);
+  o += T(510, `なぜ <tspan fill="${M.bug}">大きい</tspan>？`, 190);
+  o += `<g transform="translate(330 1100) scale(0.95)">${brother(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [7, -4] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 760, y: 980 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
