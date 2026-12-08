@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>はなぢ：こどもは、どうしてよく鼻血が出るの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS + NBDEFS + `<rect width="1920" height="1080" fill="${NB.wall}"/><rect x="0" y="930" width="1920" height="150" fill="${NB.floor}"/><rect x="0" y="930" width="1920" height="10" fill="${NB.floorDk}"/>`;
+  // ルーペで 大きく した おとうとの かお（はなから ちが たらり）
+  const ZX = 1500, ZY = 716, ZR = 350;
+  o += `<rect x="-24" y="0" width="48" height="190" rx="24" fill="${C.ochre}" transform="translate(${ZX - 240} ${ZY + 240}) rotate(45)"/>`;
+  o += `<clipPath id="tz"><circle cx="${ZX}" cy="${ZY}" r="${ZR}"/></clipPath><g clip-path="url(#tz)"><rect x="${ZX - ZR}" y="${ZY - ZR}" width="${ZR * 2}" height="${ZR * 2}" fill="#fffaf0"/>` +
+    g(kidFace(0.3, { S: 3.6, bleed: 1, eyes: 'wide', mouth: 'o', look: [0, 7] }), { x: ZX, y: ZY + 10 }) + `</g>`;
+  o += `<circle cx="${ZX}" cy="${ZY}" r="${ZR}" fill="none" stroke="${C.blueUi}" stroke-width="26"/><path d="M ${ZX - 268} ${ZY - 160} A 312 312 0 0 1 ${ZX - 140} ${ZY - 280}" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity="0.85"/>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="28" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(150, `こどもは どうして`, 168);
+  o += T(356, `よく <tspan fill="${NB.blood}">はなぢ</tspan>が でるの？`, 150);
+  o += `<g transform="translate(330 1078) scale(1.02)">${sister(0.3, { pose: 'point', eyes: 'wide', mouth: 'o', look: [9, -2] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 50, pad: 46 }), { x: 800, y: 1010 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
