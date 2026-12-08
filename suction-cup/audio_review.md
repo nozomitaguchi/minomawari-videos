@@ -1,3 +1,3 @@
-# suction-cup ナレーションの耳レビュー
+# suction-cup ナレーションの耳レビュー（gemini-3.8-flash）
 
-未レビュー（RuntimeError）。
+33行のうち、問題 0行。 OK
