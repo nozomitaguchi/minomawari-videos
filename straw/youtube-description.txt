@@ -1,0 +1,48 @@
+【タイトル案】
+ストローで吸うと、どうしてジュースが上がってくるの？｜みのまわり図鑑 ストロー
+
+【概要欄】
+ストローでチューッと吸うと、ジュースが下から上がってきます。口がジュースを引っぱり上げているように感じますが、じつは、ジュースを上げているのは、コップの上の空気です。
+くちびるでストローをくわえて、舌を下げると、口の中が広がって、ストローの中の空気がへります。すると、ストローの中から押す力より、まわりの空気がジュースの面を押す力のほうが強くなって、ジュースがストローの中へ押しこまれます。だから、ふたでぴったりふさいだびんや、横に穴のあいたストローでは、うまく飲めません。ストローの上を指でふさぐと水が落ちてこないのも、空気が下から押しているから。空気が押す力には限りがあって、水が上がるのは10メートルくらいまで、ということも、親子で見られるようにアニメにしました。
+
+0:00 オープニング・チューッと吸うと、ジュースが上がる
+0:29 どうして上がってくる？（予想）
+0:57 口の中を、のぞいてみよう
+1:12 ジュースを押しているのは、外の空気
+1:38 空気には、重さがある
+1:58 ふたをしたびんでは、ほとんど上がらない
+2:18 穴のあいたストロー
+2:31 指でふさぐと、水が落ちない
+2:52 水が上がるのは、10メートルくらいまで
+3:13 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「ストローで すうと、どうして ジュースが あがって くるの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/straw-drinking/
+
+▼ 出典
+・H. M. Clark, N. Shelton「Negative Pressure and Muscle Activity During Discrete Sips from High Resistance Straws」Int J Orofacial Myology 39(1)（2013年）
+  https://www.mdpi.com/2694-2526/39/1/4/html
+・University of Guelph, Department of Physics「AMASE: How Do Straws Work?」（2020年）
+  https://www.physics.uoguelph.ca/news/2020/04/amase-how-do-straws-work
+・上羽貴大「空気パワーは分子のパワー」大阪市立科学館 月刊うちゅう 2023年6月号
+・上羽貴大「サイエンスショー『空気パワー』実施報告」大阪市立科学館研究報告 34（2024年）
+・JAXA 宇宙教育センター「大気圧を感じよう」実験2の補足
+・気象庁 仙台管区気象台「気圧」（子ども向け）
+・気象庁 青森地方気象台「あおぞら彩時記」2021年第5号 気圧の観測
+・B. Basca, T. Grotzer「Causal Patterns in Air Pressure」Project Zero, Harvard Graduate School of Education（2003年）
+  https://pz.harvard.edu/sites/default/files/AirPressureModule.pdf
+・University of Illinois Physics Van「Experiments on Air Pressure」（2007年）
+  https://van.physics.illinois.edu/ask/listing/2260
+・Scientific American「A Really Long Straw」（Science Buddies）
+  https://www.scientificamerican.com/article/a-really-long-straw/
+（出典の全体は、サイトの記事にあります）
+
+※ 口の中の絵は、かんたんにして描いています。「舌を下げて口の中を広げる」は、飲みこむときのしくみを調べた研究での説明です。
+※ 空気が押す力は、地上で、1センチ四方に約1キロのおもりをのせたくらいです（大阪市立科学館、JAXA の教材）。動画の「1センチの四角」は、大きく描いています。
+※ ふたをしたびんは、ゴムのせんにストローを通して、びんの口をぴったりふさいだものです。少しは飲めることもありますが、外から空気が入れないので、ほとんど上がってきません（ハーバード大学 プロジェクト・ゼロの教材）。
+※ 「10メートルくらいまで」は、ストローの上の空気をぜんぶぬいて真空にできたとしたときの高さです（1気圧は、水深10メートルの水圧と同じくらい）。人がふつうに吸えるのは、それよりずっと低いところまでです。長いストローの絵の、人の大きさは、めやすです。
+※ ためすときは、水で、コップの上で。ストローをくわえたまま、歩いたり走ったりしないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #ストロー #空気 #大気圧 #気圧 #おうちのふしぎ #自由研究 #雑学 #親子で学ぶ #なぜなに

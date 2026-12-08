@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ストロー：ストローで吸うと、どうしてジュースが上がってくるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS;
+  o += `<linearGradient id="thbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0f7"/><stop offset="1" stop-color="#f1f9fe"/></linearGradient><rect width="1920" height="1080" fill="url(#thbg)"/>`;
+  o += `<circle cx="1560" cy="620" r="470" fill="#fff" opacity="0.6"/>`;
+  // コップと ストロー（ジュースが のぼって いく）
+  const CX = 1560, CY = 1010, CW = 440, CHH = 500, lv = 0.6, surfY = CY - CHH * lv;
+  o += cupBack(CX, CY, CW, CHH, lv);
+  o += strawTube([[1610, 975], [1470, 170]], { w: 46, fill: 560 });
+  o += cupFront(CX, CY, CW, CHH);
+  // くうきが おす やじるし と、のぼる やじるし
+  o += parrow(1700, surfY - 16, 170, { w: 32 });
+  o += `<path d="M 1380 520 V 300 M 1326 356 L 1380 296 L 1434 356" fill="none" stroke="${ST.juiceD}" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>`;
+  o += `<g transform="translate(1050 1130) scale(1.02)">${sister(0.3, { pose: 'point', eyes: 'wide', mouth: 'o', look: [7, -3] })}</g>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(250, `<tspan fill="${ST.air}">ストロー</tspan>で`, 200);
+  o += T(510, `なぜ <tspan fill="${ST.juiceD}">上がる</tspan>？`, 200);
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 300, y: 980 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
