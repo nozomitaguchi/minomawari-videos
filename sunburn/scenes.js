@@ -626,7 +626,7 @@ SCENES.push({
       const u0 = cue(0) + 1.9;
       [[430, 250, 850, 612], [470, 232, 1090, 612], [500, 220, 1330, 612]].forEach(([x1, y1, x2, y2], i) => { a += uvRay(x1, y1, x2, y2, { k: eo(prog(t, u0 + i * 0.35, 1.0)), w: 10, amp: 15, seg: 34 }); });
       a += tag(760, 500, 420, 520, 'しがいせん', prog(t, u0 + 1.2, 0.4), { size: 50, col: HY.uvDk });
-      a += lab(420, 606, 'めには 見えない', prog(t, u0 + 1.8, 0.4), { size: 36, col: HY.uvDk });
+      a += lab(420, 606, 'めには みえない', prog(t, u0 + 1.8, 0.4), { size: 36, col: HY.uvDk });
       a += lab(1560, 560, 'ひふ', prog(t, 0.9, 0.4), { size: 40, col: '#a8683a' });
       out += g(a, { o: aO });
     }
@@ -720,7 +720,7 @@ SCENES.push({
     out += tag(...cam.P(1000, 120), 1560, 100, 'ほそい うで', prog(t, cue(0) + 1.4, 0.4), { size: 50, col: '#8a5a2a' });
     out += tag(...cam.P(770, 268), 300, 790, 'いろの さいぼう', prog(t, 0.6, 0.4), { size: 42, col: '#8a5a2a' });
     const l1 = prog(t, cue(1) + 1.0, 0.4);
-    out += g(`<rect x="-330" y="-46" width="660" height="92" rx="46" fill="#fff" stroke="${HY.melDk}" stroke-width="4"/>` + pouch(-270, 0, 1.5) + text(-226, 2, 'ふくろに 入れて わたす', { size: 44, w: 900, anchor: 'start', fill: HY.melDk }), { x: 960, y: 100, o: l1, s: lerp(0.9, 1, eo(l1)) });
+    out += g(`<rect x="-330" y="-46" width="660" height="92" rx="46" fill="#fff" stroke="${HY.melDk}" stroke-width="4"/>` + pouch(-270, 0, 1.5) + text(-226, 2, 'ふくろに いれて わたす', { size: 44, w: 900, anchor: 'start', fill: HY.melDk }), { x: 960, y: 100, o: l1, s: lerp(0.9, 1, eo(l1)) });
     out += tag(...cam.P(700, 96), 300, 250, 'となりの さいぼう', prog(t, cue(1) + 5.2, 0.4), { size: 42, col: '#a8683a' });
     return out + topBadge();
   },
@@ -772,7 +772,7 @@ SCENES.push({
     if (eO > 0) {
       const tn = eo(prog(t, T3 + 1.0, 2.2));
       out += g(clipCard('cpa', 760, 230, g(armFig({ tan: tn, lift: 1, id: 'amc' }), { x: 30, y: 0, s: 0.72 }), { fill: '#fffdf6' }), { x: 960, y: 170, o: eO, s: lerp(0.94, 1, eo(eO)) });
-      out += lab(960, 340, 'メラニンが ふえる → はだが くろっぽく 見える', prog(t, T3 + 2.2, 0.4), { size: 46, col: HY.melDk });
+      out += lab(960, 340, 'メラニンが ふえる → はだが くろっぽく みえる', prog(t, T3 + 2.2, 0.4), { size: 46, col: HY.melDk });
     }
     return out + topBadge();
   },
@@ -887,8 +887,8 @@ SCENES.push({
       const items = [
         [okIcon(), 'なつの おわりに、Tシャツの そでを すこし めくる', C.ink, cue(1)],
         [okIcon(), 'そでの なかと そとの、うでの いろを くらべる', C.ink, cue(1) + 4.6],
-        [okIcon(), 'くつしたの あとも 見て みよう', C.ink, cue(2)],
-        [warnIcon(0.5), 'おひさまは、ぜったいに ちょくせつ 見ない', C.red, cue(3)],
+        [okIcon(), 'くつしたの あとも みて みよう', C.ink, cue(2)],
+        [warnIcon(0.5), 'おひさまは、ぜったいに ちょくせつ みない', C.red, cue(3)],
         [warnIcon(0.5), 'ひやけを ためす ために、ひなたに ながく いない', C.red, cue(4)],
       ];
       items.forEach(([icn, s, col, st], i) => { b += pop(icn + text(64, 2, s, { size: fit(s, 1080, 44, 900), w: 900, anchor: 'start', fill: col }), t, st, 124, 320 + i * 100); });
@@ -918,7 +918,7 @@ SCENES.push({
       if (p3 > 0) {
         let q = g(sunRays(0, 0, 78, t, { w: 14 }), { x: 0, y: -50 });
         q += g(cross(0, 0, 1.7), { x: 0, y: -50, o: prog(t, cue(3) + 1.0, 0.25), s: lerp(1.4, 1, eo(prog(t, cue(3) + 1.0, 0.3))) });
-        q += cap('ちょくせつ 見ない', C.red);
+        q += cap('ちょくせつ みない', C.red);
         p += g(q, { o: p3 });
       }
       // ⑤ ひなたに ながく いない
