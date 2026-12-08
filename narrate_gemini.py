@@ -161,6 +161,31 @@ def listen(key, slugs):
             Path(slug, "audio_review.md").write_text(f"# {slug} ナレーションの耳レビュー\n\n未レビュー（{type(error).__name__}）。\n")
 
 
+DRIFT_NOTE = "声が途中で変わったので作り直し"
+DRIFT_RETRIES = 2
+
+
+def drifted(slugs):
+    """声が途中で変わった動画を {slug: 行番号} で返す。調べられないときは空（止めない）。"""
+    sys.path.insert(0, "tools")
+    found = {}
+    try:
+        import voice_drift
+        for slug in slugs:
+            value, line = voice_drift.score(slug)
+            print(f"声の途中変化: {slug} {value:.2f}（しきい値 {voice_drift.THRESHOLD}）")
+            if value > voice_drift.THRESHOLD:
+                found[slug] = line
+    except Exception as error:
+        print(f"声の途中変化を調べられませんでした（{type(error).__name__}: {str(error)[:120]}）。先へ進みます。")
+    return found
+
+
+def drift_retries(slug):
+    log = git("log", "--format=%s", "--", str(VIDEOS))
+    return sum(1 for subject in log.splitlines() if DRIFT_NOTE in subject and slug in subject)
+
+
 def main():
     waiting = [slug for slug, status in statuses(VIDEOS.read_text()).items() if status == WAITING]
     # NARRATE_FIRST=<動画ID> で、その動画を先に作る（手動実行の「先に作る動画ID」）。
@@ -196,6 +221,7 @@ def main():
         try:
             split(wav, slugs, len(lines))
             incoming = None
+            drift = drifted(slugs)
             listen(key, slugs)
         except SplitMismatch as error:
             # 音声は捨てずに incoming/ に置き、仕上げ（Claude）で切れ目を確かめて切る。
@@ -203,14 +229,32 @@ def main():
             git("reset", "--hard", claim_commit)
             git("clean", "-fdq", "--", *[f"{slug}/lines" for slug in slugs])
             incoming = Path("incoming", "__".join(slugs) + ".wav")
+            drift = {}
         git("fetch", "origin", "main")
         git("merge", "--ff-only", "origin/main")
         if VOICES.read_text() != voices_source:
             raise RuntimeError("作業中に声のローテーションが更新されました")
-        change_status(slugs, claimed, READY)
+        # 声が途中で変わった動画は、その動画だけナレーション待ちに戻して次の回で作り直す。
+        # 作り直しは1本につき DRIFT_RETRIES 回まで。それでも変わるときは仕上げに回し、耳レビューに問題として残す。
+        redo = [slug for slug in drift if drift_retries(slug) < DRIFT_RETRIES]
+        for slug in drift:
+            if slug in redo:
+                continue
+            review = Path(slug, "audio_review.md")
+            text = review.read_text() if review.exists() else f"# {slug} ナレーションの耳レビュー\n\n"
+            text = re.sub(r"問題 (\d+)行。[^\n]*", lambda m: f"問題 {int(m[1]) + 1}行。", text, count=1)
+            review.write_text(text + f"- 声が{drift[slug]}行目あたりから変わる（作り直し{DRIFT_RETRIES}回でも直らなかった）。\n")
+        done = [slug for slug in slugs if slug not in redo]
+        if redo:
+            change_status(redo, claimed, WAITING)
+        if done:
+            change_status(done, claimed, READY)
         VOICES.write_text(LAST_VOICE.sub(f"最後に使った声: {voice}", voices_source, count=1))
         paths = [str(VIDEOS), str(VOICES)]
-        for slug in slugs:
+        if redo:
+            names = ", ".join(done) or "（なし）"
+            names += f"（{DRIFT_NOTE}: " + ", ".join(f"{s} {drift[s]}行目から" for s in redo) + "）"
+        for slug in done:
             voice_file = Path(slug, "voice.txt")
             voice_file.write_text(voice + "\n")
             paths.append(str(voice_file))
