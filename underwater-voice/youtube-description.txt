@@ -1,0 +1,50 @@
+【タイトル案】
+水の中では、どうしてお話できないの？｜みのまわり図鑑 みずの なかの こえ
+
+【概要欄】
+プールでもぐって、水の中で友だちに「おーい」。でも、口からぶくぶくとあわが出るだけで、ことばはほとんど伝わりません。声は、どこへ行ってしまったのでしょう？
+声は、肺から出てくる空気が、のどの「声帯」をふるわせて出す音です。水の中で声を出すと、その空気はあわになってにげていきます。そして、声のふるえは口の中の「空気」で生まれるので、まわりの「水」へ移らなければなりません。ところが、空気と水のさかいめでは、音はほとんどはね返ってしまい、通りぬけるのは1000のうち1くらいだけ。水は空気よりずっと重くて、おしにくい相手だからです。水が音を伝えないわけではありません。水の中の音は、空気の中より4倍以上も速く進み、もぐっているダイバーにも船のエンジンの音は聞こえます。だからダイバーは、手の合図で伝え合います。親子で見られるようにアニメにしました。
+
+0:00 オープニング・水の中で「おーい」
+0:28 どうしてお話できない？（予想）
+0:57 声は、空気でつくる
+1:18 水の中では、空気があわになる
+1:32 空気と水のさかいめで、はね返る
+2:16 でも、水は音を速く伝える
+2:57 耳も聞こえにくい・ダイバーは手で話す
+3:16 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「みずの なかでは、どうして おはなし できないの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/voice-underwater/
+
+▼ 出典
+・NIDCD「How Does the Human Body Produce Voice and Speech?」（アメリカ国立聴覚・伝達障害研究所）
+  https://www.nidcd.nih.gov/news/multimedia/how-does-human-body-produce-voice-and-speech-text-version
+・The Voice Foundation「Understanding Voice Production」
+  https://voicefoundation.org/health-science/voice-disorders/anatomy-physiology-of-voice-production/understanding-voice-production/
+・R. L. Sergeant「Voice Communication Problems in Spacecraft and Underwater Operations」（1968年）
+  https://apps.dtic.mil/sti/pdfs/AD0642825.pdf
+・C. S. Baird「How does sound going slower in water make it hard to talk to someone underwater?」（ウェスト・テキサスA&M大学、2013年）
+  https://wtamu.edu/~cbaird/sq/2013/11/12/how-does-sound-going-slower-in-water-make-it-hard-to-talk-to-someone-underwater/
+・Physics World「How to eavesdrop on underwater conversations」（2018年）
+  https://physicsworld.com/a/how-to-eavesdrop-on-underwater-conversations/
+・ダルムシュタット工科大学 講義ノート「Reflection and Impedance」
+  https://theorie.ikp.physik.tu-darmstadt.de/qcd/moore/ph224/notes/lecture18.pdf
+・NOAA「How far does sound travel in the ocean?」（アメリカ海洋大気庁）
+  https://oceanservice.noaa.gov/facts/sound.html
+・B. M. Casper, M. A. Babina「Human Hearing in the Underwater Environment」Acoustics Today 18(1)（2022年）
+  https://acousticstoday.org/issues/2022AT/Spring2022/files/basic-html/page23.html
+・PADI「Scuba Diving Hand Signals」
+  https://blog.padi.com/scuba-diving-hand-signals/
+（出典の全体は、サイトの記事にあります）
+
+※ 声帯が1秒にふるえる回数は、子どもで約300回、大人の男の人で約110回、女の人で約180〜220回です（The Voice Foundation）。
+※「1000のうち1くらい」は、空気と水のさかいめを通りぬける音のエネルギーが約0.1％、という意味です。水は空気より約3600倍、音にとって「押しにくい」相手です（Physics World）。
+※ 音の速さは、空気の中で1秒に約340m、水（海の水）の中で約1500mです（NOAA）。
+※ 耳を水に入れると、音は綿をつめたように小さく聞こえ、どこから来るのかもわかりにくくなります（Casper・Babina、2022年）。水の中の音がどの道で耳の奥にとどくのかは、まだ研究中です。
+※ 口の中、のど、音の波、「空気の玉と水の箱」の絵は、かんたんにして描いています。
+※「みてみよう」は、かならず大人といっしょに。すぐに顔を上げて息をして、水は飲まないでください。プールでも、もぐって話そうとして息を止めつづけないでください。苦しくなる前に顔を上げましょう。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #こえ #プール #音 #からだのふしぎ #自由研究 #雑学 #親子で学ぶ #なぜなに
