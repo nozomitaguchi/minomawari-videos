@@ -1,0 +1,44 @@
+【タイトル案】
+かき氷を食べると、どうして頭がキーンとするの？｜みのまわり図鑑 あたまが キーン
+
+【概要欄】
+暑い日に、かき氷やアイスをいそいで食べると、頭が「キーン」。冷たいのは口の中なのに、痛くなるのは、おでこや、こめかみです。どうしてでしょう？
+キーンは、口の上の天井（口蓋：こうがい）や、のどのおくが、急に冷えると起きます。顔の感じを脳に伝える「さんさしんけい（三叉神経）」は3本の枝に分かれていて、口の天井も、おでこも、この神経の仲間が受けもっています。そのため、口の天井からの痛みの合図を、脳が「おでこが痛い」と場所をまちがえて受けとる、と考えられています。すぐ始まってすぐ消えること、いそいで食べるほど起きやすいこと、こわい病気のしるしではないことも、アニメにしました。
+
+0:00 オープニング・かき氷で、頭がキーン！
+0:31 どうして、頭が痛くなる？（予想）
+0:57 口の天井と、のどのおくが、急に冷える
+1:28 顔の感じを伝える「さんさしんけい」
+2:03 脳が、痛い場所をまちがえる
+2:22 頭の中の血管も広がる
+2:36 いそいで食べるほど、キーンとしやすい
+3:07 こわい病気ではない。予防は、ゆっくり
+3:21 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「かきごおりや アイスを たべると、どうして あたまが キーンと するの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/ice-cream-headache/
+
+▼ 出典
+・国際頭痛学会「ICHD-3 4.5.2 Headache attributed to ingestion or inhalation of a cold stimulus」
+・日本頭痛学会・国際頭痛分類委員会 訳『国際頭痛分類 第3版』「4. その他の一次性頭痛疾患」
+・S. Mages ほか「Experimental provocation of 'ice-cream headache' by ice cubes and ice water」Cephalalgia 37(5)（2017年）
+・M. Kaczorowski, J. Kaczorowski「Ice cream evoked headaches (ICE-H) study」BMJ 325(7378)（2002年）
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC139031
+・NINDS（アメリカ国立神経疾患・脳卒中研究所）「Trigeminal Neuralgia」
+・I. Bonemazzi ほか「Cold-Stimulus Headache in Children and Adolescents」Life 13: 973（2023年）
+・H. E. LeWine「What is a brain freeze?」Harvard Health Publishing（ハーバード大学医学部）
+  https://www.health.harvard.edu/pain/what-happens-during-a-brain-freeze-and-is-it-harmful
+・American Physiological Society「Cause of 'Brain Freeze' Revealed」（2012年、学会発表の資料）
+・O. Hensel ほか「Increased Blood Flow Velocity in Middle Cerebral Artery and Headache Upon Ingestion of Ice Water」Frontiers in Neurology 10: 677（2019年）
+（出典の全体は、サイトの記事にあります）
+
+※ お医者さんの分類（国際頭痛分類 第3版）での名前は「冷たいものの摂取または冷気吸息による頭痛」です。むかしから「アイスクリーム頭痛」とよばれてきました。
+※ 脳が場所をまちがえて受けとる（関連痛）というのは、いちばん有力な説です。血管の変化と神経の信号がどうつながって痛みになるのかは、まだすべてはわかっていません。頭の断面・神経・血管の絵は、かんたんにして描いています。
+※ 「15秒くらいで痛くなり、10秒くらいで消えた」は、大人77人が0℃のこおり水200mLをできるだけ速く飲んだ実験の、まんなかの値です（メイジスさんたちの論文）。国際頭痛分類では、冷たいものがなくなってから10分以内に消える、とされています。
+※ 血管が広がったという実験は、健康な大人13人の学会発表（2012年）です。
+※ 食べくらべは、カナダの中学生145人が100mLのアイスを食べた実験です（カチョロフスキさんたちの論文）。ゆっくり食べても起きることがあります。
+※ わざとキーンとさせるために、いっきに食べたり飲んだりしないでください。止めるたしかな方法は見つかっていませんが、冷たいものをゆっくり食べるのがいちばんの予防とされています。いつもとちがう頭痛や、長くつづく頭痛のときは、お医者さんに相談してください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #アイスクリーム頭痛 #かき氷 #頭がキーン #三叉神経 #からだのふしぎ #自由研究 #雑学 #親子で学ぶ #なぜなに
