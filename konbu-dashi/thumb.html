@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>こんぶの だし：こんぶは、どうして海の中でだしを出さないの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  const SEAP = '0,0 1180,0 880,1080 0,1080', CUPP = '1180,0 1920,0 1920,1080 880,1080';
+  NOW = { i: 1, t: 0 };
+  let o = DEFS;
+  o += `<clipPath id="cl"><polygon points="${SEAP}"/></clipPath><clipPath id="cr"><polygon points="${CUPP}"/></clipPath>`;
+  const KL = [[90, 640, 110, 60, 0.4], [330, 820, 130, 70, 1.6], [600, 700, 116, 60, 2.8], [850, 860, 130, 70, 0.9], [1080, 720, 116, 60, 3.4]];
+  o += `<g clip-path="url(#cl)">${seaScene(1.2, 'th', { kelps: KL, floor: 1000, fish: [[520, 150, 1.5, '#f6a94a']] })}</g>`;
+  const [cb, cf] = cupK(520, 640, KD.dashi, 0.82);
+  o += `<g clip-path="url(#cr)"><rect width="1920" height="1080" fill="#fff3dc"/><rect y="930" width="1920" height="150" fill="#e2c08f"/>` +
+    g(cb + `<ellipse cx="0" cy="-230" rx="200" ry="140" fill="${KD.dashiD}" opacity="0.55" filter="url(#soft)"/>` + g(driedK(330, 104), { y: -230, r: -8 }) + cf, { x: 1500, y: 960 }) + `</g>`;
+  o += `<line x1="1180" y1="0" x2="880" y2="1080" stroke="#fffaf0" stroke-width="14"/>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(400, `<tspan fill="${KD.kelpD}">こんぶ</tspan>は うみで`, 180);
+  o += T(650, `<tspan fill="#c8641a">だし</tspan>が でない？`, 180);
+  o += `<g transform="translate(1740 1075) scale(0.92)">${brother(0.3, { pose: 'shrug', eyes: 'wide', mouth: 'open', look: [-6, -6] })}</g>`;
+  o += g(bubble(190, 150, '？', { size: 100, tail: 'right' }), { x: 1700, y: 590 });
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 300, y: 950 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
