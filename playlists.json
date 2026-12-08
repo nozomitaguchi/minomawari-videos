@@ -23,11 +23,7 @@
       "key": "ouchi",
       "name": "おうちのふしぎ",
       "url": "",
-<<<<<<< Updated upstream
-      "videos": ["mirror", "futon-warmth", "toilet", "pencil", "faucet", "ice-melt", "soap-bubble", "soap", "lights-off-dark", "fridge", "washing-machine", "mochi-puff", "static-shock", "white-breath-steam", "tape-sticky", "straw"]
-=======
-      "videos": ["mirror", "futon-warmth", "toilet", "pencil", "faucet", "ice-melt", "soap-bubble", "soap", "lights-off-dark", "fridge", "washing-machine", "mochi-puff", "static-shock", "white-breath-steam", "suction-cup"]
->>>>>>> Stashed changes
+      "videos": ["mirror", "futon-warmth", "toilet", "pencil", "faucet", "ice-melt", "soap-bubble", "soap", "lights-off-dark", "fridge", "washing-machine", "mochi-puff", "static-shock", "white-breath-steam", "tape-sticky", "straw", "suction-cup"]
     },
     {
       "key": "norimono",
