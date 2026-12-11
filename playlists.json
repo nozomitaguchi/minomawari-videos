@@ -98,7 +98,10 @@
         "soap",
         "fridge",
         "washing-machine",
-        "tape-sticky"
+        "tape-sticky",
+        "umbrella",
+        "zipper",
+        "ice-white"
       ]
     },
     {
@@ -110,7 +113,11 @@
         "elevator",
         "escalator",
         "airplane",
-        "train-wheel-curve"
+        "train-wheel-curve",
+        "siren-doppler",
+        "contrail",
+        "bicycle-freewheel",
+        "garbage-truck"
       ]
     },
     {
