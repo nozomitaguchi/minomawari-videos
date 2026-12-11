@@ -37,7 +37,8 @@
         "sunburn",
         "nosebleed",
         "dark-adaptation",
-        "ice-cream-headache"
+        "ice-cream-headache",
+        "breath-warm-cool"
       ]
     },
     {
@@ -55,7 +56,8 @@
         "wind",
         "snow-white",
         "star-twinkle",
-        "moon-follows-car"
+        "moon-follows-car",
+        "wire-whistle"
       ]
     },
     {
@@ -101,7 +103,8 @@
         "tape-sticky",
         "umbrella",
         "zipper",
-        "ice-white"
+        "ice-white",
+        "kettle-whistle"
       ]
     },
     {
@@ -122,7 +125,9 @@
         "railroad-crossing",
         "manhole",
         "braille-block",
-        "rail-joint"
+        "rail-joint",
+        "bicycle-balance",
+        "train-motor-sound"
       ]
     },
     {
@@ -142,7 +147,9 @@
         "sea-salty",
         "ice-melt",
         "shadow",
-        "power-lines"
+        "power-lines",
+        "string-phone",
+        "seashell-sound"
       ]
     }
   ],
