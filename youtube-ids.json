@@ -1,5 +1,456 @@
 {
   "_note": "YouTube の動画ID。tools/youtube_ids.py（Actions「YouTubeの動画IDと再生リストを記録」）が書く。手で直してもよい（id が残っていれば次の実行でも消えない）。",
-  "videos": {},
+  "videos": {
+    "adult-height": {
+      "id": "SXxVHKoQFdQ",
+      "privacy": "public",
+      "title": "どうして大人になると、背がのびなくなるの？｜みのまわり図鑑 せの たかさ"
+    },
+    "airplane": {
+      "id": "5d3rIp_tJyE",
+      "privacy": "public",
+      "title": "飛行機は、あんなに 重いのに、どうして 空を 飛べるの？｜みのまわり図鑑 ひこうき"
+    },
+    "ant": {
+      "id": "Z6SrcFHlLFo",
+      "privacy": "public",
+      "title": "アリは、どうして同じ道にならんで歩けるの？｜みのまわり図鑑 アリ"
+    },
+    "aquarium-big-fish": {
+      "id": "UYJqMaXjaI0",
+      "privacy": "public",
+      "title": "すいぞくかんの おおきな さかなは、となりの ちいさな さかなを たべちゃわないの？｜みのまわり図鑑 すいぞくかん"
+    },
+    "autumn-leaves": {
+      "id": "DzRBt02Bius",
+      "privacy": "public",
+      "title": "葉っぱは、どうして秋になると赤や黄色になるの？｜みのまわり図鑑 あきの はっぱ"
+    },
+    "baby-teeth": {
+      "id": "2x5lcOFDZKk",
+      "privacy": "public",
+      "title": "子どもの歯は、どうしてぬけて生えかわるの？｜みのまわり図鑑 は"
+    },
+    "banana-seeds": {
+      "id": "bARLouEX8OY",
+      "privacy": "public",
+      "title": "バナナには たねが ないのに、つぎの バナナは どうやって そだつの？｜みのまわり図鑑 バナナ"
+    },
+    "bed-hair": {
+      "id": "82GeL5IuZF4",
+      "privacy": "public",
+      "title": "あさ おきると、どうして ねぐせが つくの？｜みのまわり図鑑 ねぐせ"
+    },
+    "bird-fly": {
+      "id": "6WlAtUujSzQ",
+      "privacy": "public",
+      "title": "鳥は、どうして 空を飛べるの？｜みのまわり図鑑 とり"
+    },
+    "blinking": {
+      "id": "bHC2D4b1u5I",
+      "privacy": "public",
+      "title": "人は、どうして何回もまばたきをするの？｜みのまわり図鑑 まばたき"
+    },
+    "bruise": {
+      "id": "EdW6x7uKRJw",
+      "privacy": "public",
+      "title": "強くぶつけると、どうして青あざができるの？｜みのまわり図鑑 あおあざ"
+    },
+    "cicada": {
+      "id": "jJ1JRF9ec2g",
+      "privacy": "public",
+      "title": "セミは、どうして 夏に なくの？｜みのまわり図鑑 セミ"
+    },
+    "cold": {
+      "id": "af10HUs-0VQ",
+      "privacy": "public",
+      "title": "かぜをひくと、どうして体は熱を出す？｜みのまわり図鑑 かぜ"
+    },
+    "cold-mucus-color": {
+      "id": "ep285j-apv0",
+      "privacy": "public",
+      "title": "かぜの鼻水は、どうして 黄色くなるの？｜みのまわり図鑑 はなみずの いろ"
+    },
+    "dandelion": {
+      "id": "3v6S88ROGNQ",
+      "privacy": "public",
+      "title": "たんぽぽのわたげは、どうして遠くまで飛べるの？｜みのまわり図鑑 たんぽぽ"
+    },
+    "dark-adaptation": {
+      "id": "lN2ektvy4Rc",
+      "privacy": "public",
+      "title": "暗い部屋に入ると、どうしてだんだん見えてくるの？｜みのまわり図鑑 くらやみ"
+    },
+    "digestion": {
+      "id": "Lr5X15pMf3k",
+      "privacy": "public",
+      "title": "食べたものは、どうやって うんちになるの？｜みのまわり図鑑 うんち"
+    },
+    "dog-panting": {
+      "id": "H-E4I2AyW08",
+      "privacy": "public",
+      "title": "犬は、どうして 舌を出してハアハアするの？｜みのまわり図鑑 いぬ"
+    },
+    "earwax": {
+      "id": "o6hSuKD_qk8",
+      "privacy": "public",
+      "title": "耳の中には、どうして耳あかがたまるの？｜みのまわり図鑑 みみあか"
+    },
+    "elevator": {
+      "id": "qZNJW_fk2Yg",
+      "privacy": "public",
+      "title": "エレベーターは、どうやって上がる？｜みのまわり図鑑 エレベーター"
+    },
+    "escalator": {
+      "id": "_xlwyGcvjmM",
+      "privacy": "public",
+      "title": "エスカレーターの階段は、消えたあとどこへ行く？｜みのまわり図鑑 エスカレーター"
+    },
+    "eye-tears-blink": {
+      "id": "C8eBLWkKGZI",
+      "privacy": "public",
+      "title": "泣くと、どうして鼻水まで出るの？｜みのまわり図鑑 なみだ"
+    },
+    "eyesight-blur": {
+      "id": "jKsAbpNueTc",
+      "privacy": "public",
+      "title": "目が悪いと、どんなふうに見えるの？｜みのまわり図鑑 めの みえかた"
+    },
+    "faucet": {
+      "id": "Egr3BLyMuVk",
+      "privacy": "public",
+      "title": "蛇口をひねると、どうしていつでも水が出てくるの？｜みのまわり図鑑 じゃぐち"
+    },
+    "finger-wrinkles": {
+      "id": "F9Je8uChBo4",
+      "privacy": "public",
+      "title": "おふろに はいると、どうして ゆびが しわしわに なるの？｜みのまわり図鑑 ゆび"
+    },
+    "fish-gills": {
+      "id": "GrfVuX1t-lY",
+      "privacy": "public",
+      "title": "魚は、どうして 水の中で 息が できるの？｜みのまわり図鑑 さかな"
+    },
+    "fish-thirsty": {
+      "id": "gIaP6RfjMZc",
+      "privacy": "public",
+      "title": "さかなも のどが かわくの？ うみの さかなは うみの みずを のむの？｜みのまわり図鑑 さかなと みず"
+    },
+    "fridge": {
+      "id": "DCSBkteE56M",
+      "privacy": "public",
+      "title": "冷蔵庫は 中を冷やしているのに、どうして 外があったかいの？｜みのまわり図鑑 れいぞうこ"
+    },
+    "futon-warmth": {
+      "id": "NEfrxOfZ4T4",
+      "privacy": "public",
+      "title": "おふとんは、どうして入ったときは冷たいのに、だんだんあったかくなるの？｜みのまわり図鑑 ふとん"
+    },
+    "goosebumps": {
+      "id": "FW1EAHbHhGQ",
+      "privacy": "public",
+      "title": "寒いと、どうして鳥肌が立つの？｜みのまわり図鑑 とりはだ"
+    },
+    "heartbeat-running": {
+      "id": "4gWbE8FRznU",
+      "privacy": "public",
+      "title": "走ると、どうして 心臓が ドキドキするの？｜みのまわり図鑑 しんぞう"
+    },
+    "hiccup": {
+      "id": "h5BdSPHXBAY",
+      "privacy": "public",
+      "title": "しゃっくりは、どうして 急に出て 止まらないの？｜みのまわり図鑑 しゃっくり"
+    },
+    "honeycomb": {
+      "id": "cTlVfFm5EV4",
+      "privacy": "public",
+      "title": "ハチの巣は、どうして六角形なの？｜みのまわり図鑑 ハチ"
+    },
+    "ice-cream-headache": {
+      "id": "GWj7M8BJ2qM",
+      "privacy": "public",
+      "title": "かき氷を食べると、どうして頭がキーンとするの？｜みのまわり図鑑 あたまが キーン"
+    },
+    "ice-melt": {
+      "id": "kzQZYOsaw5Q",
+      "privacy": "public",
+      "title": "こおりは、どうして とけるの？｜みのまわり図鑑 こおり"
+    },
+    "itch": {
+      "id": "IEASO3mYQ6Q",
+      "privacy": "public",
+      "title": "かゆいところを かくと、どうして もっと かゆくなるの？｜みのまわり図鑑 かゆみ"
+    },
+    "konbu-dashi": {
+      "id": "xXqapsLDNz4",
+      "privacy": "public",
+      "title": "こんぶは、どうして海の中でだしを出さないの？｜みのまわり図鑑 こんぶの だし"
+    },
+    "lights-off-dark": {
+      "id": "LKQo5ngTBmw",
+      "privacy": "public",
+      "title": "電気を消すと、どうして部屋が暗くなるの？｜みのまわり図鑑 でんき"
+    },
+    "magnifying-glass": {
+      "id": "tcBgGplTSok",
+      "privacy": "public",
+      "title": "虫めがねでのぞくと、どうして大きく見えるの？｜みのまわり図鑑 むしめがね"
+    },
+    "mikan-white-threads": {
+      "id": "NIh-NvTk3uE",
+      "privacy": "public",
+      "title": "みかんの白いすじは、何のためにあるの？｜みのまわり図鑑 みかん"
+    },
+    "mirror": {
+      "id": "RBaqTTXi0Ms",
+      "privacy": "public",
+      "title": "鏡は、本当に左右を反対にする？｜みのまわり図鑑 鏡"
+    },
+    "mochi-puff": {
+      "id": "d_mhV1T7nbg",
+      "privacy": "public",
+      "title": "おもちは、焼くとどうしてふくらむの？｜みのまわり図鑑 おもち"
+    },
+    "moon": {
+      "id": "iFdmo5XwT8Y",
+      "privacy": "public",
+      "title": "月は、どうして形が変わる？｜みのまわり図鑑 月"
+    },
+    "moon-follows-car": {
+      "id": "drgNtfEaIDw",
+      "privacy": "public",
+      "title": "車に乗ると、どうして お月さまが ついてくるの？｜みのまわり図鑑 おつきさま"
+    },
+    "mosquito-bite": {
+      "id": "oOr2zUcsG0Q",
+      "privacy": "public",
+      "title": "蚊にさされると、どうしてかゆくなるの？｜みのまわり図鑑 か"
+    },
+    "mosquito-winter": {
+      "id": "B_pAuQ0PmiI",
+      "privacy": "public",
+      "title": "冬にいなくなった蚊は、春になるとどこから来るの？｜みのまわり図鑑 ふゆの か"
+    },
+    "motion-sickness": {
+      "id": "HGuRGIiX-50",
+      "privacy": "public",
+      "title": "車やバスに乗ると、どうして乗り物酔いするの？｜みのまわり図鑑 のりものよい"
+    },
+    "nails-and-hair": {
+      "id": "JB2vACJ-DVg",
+      "privacy": "public",
+      "title": "つめや髪は、どうして切っても痛くない？｜みのまわり図鑑 つめと かみ"
+    },
+    "navel": {
+      "id": "LNJHbtu3VUk",
+      "privacy": "public",
+      "title": "おへそは、なんの ために あるの？｜みのまわり図鑑 おへそ"
+    },
+    "nosebleed": {
+      "id": "qM8EIHRd1Ys",
+      "privacy": "public",
+      "title": "こどもは、どうしてよく鼻血が出るの？｜みのまわり図鑑 はなぢ"
+    },
+    "numb-legs": {
+      "id": "P-IyjjjOctc",
+      "privacy": "public",
+      "title": "正座をしていると、どうして足がしびれるの？｜みのまわり図鑑 しびれ"
+    },
+    "pencil": {
+      "id": "OW438sxoKL0",
+      "privacy": "public",
+      "title": "えんぴつは、どうして消しゴムで消えるの？｜みのまわり図鑑 えんぴつ"
+    },
+    "pigeon-babies": {
+      "id": "G7g6qc_59JI",
+      "privacy": "public",
+      "title": "ハトの あかちゃんは、どこに いるの？｜みのまわり図鑑 ハトの あかちゃん"
+    },
+    "pill-bug": {
+      "id": "Vztflw-L_j4",
+      "privacy": "public",
+      "title": "ダンゴムシは、どうして丸くなる？｜みのまわり図鑑 ダンゴムシ"
+    },
+    "poop-color": {
+      "id": "fpLT8Yj4yK4",
+      "privacy": "public",
+      "title": "うんちは、どうして 茶色いの？｜みのまわり図鑑 うんちの いろ"
+    },
+    "power-lines": {
+      "id": "OFeKc4LHN8o",
+      "privacy": "public",
+      "title": "電線に止まった鳥は、どうしてしびれない？｜みのまわり図鑑 でんせん"
+    },
+    "rain-ground-water": {
+      "id": "I27jNjKPxqk",
+      "privacy": "public",
+      "title": "雨がふったあと、地面の水はどこへ行くの？｜みのまわり図鑑 あめの ゆくえ"
+    },
+    "rain-snow": {
+      "id": "2tW23uJrgog",
+      "privacy": "public",
+      "title": "雨と雪は、空のどこで分かれるの？｜みのまわり図鑑 あめと ゆき"
+    },
+    "rainbow": {
+      "id": "yRMfCDlLzfw",
+      "privacy": "public",
+      "title": "にじは、どうして雨のあとに出るの？｜みのまわり図鑑 にじ"
+    },
+    "recorded-voice": {
+      "id": "Np8WjbitOpo",
+      "privacy": "public",
+      "title": "録音した自分の声は、どうしてちがって聞こえるの？｜みのまわり図鑑 こえ"
+    },
+    "scab": {
+      "id": "ApSokG9qEVw",
+      "privacy": "public",
+      "title": "かさぶたは、どうしてできる？｜みのまわり図鑑 かさぶた"
+    },
+    "sea-salty": {
+      "id": "0qzCdFEiNz8",
+      "privacy": "public",
+      "title": "海の水は、どうして しょっぱいの？｜みのまわり図鑑 うみ"
+    },
+    "shadow": {
+      "id": "06SiMgpvlgw",
+      "privacy": "public",
+      "title": "かげは、どうして 自分と 同じ 形に なるの？｜みのまわり図鑑 かげ"
+    },
+    "shingou": {
+      "id": "WYLiWbYL4dQ",
+      "privacy": "public",
+      "title": "緑なのに、どうして「青信号」？｜みのまわり図鑑 しんごう"
+    },
+    "sky-cloud-white": {
+      "id": "V_ETW0Q7NKU",
+      "privacy": "public",
+      "title": "白い雲と黒っぽい雨雲、何がちがうの？｜みのまわり図鑑 くも"
+    },
+    "snail-first-shell": {
+      "id": "DpUiPEgwLeg",
+      "privacy": "public",
+      "title": "カタツムリの あかちゃんは、さいしょの からを どこで みつけるの？｜みのまわり図鑑 カタツムリ"
+    },
+    "sneeze": {
+      "id": "qU2E9fd_gtc",
+      "privacy": "public",
+      "title": "くしゃみは、どうして出るの？｜みのまわり図鑑 くしゃみ"
+    },
+    "snoring": {
+      "id": "UI3T7xwjAvs",
+      "privacy": "public",
+      "title": "寝ているとき、どうしていびきをかくの？｜みのまわり図鑑 いびき"
+    },
+    "snow-white": {
+      "id": "2gsJYmsajEQ",
+      "privacy": "public",
+      "title": "雪は、どうして 白いの？｜みのまわり図鑑 ゆき"
+    },
+    "soap": {
+      "id": "1JNoRYCsDsc",
+      "privacy": "public",
+      "title": "石けんであらうと、どうして よごれが落ちるの？｜みのまわり図鑑 せっけん"
+    },
+    "soap-bubble": {
+      "id": "VaxUWAJAg6s",
+      "privacy": "public",
+      "title": "シャボン玉は、どうして 丸く なるの？｜みのまわり図鑑 シャボンだま"
+    },
+    "sora": {
+      "id": "7s-Q_C1JFfs",
+      "privacy": "public",
+      "title": "昼は青いのに、どうして夕やけは赤い？｜みのまわり図鑑 そら"
+    },
+    "star-twinkle": {
+      "id": "MnHfTkeQLs4",
+      "privacy": "public",
+      "title": "星は、どうして キラキラ またたくの？｜みのまわり図鑑 ほし"
+    },
+    "static-shock": {
+      "id": "pIaqLr2xVls",
+      "privacy": "public",
+      "title": "冬にドアをさわると、どうしてバチッとなるの？｜みのまわり図鑑 せいでんき"
+    },
+    "straw": {
+      "id": "RsqGO4TCBko",
+      "privacy": "public",
+      "title": "ストローで吸うと、どうしてジュースが上がってくるの？｜みのまわり図鑑 ストロー"
+    },
+    "strawberry-seeds": {
+      "id": "D-zwl6JbZ4Y",
+      "privacy": "public",
+      "title": "いちごの つぶつぶ、ひとつぶ わったら なかには なにが あるの？｜みのまわり図鑑 いちご"
+    },
+    "suction-cup": {
+      "id": "WGjCfdq1SFE",
+      "privacy": "public",
+      "title": "吸盤は、どうして壁にくっつくの？｜みのまわり図鑑 きゅうばん"
+    },
+    "sunburn": {
+      "id": "3_Gsn_glIq0",
+      "privacy": "public",
+      "title": "外で遊ぶと、どうして肌が黒く日焼けするの？｜みのまわり図鑑 ひやけ"
+    },
+    "supermarket-egg-chick": {
+      "id": "58zuayE64LA",
+      "privacy": "public",
+      "title": "スーパーの たまごを あたためたら、ひよこは うまれる？｜みのまわり図鑑 スーパーの たまご"
+    },
+    "sweat": {
+      "id": "oOADZO8V3wA",
+      "privacy": "public",
+      "title": "あせは、どうして 出るの？｜みのまわり図鑑 あせ"
+    },
+    "tape-sticky": {
+      "id": "q_ZWQCfODi0",
+      "privacy": "public",
+      "title": "テープは、どうしてペタッとくっつくの？｜みのまわり図鑑 テープ"
+    },
+    "thunder": {
+      "id": "a3_9FP6SY7c",
+      "privacy": "public",
+      "title": "かみなりは、どうして光ってから音がするの？｜みのまわり図鑑 かみなり"
+    },
+    "toilet": {
+      "id": "cf0heREqx7k",
+      "privacy": "public",
+      "title": "トイレは、流したあとも、どうして水が残るの？｜みのまわり図鑑 トイレ"
+    },
+    "train-wheel-curve": {
+      "id": "8v61LTxlvVw",
+      "privacy": "public",
+      "title": "電車は、どうやって カーブを 曲がるの？｜みのまわり図鑑 でんしゃ"
+    },
+    "tummy-rumble": {
+      "id": "5GbPnGZ4LQQ",
+      "privacy": "public",
+      "title": "おなかは、どうしてグーと鳴る？｜みのまわり図鑑 おなかの音"
+    },
+    "underwater-voice": {
+      "id": "bt3bBmiZqcY",
+      "privacy": "public",
+      "title": "水の中では、どうしてお話できないの？｜みのまわり図鑑 みずの なかの こえ"
+    },
+    "washing-machine": {
+      "id": "Fa6i9clxg14",
+      "privacy": "public",
+      "title": "洗濯機は、服を回すだけで どうして水をしぼれるの？｜みのまわり図鑑 せんたくき"
+    },
+    "white-breath-steam": {
+      "id": "5ptJXkOa8oI",
+      "privacy": "public",
+      "title": "寒いとき、湯気や白い息が見えるのはなぜ？｜みのまわり図鑑 ゆげと しろい いき"
+    },
+    "wind": {
+      "id": "iGM6SZiKTkY",
+      "privacy": "public",
+      "title": "風は、どうして ふくの？｜みのまわり図鑑 かぜ"
+    },
+    "winter-trees": {
+      "id": "9PDxgZC9yCY",
+      "privacy": "public",
+      "title": "冬、葉っぱがなくなる木と、緑のままの木があるのはなぜ？｜みのまわり図鑑 ふゆの き"
+    }
+  },
   "unmatched": []
 }

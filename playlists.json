@@ -3,33 +3,140 @@
   "themes": [
     {
       "key": "karada",
-      "name": "からだのふしぎ",
-      "url": "",
-      "videos": ["scab", "tummy-rumble", "eye-tears-blink", "cold", "nails-and-hair", "digestion", "baby-teeth", "mosquito-bite", "recorded-voice", "finger-wrinkles", "goosebumps", "sneeze", "poop-color", "cold-mucus-color", "hiccup", "heartbeat-running", "sweat", "navel", "itch", "numb-legs", "bed-hair", "motion-sickness", "snoring", "earwax", "eyesight-blur", "blinking", "bruise", "adult-height", "sunburn", "underwater-voice", "nosebleed", "dark-adaptation", "ice-cream-headache"]
+      "name": "🫀 からだのふしぎ",
+      "url": "https://www.youtube.com/playlist?list=PLQQ5si4yvtRI",
+      "videos": [
+        "scab",
+        "tummy-rumble",
+        "eye-tears-blink",
+        "cold",
+        "nails-and-hair",
+        "digestion",
+        "baby-teeth",
+        "mosquito-bite",
+        "recorded-voice",
+        "finger-wrinkles",
+        "goosebumps",
+        "sneeze",
+        "poop-color",
+        "cold-mucus-color",
+        "hiccup",
+        "heartbeat-running",
+        "sweat",
+        "navel",
+        "itch",
+        "numb-legs",
+        "bed-hair",
+        "motion-sickness",
+        "snoring",
+        "earwax",
+        "eyesight-blur",
+        "blinking",
+        "bruise",
+        "adult-height",
+        "sunburn",
+        "nosebleed",
+        "dark-adaptation",
+        "ice-cream-headache"
+      ]
     },
     {
       "key": "sora",
-      "name": "そら・てんき・しぜん",
-      "url": "",
-      "videos": ["sora", "moon", "sky-cloud-white", "rain-snow", "rainbow", "thunder", "rain-ground-water", "wind", "snow-white", "star-twinkle", "moon-follows-car", "shadow", "sea-salty"]
+      "name": "🌈 空・天気・宇宙のふしぎ",
+      "url": "https://www.youtube.com/playlist?list=PLJRrNB9BVz98",
+      "videos": [
+        "sora",
+        "moon",
+        "sky-cloud-white",
+        "rain-snow",
+        "rainbow",
+        "thunder",
+        "rain-ground-water",
+        "wind",
+        "snow-white",
+        "star-twinkle",
+        "moon-follows-car"
+      ]
     },
     {
       "key": "ikimono",
-      "name": "いきもの・しょくぶつ",
-      "url": "",
-      "videos": ["pill-bug", "autumn-leaves", "winter-trees", "ant", "dandelion", "honeycomb", "cicada", "fish-gills", "bird-fly", "dog-panting", "supermarket-egg-chick", "aquarium-big-fish", "pigeon-babies", "snail-first-shell", "banana-seeds", "strawberry-seeds", "fish-thirsty", "mosquito-winter", "mikan-white-threads", "konbu-dashi"]
+      "name": "🐞 生きもの・植物のふしぎ",
+      "url": "https://www.youtube.com/playlist?list=PLPLlyfIDs52c",
+      "videos": [
+        "pill-bug",
+        "autumn-leaves",
+        "winter-trees",
+        "ant",
+        "dandelion",
+        "honeycomb",
+        "cicada",
+        "fish-gills",
+        "bird-fly",
+        "dog-panting",
+        "supermarket-egg-chick",
+        "aquarium-big-fish",
+        "pigeon-babies",
+        "snail-first-shell",
+        "banana-seeds",
+        "strawberry-seeds",
+        "fish-thirsty",
+        "mosquito-winter",
+        "mikan-white-threads",
+        "konbu-dashi"
+      ]
     },
     {
       "key": "ouchi",
-      "name": "おうちのふしぎ",
-      "url": "",
-      "videos": ["mirror", "futon-warmth", "toilet", "pencil", "faucet", "ice-melt", "soap-bubble", "soap", "lights-off-dark", "fridge", "washing-machine", "mochi-puff", "static-shock", "white-breath-steam", "tape-sticky", "straw", "suction-cup", "magnifying-glass"]
+      "name": "🏠 おうち・道具のふしぎ",
+      "url": "https://www.youtube.com/playlist?list=PLQdAOvkN65bQ",
+      "videos": [
+        "mirror",
+        "futon-warmth",
+        "toilet",
+        "pencil",
+        "faucet",
+        "soap",
+        "fridge",
+        "washing-machine",
+        "tape-sticky"
+      ]
     },
     {
       "key": "norimono",
-      "name": "のりもの・まちのしくみ",
-      "url": "",
-      "videos": ["shingou", "elevator", "power-lines", "escalator", "airplane", "train-wheel-curve"]
+      "name": "🚄 まち・乗りもののふしぎ",
+      "url": "https://www.youtube.com/playlist?list=PLX8YSqQJh_LY",
+      "videos": [
+        "shingou",
+        "elevator",
+        "escalator",
+        "airplane",
+        "train-wheel-curve"
+      ]
+    },
+    {
+      "key": "kagaku",
+      "name": "🔬 身近な科学のふしぎ",
+      "url": "https://www.youtube.com/playlist?list=PLDW-E8cFVjys",
+      "videos": [
+        "straw",
+        "suction-cup",
+        "magnifying-glass",
+        "underwater-voice",
+        "mochi-puff",
+        "lights-off-dark",
+        "static-shock",
+        "white-breath-steam",
+        "soap-bubble",
+        "sea-salty",
+        "ice-melt",
+        "shadow",
+        "power-lines"
+      ]
     }
-  ]
+  ],
+  "all": {
+    "name": "ずっとみのまわり図鑑",
+    "url": "https://www.youtube.com/playlist?list=PLVbxLZg8xsdQ",
+    "_note": "全動画の再生リスト（テーマではない）"
+  }
 }
