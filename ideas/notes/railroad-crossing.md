@@ -1,6 +1,6 @@
 # railroad-crossing（ふみきりは、どうして電車が来るとわかって鳴るの？）動画用メモ
 
-元記事：まだない（記事作成待ち）。2026-12-11 の下調べから。元記事を作ったら、このメモの数字や言い方を記事に合わせて直す。
+元記事：[図鑑](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/railroad-crossing.md)（2026-12-11 作成）。数字や言い方は元記事に合わせる。
 
 ## 問い
 
@@ -41,7 +41,7 @@
 - 「いつも30秒」などの決まった秒数（踏切ごとにちがう）
 - 「レールには何ボルト流れている」などの数字（資料で確かめていない）
 
-## 元記事を作るときに確かめる資料
+## 元記事で使った資料
 
 - JR東日本 技術資料（踏切の無警報対策） https://www.jreast.co.jp/development/tech/pdf_17/Tech-17-54-58.pdf
 - JR西日本「賢い踏切」 https://www.westjr.co.jp/safety/crossing/cp/smart.html

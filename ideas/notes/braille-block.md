@@ -1,6 +1,6 @@
 # braille-block（点字ブロックの黄色いでこぼこは、何のためにあるの？）動画用メモ
 
-元記事：まだない（記事作成待ち）。2026-12-11 の下調べから。元記事を作ったら、このメモの言い方を記事に合わせて直す。
+元記事：[図鑑](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tactile-block.md)（2026-12-11 作成）。数字や言い方は元記事に合わせる。
 
 ## 問い
 
@@ -40,7 +40,7 @@
 - 目の不自由な人を「かわいそう」に描かない。杖を使って自分で歩いている人として描く
 - 白い杖の人の進む向きと顔の向きをそろえる
 
-## 元記事を作るときに確かめる資料
+## 元記事で使った資料
 
 - 埼玉県「点字ブロック」 https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html
 - 岡山県の資料（原尾島交差点、1967年） https://www.pref.okayama.lg.jp/uploaded/attachment/263425.pdf

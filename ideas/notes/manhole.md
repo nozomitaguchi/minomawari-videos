@@ -1,6 +1,6 @@
 # manhole（マンホールのふたは、どうして丸いの？）動画用メモ
 
-元記事：まだない（記事作成待ち）。2026-12-11 の下調べから。元記事を作ったら、このメモの言い方を記事に合わせて直す。
+元記事：[図鑑](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/manhole-round.md)（2026-12-11 作成）。数字や言い方は元記事に合わせる。
 
 ## 問い
 
@@ -39,9 +39,9 @@
 ## 書かないこと（確かめられていない）
 
 - 「転がして運べる」「向きを合わせなくていい」：よく言われるが、自治体や業界団体の資料では確かめられなかった。使うなら「〜とも言われている」まで。いちばんの理由として言えるのは「落ちない」
-- ふたの重さの数字（資料で確かめていない）
+- ふたの重さの細かい数字（記事は乗りものニュースの「数十kg」まで）
 
-## 元記事を作るときに確かめる資料
+## 元記事で使った資料
 
 - 北九州市上下水道局「下水管に関するQ&A」 https://www.city.kitakyushu.lg.jp/suidou/s01500003.html
 - 横浜市「マンホールふた」 https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kasen-gesuido/gesuido/torikumi/lid.html

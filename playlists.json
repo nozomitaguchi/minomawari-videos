@@ -121,7 +121,8 @@
         "post-letter",
         "railroad-crossing",
         "manhole",
-        "braille-block"
+        "braille-block",
+        "rail-joint"
       ]
     },
     {
