@@ -47,3 +47,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | snow-white | 雪が白いわけ | アップ済み | Duet | 2026-12-13 08:17 | 7pYWRP7MRE0 |
 | wind | 風がふくわけ | アップ済み | Duet | 2026-12-13 08:19 | RaCCzOM8q-Y |
 | white-breath-steam | 白い息とゆげ | 作成中 | Duet | 2026-12-13 08:23 | |
+| rain-snow | 雨と雪 | 作成中 | Duet | 2026-12-13 08:26 | |
