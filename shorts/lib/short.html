@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1080px; height: 1920px; overflow: hidden; position: relative; background: #fffaf0;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #head { position: absolute; left: 0; right: 0; text-align: center; z-index: 2; }
+  #brand { display: inline-block; padding: 8px 30px 10px; border-radius: 999px; font-size: 36px; font-weight: 800; letter-spacing: 0.08em; }
+  #head .t1, #head .t2 { font-weight: 900; letter-spacing: 0.02em; line-height: 1.18; }
+  #tel { position: absolute; left: 40px; right: 40px; z-index: 2; text-align: center; }
+  #tel span { display: inline-block; max-width: 1000px; text-wrap: balance; line-break: strict; font-weight: 900; letter-spacing: 0.02em; line-height: 1.25; transform-origin: 50% 60%; }
+  #tel em, #head em { font-style: normal; }
+  /* a：全面。場面の色が画面いっぱいに広がり、文字はふちどり */
+  body.a #head { top: 110px; }
+  body.a #brand { background: #e0703a; color: #fff; }
+  body.a #head .t1 { margin-top: 22px; font-size: 92px; }
+  body.a #head .t2 { font-size: 100px; }
+  body.a #head .t1, body.a #head .t2, body.a #tel span { color: #fff; -webkit-text-stroke: 22px #1e1d19; paint-order: stroke fill;
+         text-shadow: 0 10px 0 rgba(0,0,0,0.18); }
+  body.a #head em { color: #ffd23f; }
+  body.a #tel { top: 1250px; } body.a #tel span { font-size: 78px; }
+  body.a #tel em { color: #ffd23f; }
+  /* b：上下の帯（紺）＋まん中に場面 */
+  body.b { background: #17233b; }
+  body.b #head { top: 90px; }
+  body.b #brand { background: #ffd23f; color: #17233b; }
+  body.b #head .t1 { margin-top: 26px; font-size: 88px; color: #fff; }
+  body.b #head .t2 { font-size: 100px; color: #fff; }
+  body.b #head em { color: #ffd23f; }
+  body.b #tel { top: 1420px; } body.b #tel span { font-size: 76px; color: #fff; }
+  body.b #tel em { color: #ffd23f; }
+</style>
+</head>
+<body class="{{LAYOUT}}">
+<div id="head"><div id="brand">{{BRAND}}</div>{{TITLE}}</div>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<div id="tel"></div>
+<script src="timeline.js"></script>
+<script>window.TL_REAL = TL; window.TL = { scenes: Array.from({ length: 30 }, () => ({ dur: 1, lines: [] })) };</script>
+<script src="{{SRC}}/scenes.js"></script>
+<script src="{{SRC}}/characters.js"></script>
+<script>window.TL = window.TL_REAL; window.LAYOUT = '{{LAYOUT}}';</script>
+<script src="config.js"></script>
+<script src="../lib/layout.js"></script>
+</body>
+</html>

@@ -32,3 +32,8 @@ _ear/
 shorts/*/parts/
 shorts/*/snaps/
 shorts/*/list.txt
+shorts/*/parts_*/
+shorts/*/list_*.txt
+shorts/*/short_*.html
+shorts/*/mix.wav
+shorts/*/*.mp4

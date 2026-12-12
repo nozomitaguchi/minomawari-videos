@@ -1,0 +1,62 @@
+// ショートの縦画面。本編の場面（1920×1080）を、カメラ（中心 cx と見えるはば w）で切りとって縦の画面に置き、
+// 上に問い、下に短く区切ったテロップを出す。LAYOUT：a＝全面（場面の色が画面いっぱい）、b＝上下の帯（紺）
+(() => {
+  const S = window.SHORT, LAY = window.LAYOUT || 'a';
+  const keep = TL.scenes.map(s => s.id);
+  for (let i = SCENES.length - 1; i >= 0; i--) if (!keep.includes(SCENES[i].id)) SCENES.splice(i, 1);
+  for (const [id, draw] of Object.entries(S.override || {})) SCENES.find(s => s.id === id).draw = draw;
+  SCENES.push({ id: 'outro', draw: S.outro });
+  if (SCENES.map(s => s.id).join() !== keep.join()) throw new Error('scene order mismatch: ' + SCENES.map(s => s.id));
+
+  const GEO = { a: { top: 0, h: 1920, fy: 930 }, b: { top: 470, h: 900, fy: 450 } }[LAY];
+  const stage = document.getElementById('stage');
+  stage.setAttribute('preserveAspectRatio', 'none');
+  Object.assign(stage.style, { position: 'absolute', left: '0px', top: GEO.top + 'px', width: '1080px', height: GEO.h + 'px' });
+  document.getElementById('cap').style.display = 'none';
+
+  const tv = v => {
+    if (typeof v === 'number') return v;
+    const m = /^([ce])(\d+)([+-][\d.]+)?$/.exec(v); const k = +m[2], off = m[3] ? +m[3] : 0;
+    return (m[1] === 'c' ? cue(k) : cueE(k)) + off;
+  };
+  function camera(id, t) {
+    const ks = (S.cam[id] || [[0, 960, 1600]]).map(([at, cx, w, cy = 540]) => ({ at: tv(at), cx, w, cy }));
+    let c = ks[0];
+    for (let j = 1; j < ks.length; j++) {
+      const k = eio(prog(t, ks[j].at, 0.9));
+      if (k <= 0) break;
+      c = { cx: lerp(c.cx, ks[j].cx, k), w: lerp(c.w, ks[j].w, k), cy: lerp(c.cy, ks[j].cy, k) };
+    }
+    return c;
+  }
+  // テロップ：「、」「。」で区切り、短いものはつなげて、声の長さを文字数で割りふる
+  function chunks(s) {
+    const parts = s.replace(/\n/g, '').split(/(?<=[、。？！])/).filter(x => x.trim());
+    const out = [];
+    for (const p of parts) { if (out.length && (out[out.length - 1] + p).length <= (S.capMax || 13)) out[out.length - 1] += p; else out.push(p); }
+    return out.map(x => x.replace(/[、。]$/, ''));
+  }
+  const capEl = document.getElementById('tel');
+  const hl = s => (S.words || []).reduce((a, w) => a.split(w).join(`\u0001${w}\u0002`), s).replace(/\u0001/g, '<em>').replace(/\u0002/g, '</em>');
+  function telop(i, t) {
+    const L = TL.scenes[i].lines.find(l => l.who === 'N' && t >= l.start - 0.1 && t < l.end + 0.25);
+    if (!L) { capEl.innerHTML = ''; return; }
+    const cs = chunks(L.text), tot = cs.reduce((a, c) => a + c.length, 0);
+    const u = clamp((t - L.start) / (L.end - L.start)) * tot;
+    let acc = 0, k = 0;
+    for (; k < cs.length - 1; k++) { acc += cs[k].length; if (u < acc) break; }
+    const key = i + ':' + L.start + ':' + k;
+    if (capEl.dataset.key !== key) { capEl.dataset.key = key; capEl.innerHTML = `<span>${hl(cs[k])}</span>`; capEl.dataset.t0 = t; }
+    const a = clamp((t - +capEl.dataset.t0) / 0.12);
+    capEl.firstChild.style.transform = `scale(${lerp(0.86, 1, back(a))})`;
+  }
+  const orig = window.show;
+  window.show = (i, t) => {
+    orig(i, t);
+    const id = SCENES[i].id, c = camera(id, t), s = 1080 / c.w;
+    stage.setAttribute('viewBox', `${c.cx - 540 / s} ${c.cy - GEO.fy / s} ${1080 / s} ${GEO.h / s}`);
+    const bg = (S.bg && S.bg[id]) || C.paper;
+    stage.insertAdjacentHTML('afterbegin', `<rect x="-4000" y="-6000" width="10000" height="14000" fill="${bg}"/>`);
+    telop(i, t);
+  };
+})();
