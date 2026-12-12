@@ -23,10 +23,11 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | ice-cream-headache | アイスで頭がキーン | アップ済み | Claude | 2026-12-12 20:46 | x4P79hxE24o |
 | hiccup | しゃっくり | アップ済み | Claude | 2026-12-12 20:46 | oh9mvXy6Yo0 |
 | rainbow | 雨のあとのにじ | アップ済み | Duet | 2026-12-12 20:49 | sMeRru6BQ6s |
-| goosebumps | さむいと とりはだ | アップ済み | Claude | 2026-12-12 20:58 | （アップロード中） |
-| thunder | かみなりの ゴロゴロ | アップ済み | Claude | 2026-12-12 21:15 | （アップロード中） |
+| goosebumps | さむいと とりはだ | アップ済み | Claude | 2026-12-12 20:58 | WXMkE-rkHvU |
+| thunder | かみなりの ゴロゴロ | アップ済み | Claude | 2026-12-12 21:02 | NoBUt9mzApw |
 | soap-bubble | シャボン玉が丸いわけ | アップ済み | Duet | 2026-12-12 20:56 | nHSUhkmXgH0 |
 | dandelion | たんぽぽのわたげ | 作成中 | Duet | 2026-12-12 21:01 | |
 | sora | 夕やけはなぜ赤い | アップ済み | Claude | 2026-12-12 21:25 | （アップロード中） |
 | honeycomb | ハチの巣の六角形 | 作成中 | Duet | 2026-12-12 21:04 | |
 | pill-bug | ダンゴムシが丸くなるわけ | 作成中 | Duet | 2026-12-12 21:05 | |
+| straw | ストローでジュースが上がる | 作成中 | Claude | 2026-12-12 21:08 | |
