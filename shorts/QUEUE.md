@@ -32,9 +32,10 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | pill-bug | ダンゴムシが丸くなるわけ | アップ済み | Duet | 2026-12-12 21:05 | 2VnITbLtmC0 |
 | straw | ストローでジュースが上がる | アップ済み | Claude | 2026-12-12 21:09 | OGRmNrNJJyc |
 | autumn-leaves | 葉っぱが赤くなるわけ | アップ済み | Duet | 2026-12-12 21:08 | I1jeuJ5zI2w |
-| mirror | 鏡は左右反対？ | アップ済み | Claude | 2026-12-12 21:13 | （アップロード中） |
+| mirror | 鏡は左右反対？ | アップ済み | Claude | 2026-12-12 21:13 | vD7wgu_cchw |
 | moon | 月の形がかわるわけ | アップ済み | Duet | 2026-12-12 21:11 | jMiZIIKwRlg |
 | shadow | かげの長さがかわるわけ | 作成中 | Duet | 2026-12-12 21:12 | |
 | suction-cup | 吸盤がくっつくわけ | アップ済み | Claude | 2026-12-12 21:16 | （アップロード中） |
 | sea-salty | 海の水がしょっぱいわけ | 作成中 | Duet | 2026-12-12 21:14 | |
 | ice-melt | 氷が早くとける板 | 作成中 | Duet | 2026-12-12 21:16 | |
+| magnifying-glass | 虫めがねで大きく見える | 作成中 | Claude | 2026-12-12 21:16 | |
