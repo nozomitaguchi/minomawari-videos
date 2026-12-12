@@ -42,5 +42,5 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | airplane | 重い飛行機が飛べるわけ | アップ済み | Claude | 2026-12-12 21:24 | 0Zae-6aJwMU |
 | elevator | エレベーターが上がるしくみ | アップ済み | Claude | 2026-12-12 21:24 | liaqQkwkoJs |
 | recorded-voice | 録音した自分の声がちがう | アップ済み | Claude | 2026-12-12 21:28 | CvwvBdVMx0s |
-| sneeze | くしゃみが出るわけ | アップ済み | Claude | 2026-12-12 21:32 | アップロード中 |
+| sneeze | くしゃみが出るわけ | アップ済み | Claude | 2026-12-12 21:32 | Ndvy0etaQ18 |
 | nosebleed | 鼻血が出るわけ | アップ済み | Claude | 2026-12-12 21:35 | アップロード中 |
