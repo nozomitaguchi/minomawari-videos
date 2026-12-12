@@ -93,7 +93,7 @@ window.SHORT = {
       const pal = eio(prog(t, s2 + d2 * 0.3, 0.8)) * (1 - prog(t, boom - 0.2, 0.2));
       const glot = prog(t, boom - 0.1, 0.1);
       const inh = win(t, s1 + d1 * 0.2, s2 - 0.2, 0.4), exh = t > boom ? clamp(1 - (t - boom - 1.6) / 0.6) : 0;
-      out += put(P, sbody({ lung, palate: pal, glot, mouth: inh > 0.3 ? 0.8 : exh > 0.3 ? 1 : 0, eye: exh > 0.3 ? 'squint' : inh > 0.3 ? 'wide' : 'open' }));
+      out += put(P, sbody({ lung, palate: pal, glot, mouth: inh > 0.3 && t < s2 ? 0.8 : 0, eye: exh > 0.3 ? 'squint' : inh > 0.3 ? 'wide' : 'open' }));
       const [tx0, ty0] = at(P, 170, 65);
       STUCK.slice(0, 4).forEach(([x, y], i) => {
         const [sx, sy] = at(P, x, y);

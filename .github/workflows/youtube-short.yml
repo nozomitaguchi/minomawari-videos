@@ -16,6 +16,11 @@ on:
         options:
           - render-only
           - upload-private
+      again:
+        description: "上げ直すときだけ：v2 など（前のアップロードとは べつの記録になる。前の動画は Studio で消す）"
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -72,6 +77,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          AGAIN: ${{ inputs.again }}
         run: |
           python -m pip install 'google-api-python-client>=2,<3'
           python tools/youtube_upload_short.py upload "$SHORT"

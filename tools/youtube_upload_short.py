@@ -52,7 +52,10 @@ def main():
             body={"snippet": {"title": title, "description": desc, "categoryId": "27", "defaultLanguage": "ja", "defaultAudioLanguage": "ja"},
                   "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": True, "containsSyntheticMedia": False}},
             media_body=MediaFileUpload(str(path), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True))
-        reserve_upload(f"short-{name}")
+        again = os.environ.get("AGAIN", "").strip()
+        if again and not re.fullmatch(r"v[0-9]+", again):
+            raise SystemExit("again は v2 のように書いてください。")
+        reserve_upload(f"short-{name}" + (f"-{again}" if again else ""))
         res = None
         while res is None:
             _, res = req.next_chunk(num_retries=4)

@@ -68,6 +68,6 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- 'shorts/*/short_review.md'
           git diff --cached --quiet || git commit -m "ショートの検品: $(tr '\n' ' ' < /tmp/names.txt | cut -c1-120)"
-          git pull --rebase && git push
+          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep $((i * 5)); done
       - if: steps.review.outcome == 'failure'
         run: exit 1
