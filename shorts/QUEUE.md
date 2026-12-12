@@ -1,0 +1,24 @@
+# ショートの作業一覧（重複をふせぐための札）
+
+ショートを作る Claude は、**作りはじめる前に**ここに行を足して main に push する（＝そのテーマを確保）。
+push がぶつかったら `git pull --rebase` して、だれかが同じテーマを取っていないか見なおしてから、もう一度 push する。
+取られていたら、べつのテーマにする。
+
+- 状態：`作成中` → `アップ済み`（非公開アップロードが終わった）。やめたときは行を消す。
+- `作成中` のまま6時間以上たっている行は、止まったものとみなして引きついでよい（担当と時刻を書きかえる）。
+- テーマ名は本編のフォルダ名（slug）。`shorts/<slug>/` に作る。
+- 担当：`Claude`（このプロジェクトのスレッド）／`Duet`（Claude Duet）など、だれかわかる名前。
+- 時刻は日本時間。
+
+| テーマ（slug） | 題 | 状態 | 担当 | 開始 | YouTube |
+|---|---|---|---|---|---|
+| train-wheel-curve | 電車がカーブを曲がれるわけ | アップ済み | Claude | 2026-12-12 | b2BGed-BSTo |
+| star-twinkle | 星のキラキラ | アップ済み | Claude | 2026-12-12 | qyso9n_a3Z4 |
+| power-lines | 電線の鳥 | アップ済み | Claude | 2026-12-12 | bnNDay00h2M |
+| static-shock | 冬のドアノブのバチッ | アップ済み | Claude | 2026-12-12 | WTgF21UdGtI |
+| moon-follows-car | 車についてくる月 | アップ済み | Claude | 2026-12-12 | q8OkwY1OHSc |
+| supermarket-egg-chick | スーパーのたまご | アップ済み | Claude | 2026-12-12 | 6W62VsUinAs |
+| escalator | エスカレーターの消えた階段 | アップ済み | Claude | 2026-12-12 | |
+| finger-wrinkles | おふろで指がしわしわ | アップ済み | Claude | 2026-12-12 | |
+| ice-cream-headache | アイスで頭がキーン | 作成中 | Claude | 2026-12-12 20:46 | |
+| hiccup | しゃっくり | 作成中 | Claude | 2026-12-12 20:46 | |
