@@ -51,7 +51,7 @@ window.SHORT = {
       const a1 = win(t, cue(0) + 1.0, cue(1) - 0.1, 0.3);
       out += g(arrow2(290, 940, 190, 730, C.ink, 9) + arrow2(390, 940, 640, 860, C.ink, 9), { o: a1 });
       const L = eo(prog(t, cue(1) + 0.2, 1.4)), lo = prog(t, cue(1), 0.3);
-      [[190, 650, 790, 900], [190, 670, 860, 990], [185, 630, 720, 820]].forEach(([x1, y1, x2, y2], i) => { out += seg([x1, y1], [x2, y2], L, RB.ray, 12 - i * 2, 0.9 * lo); });
+      [[190, 650, 790, 900], [190, 670, 860, 990], [185, 630, 720, 820]].forEach(([x1, y1, x2, y2], i) => { out += seg([x1, y1], [x2, y2], L, RB.ray, 12 - i * 2, 0.9 * lo) + drop(x2, y2, 16, lo); });
       out += tag(300, 1030, 230, 900, 'せなかに おひさま', prog(t, cue(1) + 0.8, 0.3));
       out += tag(800, 905, 800, 1060, 'まえに あめつぶ', prog(t, cue(1) + (cueE(1) - cue(1)) * 0.5, 0.3), { col: C.blueUi });
       out += kidShow('B', t, 340, GY + 6, { s: 0.4, start: 0.2, n: 0, look: [7, -5], bubble: false });
