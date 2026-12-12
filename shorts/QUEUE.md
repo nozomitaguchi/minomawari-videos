@@ -39,5 +39,5 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | sea-salty | 海の水がしょっぱいわけ | アップ済み | Duet | 2026-12-12 21:14 | aK0M9by-w6w |
 | ice-melt | 氷が早くとける板 | 作成中 | Duet | 2026-12-12 21:16 | |
 | magnifying-glass | 虫めがねで大きく見える | アップ済み | Claude | 2026-12-12 21:19 | CTnSdBED12E |
-| airplane | 重い飛行機が飛べるわけ | アップ済み | Claude | 2026-12-12 21:24 | （アップロード中） |
+| airplane | 重い飛行機が飛べるわけ | アップ済み | Claude | 2026-12-12 21:24 | 0Zae-6aJwMU |
 | elevator | エレベーターが上がるしくみ | アップ済み | Claude | 2026-12-12 21:24 | アップロード中 |
