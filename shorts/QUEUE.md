@@ -31,7 +31,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | honeycomb | ハチの巣の六角形 | アップ済み | Duet | 2026-12-12 21:04 | UZgDuiOO2Q4 |
 | pill-bug | ダンゴムシが丸くなるわけ | アップ済み | Duet | 2026-12-12 21:05 | 2VnITbLtmC0 |
 | straw | ストローでジュースが上がる | アップ済み | Claude | 2026-12-12 21:09 | OGRmNrNJJyc |
-| autumn-leaves | 葉っぱが赤くなるわけ | 作成中 | Duet | 2026-12-12 21:08 | |
+| autumn-leaves | 葉っぱが赤くなるわけ | アップ済み | Duet | 2026-12-12 21:08 | I1jeuJ5zI2w |
 | mirror | 鏡は左右反対？ | アップ済み | Claude | 2026-12-12 21:13 | （アップロード中） |
 | moon | 月の形がかわるわけ | 作成中 | Duet | 2026-12-12 21:11 | |
 | shadow | かげの長さがかわるわけ | 作成中 | Duet | 2026-12-12 21:12 | |
