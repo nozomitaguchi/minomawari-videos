@@ -29,7 +29,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | dandelion | たんぽぽのわたげ | アップ済み | Duet | 2026-12-12 21:01 | aSy_TbJaAPI |
 | sora | 夕やけはなぜ赤い | アップ済み | Claude | 2026-12-12 21:06 | PpQ4avvvdkY |
 | honeycomb | ハチの巣の六角形 | アップ済み | Duet | 2026-12-12 21:04 | UZgDuiOO2Q4 |
-| pill-bug | ダンゴムシが丸くなるわけ | 作成中 | Duet | 2026-12-12 21:05 | |
+| pill-bug | ダンゴムシが丸くなるわけ | アップ済み | Duet | 2026-12-12 21:05 | 2VnITbLtmC0 |
 | straw | ストローでジュースが上がる | アップ済み | Claude | 2026-12-12 21:20 | （アップロード中） |
 | autumn-leaves | 葉っぱが赤くなるわけ | 作成中 | Duet | 2026-12-12 21:08 | |
 | mirror | 鏡は左右反対？ | 作成中 | Claude | 2026-12-12 21:10 | |
