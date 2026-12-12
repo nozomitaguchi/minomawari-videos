@@ -3,9 +3,10 @@
 (() => {
   const S = window.SHORT, LAY = window.LAYOUT || 'a';
   const keep = TL.scenes.map(s => s.id);
-  for (let i = SCENES.length - 1; i >= 0; i--) if (!keep.includes(SCENES[i].id)) SCENES.splice(i, 1);
-  for (const [id, draw] of Object.entries(S.override || {})) SCENES.find(s => s.id === id).draw = draw;
-  SCENES.push({ id: 'outro', draw: S.outro });
+  // TL の順に場面を作る：override にあれば それ（縦用に描いた場面）、なければ本編の場面
+  const src = Object.fromEntries(SCENES.map(s => [s.id, s]));
+  const ov = S.override || {};
+  SCENES.splice(0, SCENES.length, ...keep.map(id => id === 'outro' ? { id, draw: S.outro } : ov[id] ? { id, draw: ov[id] } : src[id]));
   if (SCENES.map(s => s.id).join() !== keep.join()) throw new Error('scene order mismatch: ' + SCENES.map(s => s.id));
 
   const GEO = { a: { top: 0, h: 1920, fy: 930 }, b: { top: 470, h: 900, fy: 450 }, v: { top: 0, h: 1920 } }[LAY];
