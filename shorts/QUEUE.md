@@ -36,7 +36,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | moon | 月の形がかわるわけ | アップ済み | Duet | 2026-12-12 21:11 | jMiZIIKwRlg |
 | shadow | かげの長さがかわるわけ | 作成中 | Duet | 2026-12-12 21:12 | |
 | suction-cup | 吸盤がくっつくわけ | アップ済み | Claude | 2026-12-12 21:16 | jI6klmGdZpc |
-| sea-salty | 海の水がしょっぱいわけ | 作成中 | Duet | 2026-12-12 21:14 | |
+| sea-salty | 海の水がしょっぱいわけ | アップ済み | Duet | 2026-12-12 21:14 | aK0M9by-w6w |
 | ice-melt | 氷が早くとける板 | 作成中 | Duet | 2026-12-12 21:16 | |
 | magnifying-glass | 虫めがねで大きく見える | アップ済み | Claude | 2026-12-12 21:19 | （アップロード中） |
 | airplane | 重い飛行機が飛べるわけ | 作成中 | Claude | 2026-12-12 21:19 | |
