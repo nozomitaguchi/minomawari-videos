@@ -32,9 +32,18 @@
   }
   // テロップ：「、」「。」で区切り、短いものはつなげて、声の長さを文字数で割りふる
   function chunks(s) {
-    const parts = s.replace(/\n/g, '').split(/(?<=[、。？！])/).filter(x => x.trim());
+    const cap = S.capMax || 13;
+    // 長すぎる区切りは、まん中に近い助詞（と・を・が・は・に・で・も）のあとで2つに分ける（1文字だけ次の行に落ちるのをふせぐ）
+    const split2 = p => {
+      const q = p.replace(/[、。？！]$/, '');
+      if (q.length <= cap + 1) return [p];
+      let best = -1;
+      for (let i = 3; i < q.length - 3; i++) if ('とをがはにでも'.includes(q[i]) && (best < 0 || Math.abs(i + 1 - q.length / 2) < Math.abs(best + 1 - q.length / 2))) best = i;
+      return best < 0 ? [p] : [p.slice(0, best + 1), p.slice(best + 1)];
+    };
+    const parts = s.replace(/\n/g, '').split(/(?<=[、。？！])/).filter(x => x.trim()).flatMap(split2);
     const out = [];
-    for (const p of parts) { if (out.length && (out[out.length - 1] + p).length <= (S.capMax || 13)) out[out.length - 1] += p; else out.push(p); }
+    for (const p of parts) { if (out.length && (out[out.length - 1] + p).length <= cap) out[out.length - 1] += p; else out.push(p); }
     return out.map(x => x.replace(/[、。]$/, ''));
   }
   const capEl = document.getElementById('tel');
