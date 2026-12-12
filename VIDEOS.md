@@ -176,26 +176,26 @@
 | firework-colors | 花火は、どうしていろんな色になるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/fireworks-colors.md)。2026-12-11 下調べで採用、同日に元記事を作成。見せ場の案：金属を強く熱すると、金属の種類ごとに決まった色の光を出す（炎色反応）、赤はストロンチウム、緑はバリウム、黄色はナトリウム、青は銅、白や銀色はアルミニウムやマグネシウム、金色はチタン、青を出すのはむずかしく、多くは青緑になる。注意：花火は大人といっしょに、水を用意してあそぶ。下調べ：[花火の色の違いはなぜ起きる？（HugKum）](https://hugkum.sho.jp/718026)） | 候補 |
 | fire-truck-red | 消防車は、どうして赤いの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/fire-truck-red.md)。2026-12-11 下調べで採用、同日に元記事を作成。既存の ambulance-rules に「消防車は朱色」の告示がある。見せ場の案：消防車の色は、国の決まり（道路運送車両の保安基準）で「朱色」と決められている、この決まりができたのは1951年、はっきりした理由はわかっていないが、外国から入ってきた消防のポンプや車が赤かったからといわれる、目立って注意をひく色、火を思わせて気をつけさせる色、という理由もあげられている。下調べ：[消防車はなぜ赤い？（東京消防庁 消防雑学事典）](https://www.tfd.metro.tokyo.lg.jp/learning/elib/qa/qa_65.html)） | 候補 |
 | bus-pshh | バスがとまると「プシュー」っていうのは、何の音？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/bus-air-brake.md)。2026-12-11 下調べで採用、同日に元記事を作成。見せ場の案：大きなバスやトラックは、ためておいた空気の力でブレーキを動かしている、とまってブレーキをかけるとき、ばねをおさえていた空気がぬけて「プシュー」と鳴る、走っているときの短い「プシュ」は、ブレーキをゆるめるときに空気を出す音、バスのドアの開け閉めや、乗りおりのときに車体をかたむけるのにも空気が使われている。注意：バスがとまるまで、席を立たない・近づかない。下調べ：[トラックやバスの「プシュー音」正体は？（乗りものニュース）](https://trafficnews.jp/post/94939)） | 候補 |
-| mixer-drum | ミキサー車はどうしてずっと回っているの？ | 記事作成待ち |
-| corn-silk | とうもろこしのヒゲは何のためにあるの？ | 記事作成待ち |
-| tadpole-tail | オタマジャクシのしっぽはどこに消えるの？ | 記事作成待ち |
-| kangaroo-pouch | カンガルーの赤ちゃんはどうやって袋に入るの？ | 記事作成待ち |
-| tissue-pop | ティッシュはどうして次の一枚が顔を出すの？ | 記事作成待ち |
-| piano-action | ピアノの鍵盤を押すと中で何が動くの？ | 記事作成待ち |
-| knit-loops | セーターはどうして糸よりずっと伸びるの？ | 記事作成待ち |
-| bottle-pitch | びんに水を足すと音は高くなる？低くなる？ | 記事作成待ち |
-| butter-cream | 生クリームを振り続けるとどうしてバターになるの？ | 記事作成待ち |
-| pineapple-gelatin | 生のパイナップルを入れるとゼリーが固まりにくいのはなぜ？ | 記事作成待ち |
-| peanut-underground | ピーナッツは花が咲いたあとどうやって土の中へ行くの？ | 記事作成待ち |
-| ladybug-wings | テントウムシの大きな羽はどこにしまってあるの？ | 記事作成待ち |
-| turtle-shell | カメは甲羅を脱げるの？ | 記事作成待ち |
-| duckling-waves | カモの赤ちゃんは一列で泳ぐと楽になるの？ | 記事作成待ち |
-| moon-jelly-growth | クラゲの赤ちゃんは最初から傘の形なの？ | 記事作成待ち |
-| tree-branch-height | 木が大きくなると低い枝も高くなるの？ | 記事作成待ち |
-| twin-fingerprints | そっくりな双子の指紋、どこを見れば違いがわかる？ | 記事作成待ち |
-| skating-spin | スケートのスピンは腕を縮めるとなぜ速くなるの？ | 記事作成待ち |
-| balloon-car | 車が発進するとヘリウム風船だけ前に傾くのはなぜ？ | 記事作成待ち |
-| slinky-drop | 伸ばしたばねを落とすと下の端だけ空中で止まるのはなぜ？ | 記事作成待ち |
+| mixer-drum | ミキサー車はどうしてずっと回っているの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/mixer-drum.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/mixer-truck/#t-mixer-drum)） | 候補 |
+| corn-silk | とうもろこしのヒゲは何のためにあるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/corn-silk.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/corn/#t-corn-silk)） | 候補 |
+| tadpole-tail | オタマジャクシのしっぽはどこに消えるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tadpole-tail.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/frog/#t-tadpole-tail)） | 候補 |
+| kangaroo-pouch | カンガルーの赤ちゃんはどうやって袋に入るの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/kangaroo-pouch.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/kangaroo/#t-kangaroo-pouch)） | 候補 |
+| tissue-pop | ティッシュはどうして次の一枚が顔を出すの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tissue-pop.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/tissue/#t-tissue-pop)） | 候補 |
+| piano-action | ピアノの鍵盤を押すと中で何が動くの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/piano-action.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/piano/#t-piano-action)） | 候補 |
+| knit-loops | セーターはどうして糸よりずっと伸びるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/knit-loops.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/clothes/#t-knit-loops)） | 候補 |
+| bottle-pitch | びんに水を足すと音は高くなる？低くなる？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/bottle-pitch.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/bottle/#t-bottle-pitch)） | 候補 |
+| butter-cream | 生クリームを振り続けるとどうしてバターになるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/butter-cream.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/butter/#t-butter-cream)） | 候補 |
+| pineapple-gelatin | 生のパイナップルを入れるとゼリーが固まりにくいのはなぜ？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/pineapple-gelatin.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/jelly/#t-pineapple-gelatin)） | 候補 |
+| peanut-underground | ピーナッツは花が咲いたあとどうやって土の中へ行くの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/peanut-underground.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/peanut/#t-peanut-underground)） | 候補 |
+| ladybug-wings | テントウムシの大きな羽はどこにしまってあるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/ladybug-wings.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/ladybug/#t-ladybug-wings)） | 候補 |
+| turtle-shell | カメは甲羅を脱げるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/turtle-shell.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/turtle/#t-turtle-shell)） | 候補 |
+| duckling-waves | カモの赤ちゃんは一列で泳ぐと楽になるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/duckling-waves.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/duck/#t-duckling-waves)） | 候補 |
+| moon-jelly-growth | クラゲの赤ちゃんは最初から傘の形なの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/moon-jelly-growth.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/jellyfish/#t-moon-jelly-growth)） | 候補 |
+| tree-branch-height | 木が大きくなると低い枝も高くなるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tree-branch-height.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/tree/#t-tree-branch-height)） | 候補 |
+| twin-fingerprints | そっくりな双子の指紋、どこを見れば違いがわかる？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/twin-fingerprints.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/fingers/#t-twin-fingerprints)） | 候補 |
+| skating-spin | スケートのスピンは腕を縮めるとなぜ速くなるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/skating-spin.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/skating/#t-skating-spin)） | 候補 |
+| balloon-car | 車が発進するとヘリウム風船だけ前に傾くのはなぜ？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/balloon-car.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/balloon/#t-balloon-car)） | 候補 |
+| slinky-drop | 伸ばしたばねを落とすと下の端だけ空中で止まるのはなぜ？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/slinky-drop.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/slinky/#t-slinky-drop)） | 候補 |
 
 ※ 問いの例は目安。元記事リンクがある行は、リンク先の問いをその動画で扱う。動画IDは制作フォルダ名として使う。
 
