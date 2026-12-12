@@ -18,7 +18,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | static-shock | 冬のドアノブのバチッ | アップ済み | Claude | 2026-12-12 | WTgF21UdGtI |
 | moon-follows-car | 車についてくる月 | アップ済み | Claude | 2026-12-12 | q8OkwY1OHSc |
 | supermarket-egg-chick | スーパーのたまご | アップ済み | Claude | 2026-12-12 | 6W62VsUinAs |
-| escalator | エスカレーターの消えた階段 | アップ済み | Claude | 2026-12-12 | |
+| escalator | エスカレーターの消えた階段 | アップ済み | Claude | 2026-12-12 | IP1fuDFVAu0 |
 | finger-wrinkles | おふろで指がしわしわ | アップ済み | Claude | 2026-12-12 | |
 | ice-cream-headache | アイスで頭がキーン | 作成中 | Claude | 2026-12-12 20:46 | |
 | hiccup | しゃっくり | 作成中 | Claude | 2026-12-12 20:46 | |
