@@ -21,5 +21,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | escalator | エスカレーターの消えた階段 | アップ済み | Claude | 2026-12-12 | IP1fuDFVAu0 |
 | finger-wrinkles | おふろで指がしわしわ | アップ済み | Claude | 2026-12-12 | ysM5FKB2LAQ |
 | ice-cream-headache | アイスで頭がキーン | アップ済み | Claude | 2026-12-12 20:46 | （アップロード中） |
-| hiccup | しゃっくり | 作成中 | Claude | 2026-12-12 20:46 | |
+| hiccup | しゃっくり | アップ済み | Claude | 2026-12-12 20:46 | （アップロード中） |
 | rainbow | 雨のあとのにじ | 作成中 | Duet | 2026-12-12 20:49 | |
+| goosebumps | さむいと とりはだ | 作成中 | Claude | 2026-12-12 20:53 | |
+| thunder | かみなりの ゴロゴロ | 作成中 | Claude | 2026-12-12 20:53 | |
