@@ -49,3 +49,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | white-breath-steam | 白い息とゆげ | アップ済み | Duet | 2026-12-13 08:23 | 6O7YP6pxx0w |
 | rain-snow | 雨と雪 | アップ済み | Duet | 2026-12-13 08:26 | uuV7trgi7hg |
 | mochi-puff | おもちがふくらむわけ | 作成中 | Duet | 2026-12-13 08:28 | |
+| sky-cloud-white | 雲の色 | 作成中 | Duet | 2026-12-13 08:31 | |
