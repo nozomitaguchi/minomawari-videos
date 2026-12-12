@@ -8,3 +8,4 @@
 - はじめに `shorts/lib/get_fonts.sh`（フォント）
 - 作り方：`python3 shorts/lib/build_timeline.py shorts/<名前>` → `python3 shorts/lib/mix.py shorts/<名前>` → `python3 shorts/lib/render.py shorts/<名前> v`（`… a snap 0:3 1:5` で静止画）
 - `shorts/escalator/` は最初の版（別のしくみ）
+- YouTube へは Actions「ショートを書き出して非公開アップロード」（.github/workflows/youtube-short.yml）。名前に shorts/ のフォルダ名、upload-private で非公開アップロード。タイトルと概要欄は shorts/<名前>/youtube-description.txt

@@ -8,6 +8,7 @@ LIB = pathlib.Path(__file__).resolve().parent
 d = pathlib.Path(sys.argv[1]).resolve(); LAY = sys.argv[2]
 cfg = json.load(open(d / 'short.json')); SRC = f"../../{cfg['src']}"
 FPS = 30; CHROME = os.environ.get('CHROME', '/usr/bin/google-chrome')
+if not os.path.exists(CHROME): CHROME = None  # Actions では playwright の chromium
 html = (LIB / 'short.html').read_text().replace('{{SRC}}', SRC).replace('{{LAYOUT}}', LAY)
 title = ''.join(f'<div class="t{k + 1}">{l}</div>' for k, l in enumerate(cfg['title']))
 html = html.replace('{{TITLE}}', title).replace('{{BRAND}}', cfg.get('brand', 'みのまわり図鑑'))

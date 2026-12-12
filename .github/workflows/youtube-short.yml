@@ -1,0 +1,70 @@
+name: ショートを書き出して非公開アップロード
+run-name: "short ${{ inputs.name }} / ${{ inputs.mode }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "shorts/ の中のフォルダ名 (例: train-wheel-curve)"
+        required: true
+        type: string
+      mode:
+        description: "render-only は書き出しだけ。upload-private で @minomawari-zukan に非公開アップロード（子ども向け：はい、合成コンテンツ：いいえ）"
+        required: true
+        type: choice
+        default: render-only
+        options:
+          - render-only
+          - upload-private
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-short-${{ inputs.name }}
+  cancel-in-progress: false
+
+jobs:
+  short:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      SHORT: ${{ inputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check
+        run: python tools/youtube_upload_short.py check "$SHORT"
+      - name: Install render dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install 'numpy>=2,<3' 'playwright>=1.50,<2'
+          python -m playwright install --with-deps chromium
+          sh shorts/lib/get_fonts.sh
+      - name: Render
+        run: |
+          SRC=$(python -c "import json,sys;print(json.load(open('shorts/'+sys.argv[1]+'/short.json'))['src'])" "$SHORT")
+          sh "$SRC/build_scenes.sh"
+          python shorts/lib/build_timeline.py "shorts/$SHORT"
+          python shorts/lib/mix.py "shorts/$SHORT"
+          python shorts/lib/render.py "shorts/$SHORT" v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ inputs.name }}
+          path: shorts/${{ inputs.name }}/${{ inputs.name }}_short_v.mp4
+          retention-days: 14
+          compression-level: 0
+      - name: Upload privately
+        if: inputs.mode == 'upload-private'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          python -m pip install 'google-api-python-client>=2,<3'
+          python tools/youtube_upload_short.py upload "$SHORT"
