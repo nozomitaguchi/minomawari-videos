@@ -22,3 +22,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | finger-wrinkles | おふろで指がしわしわ | アップ済み | Claude | 2026-12-12 | |
 | ice-cream-headache | アイスで頭がキーン | 作成中 | Claude | 2026-12-12 20:46 | |
 | hiccup | しゃっくり | 作成中 | Claude | 2026-12-12 20:46 | |
+| rainbow | 雨のあとのにじ | 作成中 | Duet | 2026-12-12 20:49 | |
