@@ -1,0 +1,12 @@
+{
+ "src": "star-twinkle",
+ "title": ["ほしは どうして", "<em>キラキラ</em> するの？"],
+ "scenes": [
+  {"id": "hook",    "lead": 0.4, "rows": [["N", 1, 0], ["N", 2, 0.4]], "tail": 0.5},
+  {"id": "bend",    "lead": 0.3, "rows": [["N", 8, 0]], "tail": 0.5},
+  {"id": "move",    "lead": 0.3, "rows": [["N", 12, 0], ["N", 13, 0.3], ["N", 14, 0.3], ["N", 15, 0.3]], "tail": 0.8},
+  {"id": "horizon", "lead": 0.3, "rows": [["N", 24, 0], ["N", 25, 0.3]], "tail": 0.8},
+  {"id": "space",   "lead": 0.3, "rows": [["N", 27, 0]], "tail": 1.0}
+ ],
+ "outro": {"dur": 2.8}
+}
