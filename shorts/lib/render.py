@@ -17,7 +17,9 @@ def page(p):
     b = p.chromium.launch(executable_path=CHROME)
     pg = b.new_page(viewport={"width": 1080, "height": 1920})
     errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
-    pg.goto(page_path.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
+    pg.goto(page_path.as_uri())
+    pg.evaluate("Promise.all([\"400 40px 'Mochiy Pop One'\", \"700 40px 'Zen Maru Gothic'\", \"900 40px 'Zen Maru Gothic'\"].map(f => document.fonts.load(f, 'あ')))")
+    pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
     if errs: raise SystemExit('\n'.join(errs))
     return b, pg
 

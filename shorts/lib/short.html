@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <style>
+  @font-face { font-family: 'Mochiy Pop One'; src: url('../lib/fonts/MochiyPopOne-Regular.ttf'); }
+  @font-face { font-family: 'Zen Maru Gothic'; font-weight: 700; src: url('../lib/fonts/ZenMaruGothic-Bold.ttf'); }
+  @font-face { font-family: 'Zen Maru Gothic'; font-weight: 900; src: url('../lib/fonts/ZenMaruGothic-Black.ttf'); }
   html, body { margin: 0; padding: 0; }
   body { width: 1080px; height: 1920px; overflow: hidden; position: relative; background: #fffaf0;
          font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
@@ -31,6 +34,14 @@
   body.b #head em { color: #ffd23f; }
   body.b #tel { top: 1420px; } body.b #tel span { font-size: 76px; color: #fff; }
   body.b #tel em { color: #ffd23f; }
+
+  body.v { font-family: 'Zen Maru Gothic', sans-serif; }
+  body.v #head { top: 96px; } body.v #brand { background: #ff5a4e; color: #fff; font-family: 'Zen Maru Gothic'; font-weight: 900; font-size: 34px; box-shadow: 0 6px 0 #c63a30; }
+  body.v #head .t1, body.v #head .t2, body.v #tel span { font-family: 'Mochiy Pop One', sans-serif; font-weight: 400; color: #fff;
+       -webkit-text-stroke: 18px #22305c; paint-order: stroke fill; text-shadow: 0 9px 0 #22305c; letter-spacing: 0.01em; }
+  body.v #head .t1 { margin-top: 22px; font-size: 70px; } body.v #head .t2 { font-size: 92px; margin-top: 4px; }
+  body.v #head em, body.v #tel em { color: #ffd21f; }
+  body.v #tel { top: 1300px; } body.v #tel span { font-size: 74px; line-height: 1.35; }
 </style>
 </head>
 <body class="{{LAYOUT}}">

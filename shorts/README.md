@@ -4,5 +4,7 @@
 
 - `shorts/<名前>/short.json`：本編（src）、上に出す問い（title）、使う行（rows。はぶく本編の行は `["X", 秒, 間]` で残す）
 - `shorts/<名前>/config.js`：カメラ（場面ごとの中心とはば）、テロップで黄色にすることば、こたえの場面
-- 作り方：`python3 shorts/lib/build_timeline.py shorts/<名前>` → `python3 shorts/lib/mix.py shorts/<名前>` → `python3 shorts/lib/render.py shorts/<名前> a`（a＝全面、b＝紺の上下帯。`… a snap 0:3 1:5` で静止画）
+- 縦の画面用に描いた場面（LAYOUT `v`）が本命。`config.js` の `override` に、本編の道具（線路・車輪など）を使って 1080×1920 で場面を描く。上 y 80〜380 は問い、下 y 1290〜 はテロップ。a・b（横長の場面を切りとる）は本人に「無理やり感」と言われたので使わない
+- はじめに `shorts/lib/get_fonts.sh`（フォント）
+- 作り方：`python3 shorts/lib/build_timeline.py shorts/<名前>` → `python3 shorts/lib/mix.py shorts/<名前>` → `python3 shorts/lib/render.py shorts/<名前> v`（`… a snap 0:3 1:5` で静止画）
 - `shorts/escalator/` は最初の版（別のしくみ）

@@ -8,7 +8,7 @@
   SCENES.push({ id: 'outro', draw: S.outro });
   if (SCENES.map(s => s.id).join() !== keep.join()) throw new Error('scene order mismatch: ' + SCENES.map(s => s.id));
 
-  const GEO = { a: { top: 0, h: 1920, fy: 930 }, b: { top: 470, h: 900, fy: 450 } }[LAY];
+  const GEO = { a: { top: 0, h: 1920, fy: 930 }, b: { top: 470, h: 900, fy: 450 }, v: { top: 0, h: 1920 } }[LAY];
   const stage = document.getElementById('stage');
   stage.setAttribute('preserveAspectRatio', 'none');
   Object.assign(stage.style, { position: 'absolute', left: '0px', top: GEO.top + 'px', width: '1080px', height: GEO.h + 'px' });
@@ -53,7 +53,16 @@
   const orig = window.show;
   window.show = (i, t) => {
     orig(i, t);
-    const id = SCENES[i].id, c = camera(id, t), s = 1080 / c.w;
+    const id = SCENES[i].id;
+    if (LAY === 'v') {
+      // 縦の画面用に描いた場面：そのまま 1080×1920。本編の場面がえ（1920×1080 の幕）は消して、全面で出し入れする
+      stage.setAttribute('viewBox', '0 0 1080 1920');
+      const D = sceneDur(i), last = SCENES.length - 1;
+      const edge = i === 0 ? 1 - prog(t, D - 0.25, 0.25) : i === last ? prog(t, 0, 0.25) : Math.min(prog(t, 0, 0.25), 1 - prog(t, D - 0.25, 0.25));
+      stage.innerHTML = DEFS + SCENES[i].draw(t) + (edge < 1 ? `<rect width="1080" height="1920" fill="#fff" opacity="${(1 - edge) * 0.85}"/>` : '');
+      telop(i, t); return;
+    }
+    const c = camera(id, t), s = 1080 / c.w;
     stage.setAttribute('viewBox', `${c.cx - 540 / s} ${c.cy - GEO.fy / s} ${1080 / s} ${GEO.h / s}`);
     const bg = (S.bg && S.bg[id]) || C.paper;
     stage.insertAdjacentHTML('afterbegin', `<rect x="-4000" y="-6000" width="10000" height="14000" fill="${bg}"/>`);
