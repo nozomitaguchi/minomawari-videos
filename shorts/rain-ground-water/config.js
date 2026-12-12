@@ -50,7 +50,7 @@ window.SHORT = {
         for (let i = 0; i < 6; i++) { const f = (t * 1.3 + rnd(i, 23)) % 1; a += dropG(X + 90 + i * 145, Y - 100 + f * 90, 13, RG.water, Math.min(1, f * 5, (1 - f) * 5)); }
         const gx = X + R + 2 + 4 * st, gy = Y + R + 2;
         a += tag(gx, gy + st * 0.88 * 2, 790, 1140, 'つぶ', prog(t, c0 + 0.6, 0.3), { col: RG.soilDk, size: 42 });
-        a += tag(gx - st / 2, gy + st * 0.88 * 3 - st * 0.44, 300, 1140, 'すきま', prog(t, c0 + d0 * 0.5, 0.3), { col: RG.waterDk, size: 42 });
+        a += tag(gx + st / 2, gy + st * 0.88 / 3 + 4, 300, 1140, 'すきま', prog(t, c0 + d0 * 0.5, 0.3), { col: RG.waterDk, size: 42 });
         out += g(a, { o: aO });
       }
       const bO = prog(t, c1 - 0.2, 0.4);
