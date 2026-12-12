@@ -1,0 +1,73 @@
+name: ショートの検品
+run-name: "short review ${{ inputs.names }}"
+
+# 書き出したショートを Gemini に見せて、声・字幕・絵・概要欄が合っているかを確かめる。
+# 結果は shorts/<名前>/short_review.md に入る。問題があれば、この実行は失敗になる。
+# 動画は、アップロードのときに残した書き出し（Artifacts）を使う。なければ、ここで書き出す。
+
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: "shorts/ の中のフォルダ名（空白で区切って複数）。all で全部"
+        required: true
+        default: all
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: short-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install render dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install 'numpy>=2,<3' 'playwright>=1.50,<2'
+          python -m playwright install --with-deps chromium
+          sh shorts/lib/get_fonts.sh
+      - name: Get the videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAMES: ${{ inputs.names }}
+        run: |
+          if [ "$NAMES" = all ]; then NAMES=$(ls shorts/*/youtube-description.txt | cut -d/ -f2); fi
+          echo "$NAMES" | tr ' ' '\n' | sed '/^$/d' > /tmp/names.txt
+          while read -r N; do
+            URL=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=short-$N&per_page=5" --jq '[.artifacts[]|select(.expired|not)][0].archive_download_url // empty')
+            if [ -n "$URL" ]; then
+              gh api "$URL" > /tmp/a.zip && unzip -o -q /tmp/a.zip -d "shorts/$N" && echo "$N: アップロードしたときの書き出しを使う" && continue
+            fi
+            echo "$N: 書き出しがないので、ここで書き出す"
+            SRC=$(python -c "import json,sys;print(json.load(open('shorts/'+sys.argv[1]+'/short.json'))['src'])" "$N")
+            sh "$SRC/build_scenes.sh" && python shorts/lib/build_timeline.py "shorts/$N" && python shorts/lib/mix.py "shorts/$N" && python shorts/lib/render.py "shorts/$N" v
+          done < /tmp/names.txt
+      - name: Review
+        id: review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_LISTEN_KEY: ${{ secrets.GEMINI_LISTEN_KEY }}
+        run: python tools/review_short.py $(cat /tmp/names.txt) | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash -o pipefail {0}
+        continue-on-error: true
+      - name: Save the review
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- 'shorts/*/short_review.md'
+          git diff --cached --quiet || git commit -m "ショートの検品: $(tr '\n' ' ' < /tmp/names.txt | cut -c1-120)"
+          git pull --rebase && git push
+      - if: steps.review.outcome == 'failure'
+        run: exit 1
