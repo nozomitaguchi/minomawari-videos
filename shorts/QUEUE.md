@@ -43,4 +43,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | elevator | エレベーターが上がるしくみ | アップ済み | Claude | 2026-12-12 21:24 | liaqQkwkoJs |
 | recorded-voice | 録音した自分の声がちがう | アップ済み | Claude | 2026-12-12 21:28 | CvwvBdVMx0s |
 | sneeze | くしゃみが出るわけ | アップ済み | Claude | 2026-12-12 21:32 | アップロード中 |
-| nosebleed | 鼻血が出るわけ | 作成中 | Claude | 2026-12-12 21:35 | |
+| nosebleed | 鼻血が出るわけ | アップ済み | Claude | 2026-12-12 21:35 | アップロード中 |
