@@ -31,10 +31,10 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | honeycomb | ハチの巣の六角形 | アップ済み | Duet | 2026-12-12 21:04 | UZgDuiOO2Q4 |
 | pill-bug | ダンゴムシが丸くなるわけ | アップ済み | Duet | 2026-12-12 21:05 | 2VnITbLtmC0 |
 | straw | ストローでジュースが上がる | アップ済み | Claude | 2026-12-12 21:09 | OGRmNrNJJyc |
-| autumn-leaves | 葉っぱが赤くなるわけ | アップ済み | Duet | 2026-12-12 21:08 | I1jeuJ5zI2w |
+| autumn-leaves | 葉っぱが赤くなるわけ | アップ済み | Duet | 2026-12-12 21:08 | xneYFPNTcF4 |
 | mirror | 鏡は左右反対？ | アップ済み | Claude | 2026-12-12 21:13 | vD7wgu_cchw |
-| moon | 月の形がかわるわけ | アップ済み | Duet | 2026-12-12 21:11 | jMiZIIKwRlg |
-| shadow | かげの長さがかわるわけ | 作成中 | Duet | 2026-12-12 21:12 | |
+| moon | 月の形がかわるわけ | アップ済み | Duet | 2026-12-12 21:11 | -tfNBuZ2aa0 |
+| shadow | かげの長さがかわるわけ | アップ済み | Duet | 2026-12-12 21:12 | nPMFhTtRuLw |
 | suction-cup | 吸盤がくっつくわけ | アップ済み | Claude | 2026-12-12 21:16 | jI6klmGdZpc |
 | sea-salty | 海の水がしょっぱいわけ | アップ済み | Duet | 2026-12-12 21:14 | aK0M9by-w6w |
 | ice-melt | 氷が早くとける板 | アップ済み | Duet | 2026-12-12 21:16 | rcF3iAApqa0 |
@@ -48,6 +48,6 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | wind | 風がふくわけ | アップ済み | Duet | 2026-12-13 08:19 | RaCCzOM8q-Y |
 | white-breath-steam | 白い息とゆげ | アップ済み | Duet | 2026-12-13 08:23 | 6O7YP6pxx0w |
 | rain-snow | 雨と雪 | アップ済み | Duet | 2026-12-13 08:26 | uuV7trgi7hg |
-| mochi-puff | おもちがふくらむわけ | 作成中 | Duet | 2026-12-13 08:28 | |
+| mochi-puff | おもちがふくらむわけ | アップ済み | Duet | 2026-12-13 08:28 | mvWnqZtmgcE |
 | sky-cloud-white | 雲の色 | アップ済み | Duet | 2026-12-13 08:31 | P65Ujx-zbF4 |
 | rain-ground-water | 雨水のゆくえ | 作成中 | Duet | 2026-12-13 08:40 | |
