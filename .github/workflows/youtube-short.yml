@@ -60,6 +60,13 @@ jobs:
           path: shorts/${{ inputs.name }}/${{ inputs.name }}_short_v.mp4
           retention-days: 14
           compression-level: 0
+      - name: Review (voice, captions, pictures, description)
+        # 声・字幕・絵・概要欄が合っていないものは、アップロードしない（tools/review_short.py）
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_LISTEN_KEY: ${{ secrets.GEMINI_LISTEN_KEY }}
+        run: python tools/review_short.py "$SHORT" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash -o pipefail {0}
       - name: Upload privately
         if: inputs.mode == 'upload-private'
         env:

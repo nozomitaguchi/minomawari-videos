@@ -11,3 +11,8 @@
 - 作り方：`python3 shorts/lib/build_timeline.py shorts/<名前>` → `python3 shorts/lib/mix.py shorts/<名前>` → `python3 shorts/lib/render.py shorts/<名前> v`（`… a snap 0:3 1:5` で静止画）
 - `shorts/escalator/` は最初の版（別のしくみ）
 - YouTube へは Actions「ショートを書き出して非公開アップロード」（.github/workflows/youtube-short.yml）。名前に shorts/ のフォルダ名、upload-private で非公開アップロード。タイトルと概要欄は shorts/<名前>/youtube-description.txt
+
+## 検品（声・字幕・絵・概要欄）
+- `youtube-short.yml` は、アップロードの前に `tools/review_short.py` で動画を Gemini に見せて、声と字幕、声と絵、概要欄の説明が合っているかを確かめる。問題があればアップロードしない（Actions の Summary に理由が出る）。
+- これまでの本をまとめて見るときは Actions の「ショートの検品」（short-review.yml、names に all か名前）。結果は `shorts/<名前>/short_review.md`。
+- 概要欄には、ショートの中で声か絵で出てくることだけを書く（本編にしかない話は書かない）。
