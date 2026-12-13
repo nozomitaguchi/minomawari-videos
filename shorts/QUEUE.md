@@ -43,7 +43,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | elevator | エレベーターが上がるしくみ | アップ済み | Claude | 2026-12-12 21:24 | liaqQkwkoJs |
 | recorded-voice | 録音した自分の声がちがう | アップ済み | Claude | 2026-12-12 21:28 | CvwvBdVMx0s |
 | sneeze | くしゃみが出るわけ | アップ済み | Claude | 2026-12-12 21:32 | Ndvy0etaQ18 |
-| nosebleed | 鼻血が出るわけ | アップ済み | Claude | 2026-12-12 21:35 | アップロード中 |
+| nosebleed | 鼻血が出るわけ | アップ済み | Claude | 2026-12-12 21:35 | 3EZzsPMFcPY |
 | snow-white | 雪が白いわけ | アップ済み | Duet | 2026-12-13 08:17 | 7pYWRP7MRE0 |
 | wind | 風がふくわけ | アップ済み | Duet | 2026-12-13 08:19 | RaCCzOM8q-Y |
 | white-breath-steam | 白い息とゆげ | アップ済み | Duet | 2026-12-13 08:23 | 6O7YP6pxx0w |
