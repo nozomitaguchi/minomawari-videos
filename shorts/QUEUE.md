@@ -42,7 +42,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | airplane | 重い飛行機が飛べるわけ | アップ済み | Claude | 2026-12-12 21:24 | 0Zae-6aJwMU |
 | elevator | エレベーターが上がるしくみ | アップ済み | Claude | 2026-12-12 21:24 | liaqQkwkoJs |
 | recorded-voice | 録音した自分の声がちがう | アップ済み | Claude | 2026-12-12 21:28 | CvwvBdVMx0s |
-| sneeze | くしゃみが出るわけ | アップ済み | Claude | 2026-12-12 21:32 | Ndvy0etaQ18 |
+| sneeze | くしゃみが出るわけ | アップ済み | Claude | 2026-12-12 21:32 | fGvXLqLRN-Q（v2。旧 Ndvy0etaQ18 は消す） |
 | nosebleed | 鼻血が出るわけ | アップ済み | Claude | 2026-12-12 21:35 | anvIT9COSjE（v2。旧 3EZzsPMFcPY は消す） |
 | snow-white | 雪が白いわけ | アップ済み | Duet | 2026-12-13 08:17 | 7pYWRP7MRE0 |
 | wind | 風がふくわけ | アップ済み | Duet | 2026-12-13 08:19 | RaCCzOM8q-Y |
