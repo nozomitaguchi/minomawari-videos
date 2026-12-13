@@ -12,43 +12,43 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 
 | テーマ（slug） | 題 | 状態 | 担当 | 開始 | YouTube |
 |---|---|---|---|---|---|
-| train-wheel-curve | 電車がカーブを曲がれるわけ | アップ済み | Claude | 2026-12-12 | b2BGed-BSTo |
-| star-twinkle | 星のキラキラ | アップ済み | Claude | 2026-12-12 | qyso9n_a3Z4 |
+| train-wheel-curve | 電車がカーブを曲がれるわけ | アップ済み | Claude | 2026-12-12 | SfNnSYkVBms（v2。旧 b2BGed-BSTo は消す） |
+| star-twinkle | 星のキラキラ | アップ済み | Claude | 2026-12-12 | b54Ve-7tRfw（v2。旧 qyso9n_a3Z4 は消す） |
 | power-lines | 電線の鳥 | アップ済み | Claude | 2026-12-12 | bnNDay00h2M |
-| static-shock | 冬のドアノブのバチッ | アップ済み | Claude | 2026-12-12 | WTgF21UdGtI |
+| static-shock | 冬のドアノブのバチッ | アップ済み | Claude | 2026-12-12 | 08cj0qlyArA（v2。旧 WTgF21UdGtI は消す） |
 | moon-follows-car | 車についてくる月 | アップ済み | Claude | 2026-12-12 | q8OkwY1OHSc |
-| supermarket-egg-chick | スーパーのたまご | アップ済み | Claude | 2026-12-12 | 6W62VsUinAs |
-| escalator | エスカレーターの消えた階段 | アップ済み | Claude | 2026-12-12 | IP1fuDFVAu0 |
-| finger-wrinkles | おふろで指がしわしわ | アップ済み | Claude | 2026-12-12 | ysM5FKB2LAQ |
+| supermarket-egg-chick | スーパーのたまご | アップ済み | Claude | 2026-12-12 | aSG93DuZJLk（v2。旧 6W62VsUinAs は消す） |
+| escalator | エスカレーターの消えた階段 | アップ済み | Claude | 2026-12-12 | ofrZrtExkqc（v2。旧 IP1fuDFVAu0 は消す） |
+| finger-wrinkles | おふろで指がしわしわ | アップ済み | Claude | 2026-12-12 | y9SYwkByWPE（v2。旧 ysM5FKB2LAQ は消す） |
 | ice-cream-headache | アイスで頭がキーン | アップ済み | Claude | 2026-12-12 20:46 | x4P79hxE24o |
-| hiccup | しゃっくり | アップ済み | Claude | 2026-12-12 20:46 | oh9mvXy6Yo0 |
+| hiccup | しゃっくり | アップ済み | Claude | 2026-12-12 20:46 | lVsBwgXMMi0（v2。旧 oh9mvXy6Yo0 は消す） |
 | rainbow | 雨のあとのにじ | アップ済み | Duet | 2026-12-12 20:49 | sMeRru6BQ6s |
-| goosebumps | さむいと とりはだ | アップ済み | Claude | 2026-12-12 20:58 | WXMkE-rkHvU |
-| thunder | かみなりの ゴロゴロ | アップ済み | Claude | 2026-12-12 21:02 | NoBUt9mzApw |
-| soap-bubble | シャボン玉が丸いわけ | アップ済み | Duet | 2026-12-12 20:56 | nHSUhkmXgH0 |
+| goosebumps | さむいと とりはだ | アップ済み | Claude | 2026-12-12 20:58 | LO0T2DgTCG0（v2。旧 WXMkE-rkHvU は消す） |
+| thunder | かみなりの ゴロゴロ | アップ済み | Claude | 2026-12-12 21:02 | _D7hFntT26Q（v2。旧 NoBUt9mzApw は消す） |
+| soap-bubble | シャボン玉が丸いわけ | アップ済み | Duet | 2026-12-12 20:56 | 6-4oNctS0KI（v2。旧 nHSUhkmXgH0 は消す） |
 | dandelion | たんぽぽのわたげ | アップ済み | Duet | 2026-12-12 21:01 | aSy_TbJaAPI |
 | sora | 夕やけはなぜ赤い | アップ済み | Claude | 2026-12-12 21:06 | PpQ4avvvdkY |
-| honeycomb | ハチの巣の六角形 | アップ済み | Duet | 2026-12-12 21:04 | UZgDuiOO2Q4 |
+| honeycomb | ハチの巣の六角形 | アップ済み | Duet | 2026-12-12 21:04 | gKGV9pnqq30（v2。旧 UZgDuiOO2Q4 は消す） |
 | pill-bug | ダンゴムシが丸くなるわけ | アップ済み | Duet | 2026-12-12 21:05 | 2VnITbLtmC0 |
-| straw | ストローでジュースが上がる | アップ済み | Claude | 2026-12-12 21:09 | OGRmNrNJJyc |
+| straw | ストローでジュースが上がる | アップ済み | Claude | 2026-12-12 21:09 | 4rtHKRzL76g（v2。旧 OGRmNrNJJyc は消す） |
 | autumn-leaves | 葉っぱが赤くなるわけ | アップ済み | Duet | 2026-12-12 21:08 | xneYFPNTcF4 |
 | mirror | 鏡は左右反対？ | アップ済み | Claude | 2026-12-12 21:13 | vD7wgu_cchw |
 | moon | 月の形がかわるわけ | アップ済み | Duet | 2026-12-12 21:11 | -tfNBuZ2aa0 |
 | shadow | かげの長さがかわるわけ | アップ済み | Duet | 2026-12-12 21:12 | nPMFhTtRuLw |
-| suction-cup | 吸盤がくっつくわけ | アップ済み | Claude | 2026-12-12 21:16 | jI6klmGdZpc |
+| suction-cup | 吸盤がくっつくわけ | アップ済み | Claude | 2026-12-12 21:16 | 25OLI6r765w（v2。旧 jI6klmGdZpc は消す） |
 | sea-salty | 海の水がしょっぱいわけ | アップ済み | Duet | 2026-12-12 21:14 | aK0M9by-w6w |
 | ice-melt | 氷が早くとける板 | アップ済み | Duet | 2026-12-12 21:16 | rcF3iAApqa0 |
-| magnifying-glass | 虫めがねで大きく見える | アップ済み | Claude | 2026-12-12 21:19 | CTnSdBED12E |
+| magnifying-glass | 虫めがねで大きく見える | アップ済み | Claude | 2026-12-12 21:19 | rWezvk4VXBk（v2。旧 CTnSdBED12E は消す） |
 | airplane | 重い飛行機が飛べるわけ | アップ済み | Claude | 2026-12-12 21:24 | 0Zae-6aJwMU |
 | elevator | エレベーターが上がるしくみ | アップ済み | Claude | 2026-12-12 21:24 | liaqQkwkoJs |
 | recorded-voice | 録音した自分の声がちがう | アップ済み | Claude | 2026-12-12 21:28 | CvwvBdVMx0s |
 | sneeze | くしゃみが出るわけ | アップ済み | Claude | 2026-12-12 21:32 | Ndvy0etaQ18 |
-| nosebleed | 鼻血が出るわけ | アップ済み | Claude | 2026-12-12 21:35 | 3EZzsPMFcPY |
+| nosebleed | 鼻血が出るわけ | アップ済み | Claude | 2026-12-12 21:35 | anvIT9COSjE（v2。旧 3EZzsPMFcPY は消す） |
 | snow-white | 雪が白いわけ | アップ済み | Duet | 2026-12-13 08:17 | 7pYWRP7MRE0 |
 | wind | 風がふくわけ | アップ済み | Duet | 2026-12-13 08:19 | RaCCzOM8q-Y |
-| white-breath-steam | 白い息とゆげ | アップ済み | Duet | 2026-12-13 08:23 | 6O7YP6pxx0w |
+| white-breath-steam | 白い息とゆげ | アップ済み | Duet | 2026-12-13 08:23 | qRqetSYQmE8（v2。旧 6O7YP6pxx0w は消す） |
 | rain-snow | 雨と雪 | アップ済み | Duet | 2026-12-13 08:26 | uuV7trgi7hg |
-| mochi-puff | おもちがふくらむわけ | アップ済み | Duet | 2026-12-13 08:28 | mvWnqZtmgcE |
+| mochi-puff | おもちがふくらむわけ | アップ済み | Duet | 2026-12-13 08:28 | RqS9E-SX-bE（v2。旧 mvWnqZtmgcE は消す） |
 | sky-cloud-white | 雲の色 | アップ済み | Duet | 2026-12-13 08:31 | P65Ujx-zbF4 |
-| rain-ground-water | 雨水のゆくえ | 作成中 | Duet | 2026-12-13 08:40 | |
+| rain-ground-water | 雨水のゆくえ | 作成中 | Duet | 2026-12-13 08:40 |  |
 | winter-trees | 冬の木 | 作成中 | Duet | 2026-12-13 08:46 | |
