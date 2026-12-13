@@ -115,7 +115,9 @@ window.SHORT = {
       if (o2 > 0) {
         const [rx, ry] = at(P, 113, 77);
         out += `<circle cx="${rx}" cy="${ry}" r="44" fill="none" stroke="${SZ.cmd}" stroke-width="6" stroke-dasharray="12 9" opacity="${o2}"/>`;
-        out += pointer(740, 520, rx + 40, ry - 10, SZ.cmd, o2) + g(BIG('のどちんこで', 48, SZ.cmd) + g(BIG('みちを ふさぐ', 48, SZ.cmd), { y: 62 }), { x: 810, y: 500, o: o2 });
+        const [ux, uy0] = at(P, 126, 70), [, uy1] = at(P, 126, 86), dk = eio(prog(t, s2 + d2 * 0.3, 0.8));
+        out += arrow(ux - 100, uy0 - 10, ux - 100, lerp(uy0, uy1 + 10, dk), SZ.cmd, 13, 1, o2);
+        out += pointer(640, 590, rx + 40, ry, SZ.cmd, o2) + g(BIG('のどちんこが さがって', 44, SZ.cmd) + g(BIG('みちを ふさぐ', 44, SZ.cmd), { y: 58 }), { x: 800, y: 470, o: o2 });
       }
       if (exh > 0) {
         out += put(P, flow(OUT_NOSE, t - boom, { col: SZ.out, n: 9, sp: 2.2, r: 3.2, o: exh }));
