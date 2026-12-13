@@ -8,6 +8,24 @@ SRC = d.parent.parent / cfg['src']
 NAR = [l for l in json.load(open(SRC / 'narration.json'))['lines'] if l['who'] == 'N']
 def dur(f):
     w = wave.open(str(SRC / 'lines' / f)); return w.getnframes() / w.getframerate()
+def pauses(f):
+    # 声の とちゅうの 息つぎ（0.12秒以上 しずかな所）の まん中の時刻。テロップの切れ目を ここに合わせる
+    import numpy as np
+    w = wave.open(str(SRC / 'lines' / f)); sr = w.getframerate(); ch = w.getnchannels()
+    a = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32)
+    if ch > 1: a = a.reshape(-1, ch).mean(1)
+    hop = int(sr * 0.02); n = len(a) // hop
+    if n < 3: return []
+    r = np.sqrt((a[:n * hop].reshape(n, hop) ** 2).mean(1)); thr = max(r.max() * 0.06, 1e-6)
+    loud = np.where(r >= thr)[0]
+    if len(loud) == 0: return []
+    out, run = [], None
+    for i in range(loud[0], loud[-1] + 1):
+        if r[i] < thr: run = i if run is None else run
+        else:
+            if run is not None and i - run >= 6: out.append(round((run + i) / 2 * 0.02, 2))
+            run = None
+    return out
 out, total = [], 0.0
 for sc in cfg['scenes']:
     t, lines = sc.get('lead', 0.3), []
@@ -16,7 +34,7 @@ for sc in cfg['scenes']:
         if who == 'N': f = f'N_{ref:02d}.wav'; dd = dur(f); txt = NAR[ref]['text']
         elif who == 'X': f = None; dd = ref; txt = ''
         else: f = None; dd = 1.4; txt = ref
-        lines.append(dict(who=who, file=f, text=txt, start=round(t, 3), end=round(t + dd, 3)))
+        lines.append(dict(who=who, file=f, text=txt, start=round(t, 3), end=round(t + dd, 3), **({'pauses': pauses(f)} if who == 'N' else {})))
     sdur = round(max(l['end'] for l in lines) + sc.get('tail', 0.6), 3)
     out.append(dict(id=sc['id'], dur=sdur, lines=lines)); total += sdur
 out.append(dict(id='outro', dur=cfg['outro']['dur'], lines=[])); total += cfg['outro']['dur']

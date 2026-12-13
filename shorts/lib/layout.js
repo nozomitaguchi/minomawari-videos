@@ -34,14 +34,15 @@
   function chunks(s) {
     const cap = S.capMax || 13;
     // 長すぎる区切りは、まん中に近い助詞（と・を・が・は・に・で・も）のあとで2つに分ける（1文字だけ次の行に落ちるのをふせぐ）
+    const hira = ch => /[\u3041-\u309f]/.test(ch);
     const split2 = p => {
       const q = p.replace(/[、。？！]$/, '');
       if (q.length <= cap + 1) return [p];
       let best = -1;
-      for (let i = 3; i < q.length - 3; i++) if ('とをがはにでも'.includes(q[i]) && (best < 0 || Math.abs(i + 1 - q.length / 2) < Math.abs(best + 1 - q.length / 2))) best = i;
+      for (let i = 3; i < q.length - 3; i++) if ('とをがはにでも'.includes(q[i]) && !(hira(q[i - 1]) && hira(q[i + 1])) && !'っゃゅょぁぃぅぇぉんらりるれろはもうわ'.includes(q[i + 1]) && (best < 0 || Math.abs(i + 1 - q.length / 2) < Math.abs(best + 1 - q.length / 2))) best = i;
       return best < 0 ? [p] : [p.slice(0, best + 1), p.slice(best + 1)];
     };
-    const parts = s.replace(/\n/g, '').split(/(?<=[、。？！])/).filter(x => x.trim()).flatMap(split2);
+    const parts = s.replace(/\n/g, '').split(/(?<=[、。？！])(?![」』）])/).filter(x => x.trim()).flatMap(split2);
     const out = [];
     for (const p of parts) { if (out.length && (out[out.length - 1] + p).length <= cap) out[out.length - 1] += p; else out.push(p); }
     return out.map(x => x.replace(/[、。]$/, ''));
@@ -51,10 +52,17 @@
   function telop(i, t) {
     const L = TL.scenes[i].lines.find(l => l.who === 'N' && t >= l.start - 0.1 && t < l.end + 0.25);
     if (!L) { capEl.innerHTML = ''; return; }
-    const cs = chunks(L.text), tot = cs.reduce((a, c) => a + c.length, 0);
-    const u = clamp((t - L.start) / (L.end - L.start)) * tot;
-    let acc = 0, k = 0;
-    for (; k < cs.length - 1; k++) { acc += cs[k].length; if (u < acc) break; }
+    const cs = chunks(L.text), tot = cs.reduce((a, c) => a + c.length, 0), D = L.end - L.start;
+    // 区切りの時刻：文字数でわりふった時刻を、声の息つぎ（L.pauses、行の頭からの秒）のいちばん近いところへ寄せる
+    const bounds = []; let acc = 0, prev = 0;
+    for (let j = 0; j < cs.length - 1; j++) {
+      acc += cs[j].length; let b = D * acc / tot;
+      const ps = (L.pauses || []).filter(p => p > prev + 0.3 && Math.abs(p - b) < 0.9);
+      if (ps.length) b = ps.reduce((x, y) => Math.abs(y - b) < Math.abs(x - b) ? y : x);
+      bounds.push(b); prev = b;
+    }
+    let k = 0;
+    while (k < bounds.length && t - L.start >= bounds[k]) k++;
     const key = i + ':' + L.start + ':' + k;
     if (capEl.dataset.key !== key) { capEl.dataset.key = key; capEl.innerHTML = `<span>${hl(cs[k])}</span>`; capEl.dataset.t0 = t; }
     const a = clamp((t - +capEl.dataset.t0) / 0.12);

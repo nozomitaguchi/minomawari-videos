@@ -102,8 +102,6 @@ window.SHORT = {
           const L = 3.72 * 130, y = 880 + 2 * 110;
           b += `<rect x="172" y="${y - 34}" width="${L + 16}" height="68" rx="20" fill="none" stroke="${C.red}" stroke-width="7" opacity="${best}"/>`;
           b += pop(badge('いちばん みじかい！', { fill: C.red, size: 52, pad: 46 }), t, c2 + 0.6, 540, 440);
-          b += pop(waxFlake(0, 0, 1.2, -8), t, c2 + 1.8, 105, 1215) + pop(honeyDrop(0, -6, 0.85), t, c2 + 1.9, 975, 1215);
-          b += g(badge('ろうも はちみつも すくなくて すむ', { fill: C.accent, size: 40, pad: 36 }), { x: 540, y: 1215, o: prog(t, c2 + 2.0, 0.4) });
         }
         out += g(b, { o: bO });
       }

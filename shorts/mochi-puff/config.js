@@ -56,7 +56,7 @@ window.SHORT = {
       const bo = prog(t, c2 - 0.2, 0.5);
       if (bo > 0) {
         const A0 = 35, A1 = 420, BX = 330, BY = 1150;
-        const k0 = eo(prog(t, c2 + d2 * 0.5, d2 * 0.5 + 0.6)) * 0.14, k1 = eio(prog(t, c3 - 0.1, d3 + 0.5));
+        const k0 = eo(prog(t, c2 + d2 * 0.5, d2 * 0.5 + 0.6)) * 0.14, k1 = eio(prog(t, c3 - 0.1, Math.min(d3, 2.7)));
         const kk = Math.max(k0, k1 > 0 ? lerp(0.14, 1, k1) : 0), a = lerp(A0, A1, kk), n = kk >= 0.999 ? 1700 : Math.max(1, Math.round(Math.pow(a / A0, 3)));
         let b = g(text(0, 0, 'みずが すいじょうきに なると…', { size: 54, w: 900 }), { x: 540, y: 470, o: win(t, c2, c3 - 0.4, 0.4) });
         const wc = { front: MP.drop, top: '#7fb8ea', side: '#2569b3', sw: 4 };

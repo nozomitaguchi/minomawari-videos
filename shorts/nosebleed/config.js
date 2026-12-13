@@ -52,7 +52,7 @@ window.SHORT = {
       const c0 = cue(0), c2 = cue(2);
       let out = NBDEFS + BG('#fff8e6', '#ffefc4');
       const MX = 70, MY = 560, MW = 940, AIR = 300, TH = 130, BS = 110;
-      const Tr = c2 + 0.3, Tb = c2 + 3.0, Tp = cueE(2) - 1.9;
+      const Tr = c2 + 0.3, Tb = c2 + (cueE(2) - c2) * 0.3, Tp = cueE(2) - 1.9;
       const dry = eo(prog(t, c0 + 2.6, 3.4)), crust = eo(prog(t, c0 + 4.6, 1.4)) * (1 - prog(t, Tr + 0.6, 1.6));
       const cut = prog(t, Tp, 0.25), bleed = prog(t, Tp + 0.1, 1.5);
       out += pop(`<g transform="translate(${-MW / 2} ${-(AIR + TH + BS) / 2})">` + mucosa(t, { id: 'mzv', w: MW, air: AIR, th: TH, base: BS, dry, crust, cut, bleed }) + `</g>`, t, 0.3, MX + MW / 2, MY + (AIR + TH + BS) / 2);

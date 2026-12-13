@@ -57,7 +57,7 @@ window.SHORT = {
           : `<path d="${nl}" fill="none" stroke="#a9a9a2" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 14"/><g transform="translate(46 -120)"><circle r="26" fill="#fff" stroke="${C.red}" stroke-width="6"/><path d="M -11 -11 L 11 11 M 11 -11 L -11 11" stroke="${C.red}" stroke-width="7" stroke-linecap="round"/></g>`;
         c += `<rect x="-150" y="20" width="300" height="130" fill="${FW.water}" opacity="0.4"/><path d="M -160 -20 V 134 Q -160 154 -140 154 H 140 Q 160 154 160 134 V -20" fill="none" stroke="#8fb3c6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`;
         c += g(text(0, 230, ok ? 'しわしわ' : 'しわに ならない', { size: ok ? 56 : 46, w: 900, fill: ok ? FW.wr : FW.waterDk }), { o: prog(t, soak + 1.8 + i * 0.6, 0.4) });
-        out += pop(c, t, c1 + 0.1 + i * 0.6, x, 870);
+        out += pop(c, t, c0 + 0.5 + i * 0.5, x, 870);
       });
       const so = prog(t, c2 - 0.1, 0.4);
       if (so > 0) {
