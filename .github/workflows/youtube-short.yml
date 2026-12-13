@@ -21,6 +21,14 @@ on:
         required: false
         type: string
         default: ''
+      review:
+        description: "auto は Gemini の検品を通ってから上げる。eyes は Claude が絵と声を目で照合ずみのとき（Gemini の枠が切れていても上げられる）"
+        required: false
+        type: choice
+        default: auto
+        options:
+          - auto
+          - eyes
 
 permissions:
   contents: write
@@ -66,6 +74,7 @@ jobs:
           retention-days: 14
           compression-level: 0
       - name: Review (voice, captions, pictures, description)
+        if: inputs.review != 'eyes'
         # 声・字幕・絵・概要欄が合っていないものは、アップロードしない（tools/review_short.py）
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
