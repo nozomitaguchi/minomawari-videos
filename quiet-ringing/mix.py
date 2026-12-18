@@ -1,4 +1,4 @@
-"""ナレーション・BGM・効果音を timeline.js に合わせて混ぜて mix.wav を作る（そら）。"""
+"""ナレーション・BGM・効果音を timeline.js に合わせて混ぜて mix.wav を作る（キーン）。"""
 import json, re, wave, pathlib
 import numpy as np
 here = pathlib.Path(__file__).parent
@@ -41,7 +41,7 @@ mus = np.zeros(N); sfx = np.zeros(N)
 IDENT = TL['scenes'][0]['dur']
 # BGM：動画ごとに変える（bgm.py の PRESETS から選ぶ。SEED でメロディが変わる）
 import sys; sys.path.insert(0, str(here.parent)); import bgm
-BGM_PRESET, BGM_SEED = 'musicbox', 6733
+BGM_PRESET, BGM_SEED = 'musicbox', 8165
 rng = np.random.default_rng(BGM_SEED)  # 効果音のノイズ用
 mus += bgm.render(BGM_PRESET, BGM_SEED, N, SR, IDENT, TOTAL)
 env = np.ones(N)
@@ -88,24 +88,29 @@ def swell(dur=2.5, amp=0.10):
         t = np.arange(len(y)) / SR; e = np.sin(np.pi * t / dur) ** 2
         y += amp * 0.25 * e * np.sin(2 * np.pi * note_hz(m) * t)
     return y
-add(sfx, cue('hook', 1, 0.5), swell(3.4, 0.12))
+def ringtone(dur=2.6, amp=0.03, f=3200):
+    # 「キーン」：とても小さな高い音
+    t = np.arange(int(dur * SR)) / SR
+    return amp * np.sin(np.pi * t / dur) ** 2 * np.sin(2 * np.pi * f * t)
+add(sfx, cue('hook', 1, 0.4), ringtone()); add(sfx, cue('hook', 3, 1.0), chime(1318.5, 0.1))
 add(sfx, cueE('hook', 3, 0.6), chime(1568, 0.14)); add(sfx, cueE('hook', 3, 0.75), chime(2093, 0.1))
 for k in range(1, 4): add(sfx, cue('guess', k, -0.2), popfx())
 for k in range(3): add(sfx, cueE('guess', 3, 0.3 + k), tick())
 add(sfx, cueE('guess', 3, 3.3), chime(1760, 0.12))
-# しずかな ときの キーン
-add(sfx, cue('hook', 2, 2.0), crack(0.1, 0.08)); add(sfx, cue('hook', 3, 0.0), popfx()); add(sfx, cue('hook', 3, 0.4), popfx())
-add(sfx, cue('room', 0, 0.3), swell(2.4, 0.08))
-add(sfx, cue('room', 1, 0.4), popfx()); add(sfx, cue('room', 2, 3.2), chime(1568, 0.1))
-add(sfx, cue('room', 3, 0.1), popfx()); add(sfx, cue('room', 4, 1.6), chime(2093, 0.1))
-for k, off in enumerate([2.6, 5.0, 6.4]): add(sfx, cue('sounds', 0, off), popfx())
-add(sfx, cue('sounds', 1, 0.6), tick()); add(sfx, cue('sounds', 1, 1.6), tick())
-add(sfx, cue('gain', 2, 0.6), crack(0.12, 0.1)); add(sfx, cue('gain', 2, 2.4), swell(2.0, 0.10))
-add(sfx, cue('gain', 4, 0.0), chime(1318.5, 0.1))
-add(sfx, cue('haircell', 1, 0.6), chime(2349, 0.06)); add(sfx, cue('haircell', 3, 1.6), crack(0.12, 0.1))
-add(sfx, cue('doctor', 0, 0.3), popfx()); add(sfx, cue('doctor', 2, 4.2), chime(1568, 0.1))
+add(sfx, cue('room', 0, 0.3), popfx()); add(sfx, cue('room', 1, 0.0), popfx())
+for k in range(9): add(sfx, cue('room', 2, 0.6 + k * 0.12), tick() * 0.5)
+add(sfx, cue('room', 2, 1.4), chime(1568, 0.1)); add(sfx, cue('room', 3, 0.0), popfx())
+add(sfx, cue('room', 4, 0.2), swell(2.0, 0.10)); add(sfx, cueE('room', 4, -0.6), chime(1318.5, 0.1))
+add(sfx, cue('sounds', 1, -0.1), popfx()); add(sfx, cue('sounds', 2, -0.1), popfx())
+add(sfx, cue('sounds', 2, 0.3), ringtone(1.6, 0.025)); add(sfx, cue('sounds', 3, 0.6), chime(1568, 0.08))
+add(sfx, cue('gain', 0, 0.8), popfx()); add(sfx, cue('gain', 0, 1.0), popfx())
+add(sfx, cue('gain', 2, 1.2), swell(2.4, 0.10))
+for k, m_ in enumerate([60, 64, 67, 72, 76]): add(sfx, cue('gain', 3, 0.4 + k * 0.4), mallet(note_hz(m_), 0.5, 0.09))
+add(sfx, cue('gain', 3, 2.6), ringtone(2.4, 0.03)); add(sfx, cue('gain', 4, 0.5), chime(1318.5, 0.12))
+add(sfx, cue('haircell', 0, 0.5), popfx()); add(sfx, cue('haircell', 1, 0.3), popfx())
+add(sfx, cue('haircell', 3, 0.2), popfx()); add(sfx, cue('haircell', 4, 1.2), crack(0.12, 0.12))
 add(sfx, cue('look', 0, 1.2), chime(1568, 0.14)); add(sfx, cue('look', 0, 1.35), chime(1976, 0.12)); add(sfx, cue('look', 0, 1.5), chime(2349, 0.1))
-for k in range(1, 4): add(sfx, cue('look', k), popfx())
+for k in (1, 3, 4): add(sfx, cue('look', k), popfx())
 add(sfx, cue('end', -1, -7.2), chime(1046.5, 0.12)); add(sfx, cue('end', -1, -7.0), chime(1568, 0.1))
 
 # 吹き出しが出るときの「ポン」

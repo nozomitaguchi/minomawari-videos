@@ -1,4 +1,4 @@
-"""ナレーション・BGM・効果音を timeline.js に合わせて混ぜて mix.wav を作る（そら）。"""
+"""ナレーション・BGM・効果音を timeline.js に合わせて混ぜて mix.wav を作る（まつげ）。"""
 import json, re, wave, pathlib
 import numpy as np
 here = pathlib.Path(__file__).parent
@@ -41,7 +41,7 @@ mus = np.zeros(N); sfx = np.zeros(N)
 IDENT = TL['scenes'][0]['dur']
 # BGM：動画ごとに変える（bgm.py の PRESETS から選ぶ。SEED でメロディが変わる）
 import sys; sys.path.insert(0, str(here.parent)); import bgm
-BGM_PRESET, BGM_SEED = 'lofi', 1151
+BGM_PRESET, BGM_SEED = 'lofi', 9820
 rng = np.random.default_rng(BGM_SEED)  # 効果音のノイズ用
 mus += bgm.render(BGM_PRESET, BGM_SEED, N, SR, IDENT, TOTAL)
 env = np.ones(N)
@@ -88,24 +88,31 @@ def swell(dur=2.5, amp=0.10):
         t = np.arange(len(y)) / SR; e = np.sin(np.pi * t / dur) ** 2
         y += amp * 0.25 * e * np.sin(2 * np.pi * note_hz(m) * t)
     return y
-add(sfx, cue('hook', 1, 0.5), swell(3.4, 0.12))
+add(sfx, cue('hook', 0, 1.0), swell(3.0, 0.10))
+add(sfx, cue('hook', 1, -0.1), popfx()); add(sfx, cue('hook', 3, 1.2), chime(1318.5, 0.1))
 add(sfx, cueE('hook', 3, 0.6), chime(1568, 0.14)); add(sfx, cueE('hook', 3, 0.75), chime(2093, 0.1))
 for k in range(1, 4): add(sfx, cue('guess', k, -0.2), popfx())
 for k in range(3): add(sfx, cueE('guess', 3, 0.3 + k), tick())
 add(sfx, cueE('guess', 3, 3.3), chime(1760, 0.12))
-# まつげ：まいにち のびる・ぼうが のびる・じきの チップ・ひとまわり・けいさん
-add(sfx, cue('speed', 0, 0.5), popfx())
-add(sfx, cue('speed', 1, 0.8), mallet(note_hz(72), 0.5, 0.12)); add(sfx, cue('speed', 1, 3.4), mallet(note_hz(79), 0.5, 0.12))
-add(sfx, cue('speed', 2, 2.6), popfx())
-for k, off in enumerate([0.0, 0.52, 1.0]): add(sfx, cue('cycle', 1 if k < 2 else 2, off if k else 0) if k != 1 else cue('cycle', 1) + (SC['cycle'][1]['lines'][1]['end'] - SC['cycle'][1]['lines'][1]['start']) * 0.52, popfx())
-add(sfx, cue('cycle', 3, 0.8), swell(2.4, 0.10)); add(sfx, cue('cycle', 3, 2.2), chime(1568, 0.1))
-add(sfx, cue('period', 0, 2.6), popfx()); add(sfx, cue('period', 2, 1.4), chime(1318.5, 0.1)); add(sfx, cue('period', 2, 3.4), popfx())
-add(sfx, cue('period', 3, 5.3), chime(1568, 0.1))
-add(sfx, cue('length', 1, 2.6), chime(1760, 0.1)); add(sfx, cue('length', 2, 2.8), chime(2093, 0.1))
-for k, off in enumerate([1.2, 3.0, 4.4]): add(sfx, cue('length', 4, off), popfx())
-add(sfx, cue('study', 0, 4.0), crack(0.12, 0.12))
+add(sfx, cue('speed', 0, 1.2), popfx()); add(sfx, cue('speed', 1, 1.6), popfx()); add(sfx, cue('speed', 2, 0.6), popfx())
+add(sfx, cue('speed', 3, 1.6), swell(2.6, 0.10)); add(sfx, cue('speed', 3, 4.6), chime(1318.5, 0.1))
+add(sfx, cue('cycle', 1, -0.2), popfx()); add(sfx, cue('cycle', 2, -0.2), popfx()); add(sfx, cue('cycle', 3, -0.2), popfx())
+add(sfx, cue('cycle', 2, 0.8), tick()); add(sfx, cue('cycle', 3, 3.8), chime(2349, 0.08))
+T0 = cue('hair', 0, 1.6); STEP = max(0.45, (cueE('hair', 0) - T0 - 0.2) / 6)
+for k, m in enumerate([72, 74, 76, 77, 79, 81]): add(sfx, T0 + k * STEP, mallet(note_hz(m), 0.5, 0.10))
+add(sfx, cue('hair', 1, 0.8), chime(1568, 0.1))
+L0 = cue('lash', 0, 1.4); LD = max(2, cueE('lash', 0) - L0 - 2.6)
+for k in range(8): add(sfx, L0 + k * LD / 8, tick() * 0.5)
+add(sfx, L0 + LD, crack(0.15, 0.15)); add(sfx, cue('lash', 2, -0.1), popfx())
+add(sfx, cue('lash', 3, 0.3), popfx()); add(sfx, cue('lash', 3, 1.8), chime(2349, 0.08))
+add(sfx, cue('length', 0, 0.8), popfx()); add(sfx, cue('length', 0, 1.6), popfx())
+def at(k, f): return cue('length', k) + (cueE('length', k) - cue('length', k)) * f
+for k, fs in ((1, (0.32, 0.58, 0.8)), (2, (0.03, 0.36, 0.66))):
+    add(sfx, at(k, fs[0]), popfx()); add(sfx, at(k, fs[1]), popfx()); add(sfx, at(k, fs[2]), chime(1568, 0.1))
+add(sfx, cue('length', 3, 0.8), chime(1318.5, 0.12))
+add(sfx, cue('study', 0, 1.4), popfx()); add(sfx, cue('study', 1, 2.2), crack(0.12, 0.14)); add(sfx, cue('study', 2, 0.2), chime(1568, 0.08))
 add(sfx, cue('look', 0, 1.2), chime(1568, 0.14)); add(sfx, cue('look', 0, 1.35), chime(1976, 0.12)); add(sfx, cue('look', 0, 1.5), chime(2349, 0.1))
-for k in range(1, 4): add(sfx, cue('look', k), popfx())
+for k in (1, 2, 4): add(sfx, cue('look', k), popfx())
 add(sfx, cue('end', -1, -7.2), chime(1046.5, 0.12)); add(sfx, cue('end', -1, -7.0), chime(1568, 0.1))
 
 # 吹き出しが出るときの「ポン」

@@ -1,6 +1,6 @@
 
 // この動画の題（左上のバッジと、キャラクターの出かたを決める乱数のもとになる）
-const TOPIC = 'しずかな ときの キーン';
+const TOPIC = 'みみの キーン';
 const topBadge = (night = false) => {
   const str = 'みのまわり図鑑 ｜ ' + TOPIC, size = 30, ls = 0.06, w = tw(str, size, 700, ls) + 64;
   return `<g transform="translate(70 70)"><rect x="0" y="-34" width="${w}" height="68" rx="34" fill="${night ? 'rgba(255,250,240,0.14)' : 'rgba(255,250,240,0.82)'}"/>

@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>しずかなときのキーン：しーんと静かなとき、耳の中で「キーン」と聞こえるのはなぜ？</title>
+<title>キーン：しーんと静かなとき、耳の中でキーンと聞こえるのはなぜ？</title>
 <style>
   html, body { margin: 0; padding: 0; background: #fffaf0; }
   body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
@@ -25,15 +25,16 @@
 <script src="characters.js"></script>
 <script>
 function drawThumb() {
-  let o = DEFS + nightRoom(0.4, 1);
-  o += g(sleepKid(0.4, { eyes: 'open', look: 1 }), { x: 1250, y: 820, s: 1.35 });
-  o += ringArcs(1250 + 115 * 1.35, 820 - 27, 0.4, { s: 2.2, col: '#c7b6f2', o: 1 });
-  o += g(text(0, 0, 'キーン', { size: 120, w: 900, fill: '#d9ccff' }), { x: 1640, y: 560 });
-  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="#fffaf0" stroke="${QR.night}" stroke-width="20" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
-  o += T(150, `しずかな ときの`, 150);
-  o += T(340, `「<tspan fill="#c7b6f2">キーン</tspan>」は`, 160);
-  o += T(530, `なぜ？`, 160);
-  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 50, pad: 46 }), { x: 260, y: 1000 });
+  let o = DEFS + `<rect width="1920" height="1080" fill="${NIGHT}"/>` + stars(5, 60);
+  o += `<circle cx="1480" cy="520" r="430" fill="#2a3a5c"/>`;
+  o += g(earShape(), { x: 1500, y: 540, s: 2.6 });
+  o += g(arcs(3, 1, RING), { x: 1250, y: 540, s: 1.9 });
+  const T = (y, inner, size, fill) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${fill}" stroke="${NIGHT}" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(210, 'しーん…の とき', 150, '#e8eefc');
+  o += T(800, `<tspan fill="${RING}">「キーン」</tspan>は なぜ？`, 170, '#ffffff');
+  o += `<g transform="translate(300 690) scale(0.66)">${sister(0.3, { pose: 'think', eyes: 'wide', mouth: 'o', look: [8, -4] })}</g>`;
+  o += g(bubble(190, 150, '？', { size: 100 }), { x: 520, y: 420 });
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 300, y: 985 });
   document.getElementById('stage').innerHTML = o;
   document.getElementById('cap').style.display = 'none';
 }
