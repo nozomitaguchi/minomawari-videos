@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ポスト：ポストに入れた手紙は、どうやって相手に届くの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS + `<rect width="1920" height="1080" fill="#fdf3d8"/><rect x="0" y="960" width="1920" height="120" fill="#e6dcc4"/><rect x="0" y="960" width="1920" height="10" fill="#cfc3a4"/>`;
+  // おおきな ポスト（みぎ）と、くちへ とんで いく てがみ
+  o += postBox(1560, 985, 1.78);
+  o += `<path d="M 1085 650 Q 1180 320 1400 262" fill="none" stroke="${C.red}" stroke-width="20" stroke-linecap="round" stroke-dasharray="4 40"/><path d="M 1452 250 L 1384 222 L 1396 296 Z" fill="${C.red}"/>`;
+  o += g(`<g filter="url(#shadow)">${envelope({ bars: 0.55 })}</g>`, { x: 1085, y: 815, s: 1.3, r: -10 });
+  o += g(bigQ(230), { x: 1290, y: 520 });
+  const T = (y, inner, size) => `<text x="64" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(170, `<tspan fill="${PL.red}">ポスト</tspan>の`, 176);
+  o += T(390, `てがみ`, 176);
+  o += T(610, `どこへ？`, 176);
+  o += `<g transform="translate(300 1078) scale(0.8)">${sister(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [8, -2] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 50, pad: 46 }), { x: 1050, y: 74 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
