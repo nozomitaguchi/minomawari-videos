@@ -5,7 +5,7 @@ on:
   push:
     branches: [eyelash-length-fable]
     paths:
-      - 'eyelash-length-fable/narrate.trigger'
+      - '*/narrate.trigger'
 
 permissions:
   contents: write
@@ -31,7 +31,7 @@ jobs:
           from pathlib import Path
           import narrate_gemini as ng
           from split_batch import ntexts
-          slug = "eyelash-length-fable"
+          slug = open("narrate.slug").read().strip()
           key = os.environ["GEMINI_API_KEY"]
           voice, style = ng.next_voice(ng.VOICES.read_text())
           lines = ntexts(slug)
@@ -45,8 +45,8 @@ jobs:
           PY
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- eyelash-length-fable/lines eyelash-length-fable/audio_review.md eyelash-length-fable/voice.txt
-          git commit -m "eyelash-length-fable: ナレーション"
+          S=$(cat narrate.slug); git add -- "$S/lines" "$S/audio_review.md" "$S/voice.txt"
+          git commit -m "$S: ナレーション（Fable版）"
           git push origin HEAD:eyelash-length-fable
       - name: Keep the audio if something failed
         if: failure()
