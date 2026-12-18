@@ -317,7 +317,7 @@ SCENES.push({
     out += titleBar('のびる じきが ながいほど、けは ながい', t, 0.4, 180, 60);
     const chipC = (str, col, w) => `<rect x="${-w / 2}" y="-52" width="${w}" height="104" rx="24" fill="#fff" stroke="${col}" stroke-width="6"/>` + text(0, 3, str, { size: 46, w: 900 });
     const sym = s => text(0, 2, s, { size: 64, w: 900, fill: C.muted });
-    const rowF = (y, name, col, speed, days, res, tBar, tCalc, barW, hl) => {
+    const rowF = (y, name, col, speed, days, res, tBar, [tA, tB, tC], barW, hl) => {
       let r = pop(badge(name, { fill: col, size: 46, pad: 36 }), t, tBar, 220, y);
       // のびる時期のバー
       const bk = eo(prog(t, tBar + 0.4, 1.4));
@@ -326,15 +326,16 @@ SCENES.push({
       r += g(text(610 + barW + 20, y + 97, days, { size: 34, w: 900, fill: col, anchor: 'start' }), { o: prog(t, tBar + 1.6, 0.3) });
       // 計算
       const ring = hl > 0 ? `<rect x="-140" y="-66" width="280" height="132" rx="34" fill="none" stroke="${C.red}" stroke-width="8" opacity="${hl * (0.6 + 0.4 * Math.sin(t * 7))}"/>` : '';
-      r += pop(chipC(speed, col, 380), t, tCalc, 570, y);
-      r += pop(sym('×'), t, tCalc + 0.9, 795, y);
-      r += pop(chipC(days, col, 250) + ring, t, tCalc + 1.1, 955, y);
-      r += pop(sym('＝'), t, tCalc + 2.6, 1120, y);
-      r += pop(text(0, 2, res, { size: 68, w: 900, fill: col, anchor: 'start' }), t, tCalc + 2.9, 1170, y);
+      r += pop(chipC(speed, col, 380), t, tA, 570, y);
+      r += pop(sym('×'), t, tB - 0.2, 795, y);
+      r += pop(chipC(days, col, 250) + ring, t, tB, 955, y);
+      r += pop(sym('＝'), t, tC - 0.3, 1120, y);
+      r += pop(text(0, 2, res, { size: 68, w: 900, fill: col, anchor: 'start' }), t, tC, 1170, y);
       return r;
     };
     const hl = prog(t, cue(3) + 1.6, 0.4);
-    const c1 = cue(1) + Math.min(2.0, (cueE(1) - cue(1)) * 0.3), c2 = cue(2) + 0.2;
+    const at = (k, f) => cue(k) + (cueE(k) - cue(k)) * f;
+    const c1 = [at(1, 0.32), at(1, 0.58), at(1, 0.8)], c2 = [at(2, 0.03), at(2, 0.36), at(2, 0.66)];
     out += rowF(360, 'まつげ', STOPC, '1にち 0.12ミリ', '34にち', 'やく 4ミリ', cue(0) + 0.8, c1, 26, hl);
     out += rowF(600, 'かみ', C.blueUi, '1にち 0.3ミリ', '4ねん', '40センチ いじょう', cue(0) + 1.6, c2, 1120, hl);
     out += pop(badge('ちがいは「なんにち のびつづけるか」', { fill: C.accent, size: 48, pad: 40 }), t, cue(3) + 0.8, 960, 790);

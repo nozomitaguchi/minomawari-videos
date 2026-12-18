@@ -106,9 +106,9 @@ for k in range(8): add(sfx, L0 + k * LD / 8, tick() * 0.5)
 add(sfx, L0 + LD, crack(0.15, 0.15)); add(sfx, cue('lash', 2, -0.1), popfx())
 add(sfx, cue('lash', 3, 0.3), popfx()); add(sfx, cue('lash', 3, 1.8), chime(2349, 0.08))
 add(sfx, cue('length', 0, 0.8), popfx()); add(sfx, cue('length', 0, 1.6), popfx())
-C1 = cue('length', 1, min(2.0, (cueE('length', 1) - cue('length', 1)) * 0.3)); C2 = cue('length', 2, 0.2)
-for c in (C1, C2):
-    add(sfx, c, popfx()); add(sfx, c + 1.1, popfx()); add(sfx, c + 2.9, chime(1568, 0.1))
+def at(k, f): return cue('length', k) + (cueE('length', k) - cue('length', k)) * f
+for k, fs in ((1, (0.32, 0.58, 0.8)), (2, (0.03, 0.36, 0.66))):
+    add(sfx, at(k, fs[0]), popfx()); add(sfx, at(k, fs[1]), popfx()); add(sfx, at(k, fs[2]), chime(1568, 0.1))
 add(sfx, cue('length', 3, 0.8), chime(1318.5, 0.12))
 add(sfx, cue('study', 0, 1.4), popfx()); add(sfx, cue('study', 1, 2.2), crack(0.12, 0.14)); add(sfx, cue('study', 2, 0.2), chime(1568, 0.08))
 add(sfx, cue('look', 0, 1.2), chime(1568, 0.14)); add(sfx, cue('look', 0, 1.35), chime(1976, 0.12)); add(sfx, cue('look', 0, 1.5), chime(2349, 0.1))
