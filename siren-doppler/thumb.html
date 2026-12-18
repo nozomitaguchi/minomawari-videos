@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>サイレン：救急車が通りすぎると、どうしてサイレンの音が変わるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS + `<rect width="1920" height="1080" fill="#dff0fb"/>`;
+  const AX = 1150, GY = 960, S = 1.9, sx = AX + SIREN[0] * S, sy = GY + SIREN[1] * S;
+  o += hiLoGrad('tg', sx, 1);
+  o += clipTop('tc', GY - 4, dopRings(sx, sy, 0.32, { v: 150, c: 330, T: 0.5, maxR: 1250, col: 'url(#tg)', w: 16, o: 1 }));
+  o += `<rect x="0" y="${GY}" width="1920" height="${1080 - GY}" fill="${SD.walk}"/><rect x="0" y="${GY - 6}" width="1920" height="12" fill="${SD.curb}"/>`;
+  o += g(ambulance(0.12, {}), { x: AX, y: GY, s: S });
+  o += g(lab(0, 0, 'たかい', 1, { col: SD.hi, size: 76 }), { x: 1700, y: 640 });
+  o += g(lab(0, 0, 'ひくい', 1, { col: SD.lo, size: 76 }), { x: 640, y: 640 });
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(160, `<tspan fill="${SD.snd}">サイレンの おと</tspan>が`, 170);
+  o += T(370, `かわるのは なぜ？`, 170);
+  o += `<g transform="translate(250 1075) scale(0.92)">${sister(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [8, -4] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 50, pad: 46 }), { x: 1660, y: 1022 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>

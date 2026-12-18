@@ -1,0 +1,46 @@
+【タイトル案】
+救急車が通りすぎると、どうしてサイレンの音が変わるの？｜みのまわり図鑑 サイレンのおと
+
+【概要欄】
+救急車が近づいてくるときの「ピーポー」は高く聞こえ、目の前を通りすぎたとたんに、低い「ピーポー」に変わります。サイレンが音を変えたわけではありません。救急車は、決められた高さの「ピー」と「ポー」を、ずっと同じように出しつづけています。
+ひみつは、救急車が走りながら音を出していること。ひとつの波を出してから次の波を出すまでに少し前へ進むので、前には音の波がつまって並び、後ろには広がって並びます。前にいる人には1秒間にとどく波がふえて高く、後ろにいる人にはへって低く聞こえます。これを「ドップラー効果」といいます。
+
+0:00 オープニング・ピーポーが変わった！
+0:35 どうして音が低くなる？（予想）
+1:03 音は空気のふるえ
+1:22 サイレンは、ずっと同じ音
+1:43 前ではつまり、後ろでは広がる
+2:05 前の人と後ろの人（ドップラー効果）
+2:26 高いまま来て、ストンと下がる
+2:42 乗っている人には？
+2:56 1845年、汽車と楽器の実験
+3:17 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「救急車が通りすぎると、どうしてサイレンの音が低くなるのか」）
+https://nozomitaguchi.github.io/everyday-trivia/t/ambulance-siren-doppler/
+
+▼ 出典
+・気象庁 中部航空地方気象台「空港気象ドップラーレーダー」
+  https://www.data.jma.go.jp/chubu-airport/ymyx/draw.html
+・JAXA DARTS「ドップラー効果（VLBI用語集）」
+  https://data.darts.isas.jaxa.jp/pub/halca/vsop/dictionary/k01_doppler.html
+・沼津工業高等専門学校 物理Ⅱ 第13回「音 ドップラー効果」
+  https://physics.numazu-ct.ac.jp/lecture2023/phys2/phys2-yamazaki/no13/FY2022-physics2-no13.pdf
+・OpenStax University Physics 17.7 The Doppler Effect
+  https://courses.lumenlearning.com/suny-osuniversityphysics/chapter/17-7-the-doppler-effect/
+・東京消防庁 消防科学研究所報「救急車電子サイレン音の分析結果について」
+  https://www.tfd.metro.tokyo.lg.jp/content/safetyreport/000007279.pdf
+・Physics Today "The fall and rise of the Doppler effect"
+  https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect
+・KNMI（オランダ王立気象研究所）"Doppler experiment Buys Ballot 160 jaar geleden"
+  https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden
+（出典の全体は、サイトの記事にあります）
+
+※ 救急車のサイレンは、高い「ピー」（960ヘルツ）と低い「ポー」（770ヘルツ）を0.65秒ずつくりかえす音と決められています（東京消防庁の研究報告）。
+※ 絵の中の波の間かくは、わかりやすいように、じっさいよりも大きく変えて描いています。動画の中のサイレンの音は、合図として入れた小さな音です。
+※ 1845年の実験は、オランダのバイス・バロットが、ユトレヒトとマールセンのあいだの線路で行いました。
+※ 救急車のサイレンが聞こえたら、大人といっしょに道路からはなれて、立ち止まって聞いてください。救急車を追いかけたり、道路に出たりしないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #救急車 #サイレン #ドップラー効果 #音のふしぎ #のりもの #自由研究 #雑学 #親子で学ぶ #なぜなに
