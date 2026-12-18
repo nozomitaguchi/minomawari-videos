@@ -650,7 +650,7 @@ SCENES.push({
     let out = paperBg() + topBadge();
     const X0 = 380, YR = 240; // 1ねん
     // かみの れつ
-    const hO = prog(t, c0 - 0.2, 0.4) * (1 - prog(t, c3 - 0.6, 0.5));
+    const hO = prog(t, c0 - 0.2, 0.4) * (1 - prog(t, c3 - 0.7, 0.4));
     if (hO > 0) {
       let h = '';
       h += g(faceFront(t, { hair: lerp(118, 360, eo(prog(t, c0 + 0.6, 3))), lash: 30 }), { x: 170, y: 270, s: 0.42 });
@@ -679,7 +679,7 @@ SCENES.push({
       }
     }
     // まつげの ひとまわり（やく 90にち）
-    const rO = prog(t, c3 - 0.05, 0.5);
+    const rO = prog(t, c3 - 0.35, 0.4);
     if (rO > 0) {
       const CX = 700, CY = 520, R = 250, A = 34 / 90;
       const arc = (a0, a1, col, w = 70) => { const p0 = [CX + R * Math.sin(a0 * 2 * Math.PI), CY - R * Math.cos(a0 * 2 * Math.PI)], p1 = [CX + R * Math.sin(a1 * 2 * Math.PI), CY - R * Math.cos(a1 * 2 * Math.PI)]; return `<path d="M ${p0[0].toFixed(1)} ${p0[1].toFixed(1)} A ${R} ${R} 0 ${a1 - a0 > 0.5 ? 1 : 0} 1 ${p1[0].toFixed(1)} ${p1[1].toFixed(1)}" fill="none" stroke="${col}" stroke-width="${w}"/>`; };
