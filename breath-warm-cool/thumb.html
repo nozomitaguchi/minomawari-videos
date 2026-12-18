@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>はーっと ふーっ：「はーっ」はあったかいのに、「ふーっ」はどうしてつめたいの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS + `<rect width="1920" height="1080" fill="#eaf3f8"/><rect x="0" y="960" width="1920" height="120" fill="#dfe9e4"/>`;
+  // みぎ：かおと て。うえは「はーっ」（あか）、したは「ふーっ」（あお）
+  const [ax, ay] = mouthPt(1010, 300, 1.25, 'ha'), [bx, by] = mouthPt(1010, 760, 1.25, 'fu');
+  o += haFlow(1.3, ax, ay, 1700, 1, 18) + palm(1700, 330, 0.92, { glow: 1 }) + face(1010, 300, 1.25, 'ha', { eye: 'smile' });
+  o += `<rect x="820" y="545" width="1100" height="12" fill="#fff" opacity="0.8"/>`;
+  o += `<clipPath id="thc"><rect x="760" y="557" width="1160" height="523"/></clipPath><g clip-path="url(#thc)">` + entrain(0.4, bx, by, 1700, 1, 18) + fuFlow(0.7, bx, by, 1700, 1, { n: 30, mixOn: true }) + palm(1700, 800, 0.92, { glow: -1 }) + face(1010, 760, 1.25, 'fu') + `</g>`;
+  const W = (x, y, str, col, sz) => `<text x="${x}" y="${y}" font-size="${sz}" font-weight="900" fill="${col}" stroke="#fffaf0" stroke-width="20" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" dominant-baseline="middle">${str}</text>`;
+  o += W(1420, 120, 'ぽかぽか', BW.warmD, 96) + W(1420, 640, 'ひんやり', BW.coolD, 96);
+  const T = (y, inner, size) => `<text x="56" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(170, `<tspan fill="${BW.warmD}">はーっ</tspan>と`, 176);
+  o += T(390, `<tspan fill="${BW.coolD}">ふーっ</tspan>`, 176);
+  o += T(610, `なぜ ちがう？`, 132);
+  o += `<g transform="translate(270 1078) scale(0.8)">${sister(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [8, -2] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 50, pad: 46 }), { x: 640, y: 1000 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
