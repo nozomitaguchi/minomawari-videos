@@ -1,3 +1,3 @@
-# summer-winter ナレーションの耳レビュー
+# summer-winter ナレーションの耳レビュー（gemini-3.8-flash）
 
-未レビュー（RuntimeError）。
+35行のうち、問題 0行。 OK
