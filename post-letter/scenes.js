@@ -713,7 +713,7 @@ SCENES.push({
     // なまえの ふだ（てがみの ひだりに）
     out += tag(lx - 196 * s, ly - 102 * s, 190, 400, 'ゆうびんばんごう', win(t, c1 + 0.9, cueF(1, 0.5), 0.25), { col: PL.zip, size: 30 });
     out += tag(lx - 196 * s, ly - 36 * s, 186, 520, 'あてなの じゅうしょ', win(t, cueF(1, 0.5), e1 + 0.2, 0.25), { col: C.ochre, size: 27 });
-    out += burst(1778, 600, 'シュッ', t, tP0 + 0.1, { col: '#0f86a8', size: 46, end: c3 + 0.1 });
+    out += burst(1700, 600, 'シュッ', t, tP0 + 0.1, { col: '#0f86a8', size: 46, end: c3 + 0.1 });
     out += tag(ex - 196 * s, by, 800, 600, 'バーコード', win(t, tP1 - 0.2, c3 + 0.3, 0.25), { col: '#0f86a8', size: 44 });
     // とうめいな インク → めには みえない
     out += tag(ex - 196 * s, by, 810, 480, 'とうめいな インク', win(t, c3 + 0.3, 1e9, 0.3), { col: '#0f86a8', size: 42 });
