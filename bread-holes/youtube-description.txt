@@ -1,0 +1,45 @@
+【タイトル案】
+パンの中に、穴がたくさんあるのはなぜ？｜みのまわり図鑑 パンの あな
+
+【概要欄】
+朝ごはんの食パン。切り口をよく見ると、小さな穴がいっぱいあいています。フランスパンを切っても、やっぱり穴だらけ。この穴は、いったいどこから来たのでしょう。
+穴のもとは、イーストがあけたのではなく、生地をこねたときに入った空気の小さな泡。こねたあとは、新しい空気はもう入りません。イースト（パン酵母）が出す炭酸ガスは、まず生地の水にとけ、水がいっぱいになってから泡にたまって、グルテンの膜の泡を風船のようにふくらませます。そしてオーブンで60℃をこえると、でんぷんが固まって、泡の形がそのまま穴としてのこります。食パンの穴が細かくそろっているわけ、むかしながらのフランスパンの泡が少ないわけも、親子で見られるアニメにしました。
+
+0:00 オープニング
+0:04 食パンの切り口は、穴だらけ
+0:29 パンの穴のもとは何？（予想）
+0:55 こねると、空気の小さな泡が入る
+1:23 イーストのガスは、まず水にとける
+1:50 泡が風船のようにふくらむ
+2:12 オーブンで固まって、穴がのこる
+2:35 食パンとフランスパンのちがい
+3:07 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「パンの なかに あなが たくさん あるのは なぜ？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/bread-holes/
+https://nozomitaguchi.github.io/everyday-trivia/i/bread/
+
+▼ 出典
+・井上好文（日本パン技術研究所）講演録「パンを科学する －パンの多様性とパン選びのポイント－」
+  https://www.jafs.org/pdf/HP_publication_contents.pdf
+・Sroan BS, Bean SR, MacRitchie F「Mechanism of gas cell stabilization in bread making. I.」Journal of Cereal Science 49:32–40（2009年）
+  https://www.ars.usda.gov/SP2UserFiles/Place/54300510/2009%20-%20Mechanism%20of%20gas%20cell%20stabilization%20in%20bread%20making%20(I).pdf
+・Gary Tucker「What causes bread dough to rise?」（Campden BRI、2021年）
+  https://www.campdenbri.co.uk/blogs/bread-dough-rise-causes.php
+・名古屋大学 オープンコースウェア「パンはどうして膨らむのか」
+  https://ocw.nagoya-u.jp/files/56/bread.pdf
+・Marcus Newberry（Crop & Food Research）「The secret life of gas bubbles and their role in bread doughs」（2004年）
+  https://www.foodprocessing.com.au/content/processing/article/the-secret-life-of-gas-bubbles-and-their-role-in-bread-doughs-932407688
+・日清製粉グループ「フランスパンの目利き法」
+  https://www.nisshin.com/entertainment/panlife/knowledge/knowledge02.html
+（出典の全体は、サイトの記事にあります）
+
+※ 生地の中・泡・イースト・炭酸ガスのつぶの絵は、しくみがわかるようにかいた、かんたんな絵です。大きさや数は、じっさいとはちがいます。イーストは、じっさいには目に見えないほど小さく、顔はありません。
+※ イーストは、糖を分解して、炭酸ガスとアルコールを出します。動画では炭酸ガスだけをかいています。
+※ 「60℃」は、でんぷんが固まりはじめる（糊化する）温度です。焼き上がる少し前には、泡と泡のあいだの膜がやぶれて、となりの穴とつながります。
+※ 「生地を6つに分ける」のは、3斤の角食パンを作るときの話です。フランスパンの話は、こねるのをひかえる伝統的な作り方のものです。
+※ パンを切るのは、大人がしてください（お子さんはナイフにさわらない）。トースターやオーブンで焼いたあとのパンや機械は熱いので、さわらないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #パン #食パン #フランスパン #イースト #グルテン #しくみ #自由研究 #雑学 #親子で学ぶ #なぜなに
