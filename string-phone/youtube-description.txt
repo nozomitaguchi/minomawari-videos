@@ -1,0 +1,42 @@
+【タイトル案】
+糸電話は、糸でつないだだけなのに、どうして声が届くの？｜みのまわり図鑑 いとでんわ
+
+【概要欄】
+紙コップを2つ、糸でつないだだけの糸電話。かたほうのコップに話すと、はなれた相手のコップから、声が聞こえます。どうして、声が届くのでしょう。
+ひみつは、「ふるえ」のリレー。声を出すと、コップの中の空気と底がふるえ、そのふるえが、ピンとはった糸を伝わって、相手のコップの底をふるわせます。声の空気が糸の中を通るのではなく、糸そのものが細かくふるえています。だから、糸がたるむと聞こえにくくなり、糸を指でつまむと、声は止まります。
+
+0:00 オープニング・糸でつないだだけの糸電話
+0:29 どうして、声が届くの？（予想）
+0:56 声で、コップの底がふるえる
+1:09 ふるえのリレー（底 → 糸 → 相手の底 → 耳）
+1:30 糸の中を、空気が通るのではない
+1:53 ピンとはる・たるむ・指でつまむ
+2:27 電気を使わない電話
+2:49 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「いとでんわは、いとで つないだ だけなのに、どうして こえが とどくの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/string-phone/
+
+▼ 出典
+・Scientific American "Talk through a String Telephone"（Bring Science Home）
+  https://www.scientificamerican.com/article/talk-through-a-string-telephone-bring-science-home/
+・ワイカト大学 Science Learning Hub "String telephones and sound"
+  https://www.sciencelearn.org.nz/images/4705-string-telephones-and-sound
+・日立キッズ「話してみよう！風船電話」（協力：NPO法人日立理科クラブ）
+  https://www.hitachi.co.jp/kids/summer2012/science/detail_04.html
+・Panasonic Kids School "Library of Wonders: The Wonder of Sound"
+  https://holdings.panasonic/global/corporate/sustainability/citizenship/pks/library/002sound/sou003.html
+・杉並区 子ども家庭部 児童青少年課「おうちで児童館 vol.102 糸でんわをつくってはなしてみよう！」
+  https://www.city.suginami.tokyo.jp/documents/3543/outidejidoukan102.pdf
+（出典の全体は、サイトの記事にあります）
+
+※ 糸のゆれは、しくみがわかるように、大きめにかいた絵です。本物の糸のふるえは、とても細かくて、目ではほとんど見えません。
+※ 「糸の中を空気が通る」の絵は、まちがいの考え方を見せるために、糸を太い管にしてかいたものです。
+※ 糸がたるむと、ふるえが散らばって、とちゅうで失われやすくなります。まったく聞こえなくなるとはかぎりません。
+※ どんな糸がいちばんよく聞こえるかは、決まった答えをまとめた資料が見つかっていません。何種類かくらべてみると、おもしろいです。
+※ 糸電話を作るとき、コップの底の穴は、大人がつまようじや がびょうであけてください。糸は、強く引っぱりすぎないでください。
+※ 糸を首にまいたり、体やものにひっかけたりしないでください。小さなお子さんは、かならず大人といっしょに遊んでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #糸電話 #いとでんわ #音 #声 #ふるえ #工作 #しくみ #自由研究 #雑学 #親子で学ぶ #なぜなに
