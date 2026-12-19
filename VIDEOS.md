@@ -198,9 +198,8 @@
 | skating-spin | スケートのスピンは腕を縮めるとなぜ速くなるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/skating-spin.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/skating/#t-skating-spin)） | 候補 |
 | balloon-car | 車が発進するとヘリウム風船だけ前に傾くのはなぜ？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/balloon-car.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/balloon/#t-balloon-car)） | 候補 |
 | slinky-drop | 伸ばしたばねを落とすと下の端だけ空中で止まるのはなぜ？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/slinky-drop.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/slinky/#t-slinky-drop)） | 候補 |
-| curry-next-day | カレーは、どうして次の日のほうがおいしいの？（元記事はまだない。2026-12-19 ユーザーが候補に追加。未確認メモ（会話で出た話で、まだ調べていない）：冷めていくときに味が具にしみこむ、じゃがいもや玉ねぎがとけて、とろみとうまみが広がる。鍋のまま常温に置くとウェルシュ菌がふえやすいので、注意を一言入れる） | 記事作成待ち |
 | popcorn-pop | ポップコーンは、どうしてポンッとはじけるの？（元記事はまだない。2026-12-19 ユーザーが候補に追加。ネタ帳では「中身が裏返ったみたいにふくらむ？」の形で見送りにしていた。未確認メモ（会話で出た話で、まだ調べていない）：粒の中の水が熱で湯気になり、かたい皮の中で押す力が高まって皮がやぶれる） | 記事作成待ち |
-| swing-pumping | ブランコは、足をこぐとどうして高くなるの？（元記事はまだない。2026-12-19 ユーザーが候補に追加。ネタ帳では「いつ押すと大きく揺れる？」の形で見送りにしていた。未確認メモ（会話で出た話で、まだ調べていない）：立ったりしゃがんだりして、体の重さの位置を動かす） | 記事作成待ち |
+| swing-pumping | ブランコは、足をこぐとどうして高くなるの？（元記事はまだない。2026-12-19 ユーザーが候補に追加。ネタ帳では「いつ押すと大きく揺れる？」の形で見送りにしていた。2026-12-19 下調べずみ。前のメモの「立ったりしゃがんだり」は立ちこぎの話で、問いの「足をこぐ」（座りこぎ）とはしくみがちがう。座りこぎは上半身を後ろへたおす・前へ起こす動きで、ゆれに決まった分を足す。立ちこぎは いちばん下で立ち・はしでしゃがんで、ゆれを何倍かにする。だから小さいゆれでは座りこぎ、大きいゆれでは立ちこぎが有利（Wirkus・Rand・Ruina 1998）、が見せ場の案。2023年の十文字学園女子大・平田さんらの研究（Physical Review E、10人で計測）：ゆれが小さいうちは真下を前へ通るときに体をいちばん後ろへたおし、ゆれが大きくなるほど そのタイミングが後ろのはしのほうへ早まる。立ちこぎは公園や園のきまりで禁止のことがあるので、注意を入れる（記事づくりで確認）。下調べ：[コーネル大の講義スライド](https://pi.math.cornell.edu/files/Community/5080/2017mar11/swing2017.pdf)・[Smithsonian](https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-swing-a-playground-swing-180948084/)・[Physical Review E の要旨](https://journals.aps.org/pre/accepted/6107bRecLc21ec1e08d58c278778e9de7ac62a8b9)・[Physics World](https://physicsworld.com/?p=106997)） | 記事作成待ち |
 | stomach-float | エレベーターやすべり台で、おなかがフワッとするのはなぜ？（元記事はまだない。2026-12-19 ユーザーが候補に追加。公開ずみの elevator の回は動くしくみの話で、この感じ方は扱っていない。未確認メモ（会話で出た話で、まだ調べていない）：下がり始めた一瞬、体の中のものが少しおくれてついてくる） | 記事作成待ち |
 
 ※ 問いの例は目安。元記事リンクがある行は、リンク先の問いをその動画で扱う。動画IDは制作フォルダ名として使う。
@@ -253,3 +252,4 @@
 | body-fat | 制作見送り。体が使った脂肪は、最後にどこへ行くの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/body-fat-where-it-goes.md)） |
 | height | 制作見送り。朝と夜で、背の高さが変わるってほんと？ |
 | eyes | 制作見送り。目を開けているのに、見えない場所があるってほんと？ |
+| curry-next-day | 制作見送り（2026-12-19 下調べのうえユーザーが見送りに）。カレーは、どうして次の日のほうがおいしいの？ 理由が一つに定まらない（じゃがいものでんぷんがとけて とろみがつき味が舌に残る説、煮つまって うま味・塩味・渋味がこくなる測定）。目かくしテスト（ディーキン大、2026年・査読前）で翌日のほうが好まれたのは4品のうちバターチキンだけ。東京都は前日調理をさけるよう すすめていて（ウエルシュ菌）、結論が安全の話とぶつかる。味は絵で見せにくい。下調べ：[本の紹介（稲垣栄洋）](https://ddnavi.com/review/938689/a/)・[明治大の味覚センサー](https://www.itmedia.co.jp/news/article/2312/21/1231221070/2)・[ScienceAlert](https://www.sciencealert.com/scientists-tested-whether-leftovers-really-taste-better-the-next-day-one-dish-stood-out)・[東京都 食品安全FAQ](https://www.hokeniryo.metro.tokyo.lg.jp/anzen/anzen/food_faq/chudoku/chudoku21) |
