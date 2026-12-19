@@ -1,0 +1,48 @@
+【タイトル案】
+アメンボは、どうして水の上を歩けるの？｜みのまわり図鑑 アメンボ
+
+【概要欄】
+池の水の上を、すいすいすべるアメンボ。よく見ると、脚の先のまわりの水が、少しへこんでいます。どうして、しずまないのでしょう。
+ひみつは、水の表面。水と空気のさかいめには、ぴんと張ったまくのようにはたらく力「表面張力」があります。アメンボの脚は、水の表面をやぶらずにへこませるので、へこんだ表面がもとにもどろうとして、脚を上へ押し返します。脚には、髪の毛よりずっと細い毛がびっしり生えていて、水をはじき、毛のあいだに空気をためています。
+
+0:00 オープニング・水の上をすべるアメンボ
+0:29 どうして、しずまないの？（予想）
+0:55 水の表面は、ぴんと張ったまく（表面張力）
+1:17 へこんだ水面が、脚を押し返す
+1:45 脚1本で、体の重さの約15倍
+2:04 脚には、細い毛がびっしり
+2:31 まん中の脚で、こいで進む
+2:55 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「アメンボは どうして みずの うえを あるけるの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/water-strider-walk/
+
+▼ 出典
+・D. L. Hu, J. W. M. Bush "The hydrodynamics of water-walking arthropods"（Journal of Fluid Mechanics, 2010）
+  https://thales.mit.edu/bush/wp-content/uploads/2012/04/striders-JFM.pdf
+・J. W. M. Bush "Water strider locomotion"（MIT、2003年）
+  https://thales.mit.edu/bush/index.php/2003/04/14/water-strider-locomotion-paradox-lost
+・X. Gao, L. Jiang "Water-repellent legs of water striders"（Nature 432, 36, 2004）
+  https://doi.org/10.1038/432036a
+・Live Science "Walking on Water: Insect's Secret Revealed"
+  https://www.livescience.com/62-walking-water-insect-secret-revealed.html
+・MIT News "MIT leaps to solution of walking-on-water mystery"（2003年）
+  https://news.mit.edu/2003/robostrider
+・UWM Field Station "Water Strider Revisited"（2012年）
+  https://uwm.edu/field-station/bug-of-the-week/water-strider-revisited/
+・Carolina Biological Supply "Water Walkers"
+  https://knowledge.carolina.com/timeless-tips/water-walkers/
+・田中麻奈美・柘植紀節「簡単な教材の考案、演示・解説と考察」大阪市立科学館研究報告 26（2016年）
+  https://www.sci-museum.jp/wp-content/themes/scimuseum2021/pdf/study/research/2016/pb26_097-099.pdf
+（出典の全体は、サイトの記事にあります）
+
+※ 水面のへこみや、脚の毛の絵は、しくみがわかるように、大きめにかいた、かんたんな絵です。
+※ 「脚1本で体の重さの約15倍」「くぼみの深さ4.38ミリまで水面がやぶれなかった」は、ガオさんとジャンさんの研究（Nature、2004年）で、ゲリス・レミギスという種類のアメンボの脚1本を調べた結果です。おもりをのせる絵は、力がふえていくことを見せるための絵です。
+※ アメンボが水に浮くのは、体から出す「ろう」のおかげと考えられてきましたが、同じ研究で、ろうだけでは足りず、細い毛と、毛に刻まれた細かいみぞのつくりがだいじだとわかりました。
+※ 進むときに水に力を伝えるのは、波ではなく、おもに水面の下にできる「うず」です（MIT、2003年）。
+※ 池や水路でアメンボを見るときは、かならず大人といっしょに、岸からはなれて見てください。水べに身をのり出したり、池に手を入れたりしないでください。
+※ 1円玉の実験は、大人といっしょに。洗剤は大人が入れ、口に入れたり、目にさわったりしないでください。池や川には、洗剤を入れないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #アメンボ #表面張力 #水 #虫 #いきもの #池 #しくみ #自由研究 #雑学 #親子で学ぶ #なぜなに
