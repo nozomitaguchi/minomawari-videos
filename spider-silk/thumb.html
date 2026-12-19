@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>クモの いと：クモは、どうしておしりから糸を出せるの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  NOW = { i: 0, t: 0.3 };
+  let o = DEFS + darkBg();
+  o += webDraw({ W: { cx: 1500, cy: 600, R: 640, n: 16 }, turns: 9, r0: 100, beads: 1, lw: 1.6 });
+  o += thread(1500, -10, 1500, 196, 10, K.silkL);
+  o += g(spider(0.4, { id: 'th', wig: 0 }), { x: 1500, y: 186, s: 1.85 });
+  o += `<circle cx="1500" cy="198" r="54" fill="none" stroke="${C.red}" stroke-width="14"/>`;
+  const T = (y, inner, size) => `<text x="64" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="30" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(190, `クモの <tspan fill="${K.liqD}">いと</tspan>は`, 176);
+  o += T(440, `<tspan fill="${C.red}">おしり</tspan>から？`, 190);
+  o += `<g transform="translate(300 1078) scale(1.22)">${brother(1.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [8, -8] })}</g>`;
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 50, pad: 46 }), { x: 800, y: 980 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
