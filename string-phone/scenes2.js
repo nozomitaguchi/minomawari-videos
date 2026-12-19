@@ -262,7 +262,7 @@ SCENES.push({
       let a = card(820, 560) + ctext(0, -210, q1, { size: fit(q1, 740, 44, 900), w: 900 });
       a += `<rect x="-340" y="-66" width="680" height="92" rx="46" fill="#fdeeee" stroke="${P.str}" stroke-width="9"/>`;
       for (let i = 0; i < 5; i++) { const ph = (((t * 0.35 + i / 5) % 1) + 1) % 1, x = -300 + ph * 600; a += g(`<path d="M -8 -24 A 30 30 0 0 1 -8 24" fill="none" stroke="${P.voice}" stroke-width="8" stroke-linecap="round"/><path d="M 12 -16 A 20 20 0 0 1 12 16" fill="none" stroke="${P.voice}" stroke-width="7" stroke-linecap="round"/>`, { x, y: -20, o: Math.min(1, ph * 6, (1 - ph) * 6) }); }
-      a += ctext(0, 70, '（いとを ふとい くだに した え）', { size: 30, w: 700, fill: C.muted });
+      a += ctext(0, 70, '（いとが くだだったら）', { size: 30, w: 700, fill: C.muted });
       const bt = cueF(0, 0.7);
       a += g(batsu(72), { x: 300, y: 150, o: prog(t, bt, 0.25), s: lerp(1.5, 1, eo(prog(t, bt, 0.3))) });
       a += g(ctext(-60, 172, 'くうきは とおらない', { size: 46, w: 900, fill: C.red }), { o: prog(t, bt + 0.2, 0.3) });
