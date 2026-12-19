@@ -1,0 +1,46 @@
+【タイトル案】
+時計の針は、どうしていつも同じ速さで進むの？｜みのまわり図鑑 とけいの はり
+
+【概要欄】
+かべの時計の細い針は、カチッ、カチッと、いつも同じ速さで進みます。どうして、速くなったり遅くなったりしないのでしょう。
+ひみつは、時計の中の「水晶」という小さな石。電気を流すと、ふつう1秒間に3万2768回もふるえます。回路がその数を、半分、また半分と15回わると、ちょうど「1秒に1回」の合図に。合図のたびに小さなモーターの磁石がくるっと半回転し、歯車がその動きをゆっくりにして、秒針を1目盛り進めます。分針と時針が、同じ歯車のつながりで60分の1・12分の1の速さになるわけも、親子で見られるアニメにしました。
+
+0:00 オープニング・秒針のカチッ
+0:30 1秒を決めているのは何？（予想）
+0:58 時計は「くり返し」を数えている
+1:18 水晶は電気でふるえる
+1:38 半分、また半分…15回で「1秒に1回」
+2:09 磁石のモーターと歯車
+2:30 分針は60分の1、時針は12分の1
+2:53 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「とけいの はりは どうして いつも おなじ はやさで すすむの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/clock-hands/
+
+▼ 出典
+・NIST（アメリカ国立標準技術研究所）「Timekeeping and clocks FAQs」（2024年）
+  https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs
+・M. A. Lombardi「The Evolution of Time Measurement, Part 2: Quartz Clocks」IEEE Instrumentation & Measurement Magazine（2011年）
+  https://tf.boulder.nist.gov/general/pdf/2534.pdf
+・Ingenia「How does that work?」
+  https://ingenia.org.uk/articles/how-does-that-work/
+・グランドセイコー「9F クオーツ」
+  https://www.grand-seiko.com/jp-ja/collections/movement/quartz
+・名古屋市科学館 展示解説「S319 時計」
+  https://www.ncsm.city.nagoya.jp/exhibit_files/pdf/S319.pdf
+・カシオ PRT-40C 修理マニュアル「15-3 Explanation of Each Part of Module」
+  https://www.manualslib.com/manual/1273582/Casio-Prt-40c.html?page=46
+・シチズン時計 特許 特開昭59-31470「時計の輪列」
+  https://patents.google.com/patent/JPS5931470A/ja
+（出典の全体は、サイトの記事にあります）
+
+※ 水晶・回路・モーター・歯車の絵は、しくみがわかるようにかいた、かんたんな絵です。歯車の数や形、モーターの形は、じっさいの時計とはちがいます。
+※ 「長さ3ミリほど・ふたまたのフォークの形」は、腕時計の中の水晶の話です（Ingenia）。
+※ 「1秒間に3万2768回」は、時計の水晶でふつうに使われている数です（NIST）。3万2768は、2を15回かけた数なので、半分にする回路を15だん重ねると、ちょうど1になります。
+※ 秒針が1秒に1目盛りずつ進むのは、ふつうのクオーツ時計の話です。秒針がなめらかに回る時計もあります。
+※ 3本の針がならんで回る場面は、ちがいが見えるように早送りにしています。
+※ 時計をはずしたり、電池のふたを開けたりするのは、大人にまかせてください。電池は、ぜったいに口に入れないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #時計 #クオーツ #水晶 #歯車 #しくみ #おうち #自由研究 #雑学 #親子で学ぶ #なぜなに
