@@ -198,6 +198,7 @@
 | skating-spin | スケートのスピンは腕を縮めるとなぜ速くなるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/skating-spin.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/skating/#t-skating-spin)） | 候補 |
 | balloon-car | 車が発進するとヘリウム風船だけ前に傾くのはなぜ？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/balloon-car.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/balloon/#t-balloon-car)） | 候補 |
 | slinky-drop | 伸ばしたばねを落とすと下の端だけ空中で止まるのはなぜ？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/slinky-drop.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/slinky/#t-slinky-drop)） | 候補 |
+| curry-next-day | カレーは、どうして次の日のほうがおいしいの？（元記事はまだない。2026-12-19 ユーザーが候補に追加。未確認メモ（会話で出た話で、まだ調べていない）：冷めていくときに味が具にしみこむ、じゃがいもや玉ねぎがとけて、とろみとうまみが広がる。鍋のまま常温に置くとウェルシュ菌がふえやすいので、注意を一言入れる） | 記事作成待ち |
 
 ※ 問いの例は目安。元記事リンクがある行は、リンク先の問いをその動画で扱う。動画IDは制作フォルダ名として使う。
 
