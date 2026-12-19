@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>きせつ：どうして夏は暑くて、冬は寒いの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  // ひだり：なつ（たかい おひさま）、みぎ：ふゆ（ひくい おひさま）
+  const SP = '0,0 1160,0 860,1080 0,1080', WP = '1160,0 1920,0 1920,1080 860,1080';
+  let o = DEFS;
+  o += `<clipPath id="cl"><polygon points="${SP}"/></clipPath><clipPath id="cr"><polygon points="${WP}"/></clipPath>`;
+  o += `<linearGradient id="ts" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f86d8"/><stop offset="1" stop-color="#cfe9fa"/></linearGradient>`;
+  o += `<linearGradient id="tw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbdd6"/><stop offset="1" stop-color="#eef4f8"/></linearGradient>`;
+  o += `<g clip-path="url(#cl)"><rect width="1920" height="1080" fill="url(#ts)"/>${sunR(250, 190, 120, 0.4)}${cloud(760, 150, 1.0)}<path d="M 0 880 Q 500 810 1160 890 L 1160 1080 L 0 1080 Z" fill="#6fba68"/></g>`;
+  o += `<g clip-path="url(#cr)"><rect width="1920" height="1080" fill="url(#tw)"/>${sunR(1250, 700, 84, 0.4)}${cloud(1560, 130, 0.8, '#f4f7fa', 0.85)}<path d="M 800 900 Q 1400 820 1920 890 L 1920 1080 L 800 1080 Z" fill="#cfd3b4"/>${bareTree(1800, 930, 2.6)}</g>`;
+  o += `<line x1="1160" y1="0" x2="860" y2="1080" stroke="#fffaf0" stroke-width="14"/>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(460, `<tspan fill="${SW.sum}">夏</tspan>は <tspan fill="${SW.sum}">暑い</tspan>のに`, 180);
+  o += T(700, `<tspan fill="${SW.win}">冬</tspan>は <tspan fill="${SW.win}">寒い</tspan>`, 180);
+  o += `<g transform="translate(1560 1060)">${seasonKid('w', 0.25, 0.9)}</g>`;
+  o += `<g transform="translate(730 1066)">${seasonKid('s', 0.1, 0.5)}</g>`;
+  o += g(bubble(260, 170, 'なぜ？', { size: 84, tail: 'right' }), { x: 1420, y: 480 });
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 300, y: 950 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
