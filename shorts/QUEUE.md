@@ -88,3 +88,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | strawberry-seeds | いちごのつぶつぶ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:19 | |
 | snail-first-shell | カタツムリのからのはじまり | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:23 | |
 | pigeon-babies | ハトのひなを見ないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:26 | |
+| mikan-white-threads | みかんの白いすじ | 作成中 | Claude | 2026-12-20 18:30 | |
