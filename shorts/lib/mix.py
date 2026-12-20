@@ -4,7 +4,8 @@ import numpy as np
 d = pathlib.Path(sys.argv[1]).resolve(); ROOT = d.parent.parent
 sys.path.insert(0, str(ROOT)); import bgm
 cfg = json.load(open(d / 'short.json')); SRC = ROOT / cfg['src']
-preset, seed = re.search(r"BGM_PRESET, BGM_SEED = '(\w+)', (\d+)", (SRC / 'mix.py').read_text()).groups()
+_m = re.search(r"BGM_PRESET, BGM_SEED = '(\w+)', (\d+)", (SRC / 'mix.py').read_text())
+preset, seed = _m.groups() if _m else cfg['bgm']  # 古い本編（BGM_PRESET がない）は short.json の "bgm": ["曲調", 番号]
 TL = json.loads(re.sub(r'^window.TL = |;\s*$', '', open(d / 'timeline.js').read()))
 SR = 44100; TOTAL = TL['total']; N = int(TOTAL * SR) + SR
 starts = np.cumsum([0] + [s['dur'] for s in TL['scenes'][:-1]])
