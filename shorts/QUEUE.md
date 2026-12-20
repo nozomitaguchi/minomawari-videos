@@ -77,3 +77,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | string-phone | 糸電話で声がとどくわけ | 作成中 | Claude | 2026-12-20 17:56 | |
 | dog-panting | 犬が舌を出してハアハアするわけ | 作成中 | Claude | 2026-12-20 17:56 | |
 | water-strider | アメンボが水に浮くわけ | 作成中 | Claude | 2026-12-20 17:58 | |
+| fish-gills | 魚が水の中で息ができるわけ | 作成中 | Claude | 2026-12-20 17:58 | |
