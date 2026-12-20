@@ -53,3 +53,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | rain-ground-water | 雨水のゆくえ | アップ済み | Duet | 2026-12-13 08:40 | 8LDybjIOhD0 |
 | winter-trees | 冬の木 | 作成中 | Claude | 2026-12-20 16:52 | |
 | manhole | マンホールのふたが丸いわけ | 作成中 | Claude | 2026-12-20 16:51 | |
+| faucet | 蛇口から水が出るわけ | 作成中 | Claude | 2026-12-20 16:53 | |
