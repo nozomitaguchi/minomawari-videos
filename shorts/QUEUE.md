@@ -73,7 +73,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | eye-tears-blink | 泣くと鼻水が出るわけ | アップ済み | Claude | 2026-12-20 17:45 | XJ6IQeOZfjc |
 | nails-and-hair | つめや髪を切っても痛くないわけ | アップ済み | Claude | 2026-12-20 17:48 | eJ5LcrepglE |
 | futon-warmth | おふとんがだんだんあったかくなるわけ | アップ済み | Claude | 2026-12-20 17:50 | fd8y26sZbsA |
-| sweat | あせが出るわけ | 作成中 | Claude | 2026-12-20 17:51 | |
+| sweat | あせが出るわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 17:51 | |
 | string-phone | 糸電話で声がとどくわけ | 作成中 | Claude | 2026-12-20 17:56 | （動画はできている。検品が Gemini 429 で止まった。回復後に Actions を流すだけ） |
 | dog-panting | 犬が舌を出してハアハアするわけ | 保留（検品が Gemini API 429（1日の上限）で止まった。中身の指摘はなし。上限が戻る日本時間17時以降に流しなおせばよい） | Claude | 2026-12-20 17:56 | |
 | water-strider | アメンボが水に浮くわけ | アップ済み | Claude | 2026-12-20 17:58 | uddxYHorqFQ |
@@ -81,8 +81,8 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | zipper | ファスナーの歯がかみ合うわけ | 保留（検品が Gemini API 429（1日の上限）で止まった。中身の指摘はなし。上限が戻る日本時間17時以降に流しなおせばよい） | Claude | 2026-12-20 18:00 | |
 | tape-sticky | テープがくっつくわけ | アップ済み | Claude | 2026-12-20 18:01 | UvXLnbbS3YM |
 | bicycle-freewheel | 自転車がペダルを止めても進むわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:03 | |
-| breath-warm-cool | はーっとあったか、ふーっとつめたいわけ | 作成中 | Claude | 2026-12-20 18:05 | |
+| breath-warm-cool | はーっとあったか、ふーっとつめたいわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:05 | |
 | contrail | 飛行機雲ができるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:07 | |
-| earwax | 耳あかができるわけ | 作成中 | Claude | 2026-12-20 18:09 | |
-| banana-seeds | バナナのたね | 作成中 | Claude | 2026-12-20 18:12 | |
-| strawberry-seeds | いちごのつぶつぶ | 作成中 | Claude | 2026-12-20 18:19 | |
+| earwax | 耳あかができるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:09 | |
+| banana-seeds | バナナのたね | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:12 | |
+| strawberry-seeds | いちごのつぶつぶ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:19 | |
