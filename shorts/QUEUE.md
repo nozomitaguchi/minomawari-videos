@@ -56,7 +56,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | faucet | 蛇口から水が出るわけ | アップ済み | Claude | 2026-12-20 16:53 | 45VSE5eCjTA |
 | siren-doppler | 救急車のサイレンの音が変わるわけ | 作成中 | Claude | 2026-12-20 17:05 | |
 | fridge | 冷蔵庫の外があったかいわけ | アップ済み | Claude | 2026-12-20 17:05 | 3urAfKvM-KE |
-| washing-machine | 洗濯機が水をしぼるわけ | 作成中 | Claude | 2026-12-20 17:11 | |
-| toilet | トイレに水が残るわけ | 作成中 | Claude | 2026-12-20 17:13 | |
+| washing-machine | 洗濯機が水をしぼるわけ | アップ済み | Claude | 2026-12-20 17:11 | QEqsOFrmvdw |
+| toilet | トイレに水が残るわけ | アップ済み | Claude | 2026-12-20 17:13 | A-Wad3hG7tw |
 | soap | 石けんでよごれが落ちるわけ | 作成中 | Claude | 2026-12-20 17:16 | |
 | pencil | 鉛筆が消しゴムで消えるわけ | 作成中 | Claude | 2026-12-20 17:19 | |
