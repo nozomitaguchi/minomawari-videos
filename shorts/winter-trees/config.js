@@ -62,10 +62,10 @@ window.SHORT = {
         const ph = (t * 0.4 + i * 0.37) % 1, [cx, cy, r] = GK_CAN[i % 6];
         out += drop(TX + (cx + (rnd(i, 5) - 0.5) * r * 1.4) * TS + ph * 30, GY + (cy - r * 0.6) * TS - ph * 110, 0.9, wO * (1 - ph) * Math.min(1, ph * 5));
       }
-      out += pop(badge('ねから すった みず', { fill: TR.water, size: 38 }), t, c0 + 0.6, 540, 1235, { end: c1 + 0.2 });
+      out += pop(badge('ねから すった みず', { fill: TR.water, size: 38 }), t, c0 + 0.6, 540, 1258, { end: c1 + 0.2 });
       out += pop(badge('はっぱの あなから でていく', { fill: TR.water, size: 40 }), t, c0 + 2.2, 540, 440, { end: c1 + 0.2 });
       out += pop(badge('つちが こおる', { fill: TR.coldDk, size: 40 }), t, c1 + 1.4, 540, 440, { end: c2 - 0.1 });
-      out += pop(badge('ねが みずを すえない', { fill: C.red, size: 38 }), t, c1 + 3.4, 540, 1235, { end: c3 + 0.2 });
+      out += pop(badge('ねが みずを すえない', { fill: C.red, size: 38 }), t, c1 + 3.4, 540, 1258, { end: c3 + 0.2 });
       out += pop(badge('それでも でていく', { fill: TR.water, size: 40 }), t, c2 + 0.6, 540, 440, { end: c3 - 0.1 });
       const gO = prog(t, c2 + 1.0, 0.5);
       if (gO > 0) {
