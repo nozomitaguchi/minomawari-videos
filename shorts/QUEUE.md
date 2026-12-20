@@ -98,5 +98,5 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | rail-joint | 電車のガタンゴトンが鳴るわけ | アップ済み | Claude | 2026-12-20 18:51 | BXEGh4kbH4c |
 | fish-thirsty | 魚はのどがかわくの？ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:51 | |
 | bicycle-balance | 自転車がたおれないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:54 | |
-| battery-toy | 電池でおもちゃが動くわけ | 作成中 | Claude | 2026-12-20 18:57 | |
 | underwater-voice | 水の中で声が聞こえにくいわけ | 作成中 | Claude | 2026-12-20 18:58 | |
+| battery-toy | 電池でおもちゃが動くわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:57 | |
