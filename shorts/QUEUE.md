@@ -81,3 +81,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | zipper | ファスナーの歯がかみ合うわけ | 作成中 | Claude | 2026-12-20 18:00 | |
 | tape-sticky | テープがくっつくわけ | 作成中 | Claude | 2026-12-20 18:01 | |
 | bicycle-freewheel | 自転車がペダルを止めても進むわけ | 作成中 | Claude | 2026-12-20 18:03 | |
+| breath-warm-cool | はーっとあったか、ふーっとつめたいわけ | 作成中 | Claude | 2026-12-20 18:05 | |
