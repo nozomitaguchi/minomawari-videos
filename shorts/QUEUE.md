@@ -69,7 +69,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | cicada | セミが夏に鳴くわけ | アップ済み | Claude | 2026-12-20 17:34 | 02NQgoPqTfE |
 | mosquito-bite | 蚊にさされるとかゆいわけ | 作成中 | Claude | 2026-12-20 17:38 | |
 | baby-teeth | 歯がぬけて生えかわるわけ | 作成中 | Claude | 2026-12-20 17:41 | |
-| umbrella | 傘がいっぺんに開くわけ | 作成中 | Claude | 2026-12-20 17:42 | |
+| umbrella | 傘がいっぺんに開くわけ | アップ済み | Claude | 2026-12-20 17:42 | zNIdl9Q5FH4 |
 | eye-tears-blink | 泣くと鼻水が出るわけ | 作成中 | Claude | 2026-12-20 17:45 | |
 | nails-and-hair | つめや髪を切っても痛くないわけ | 作成中 | Claude | 2026-12-20 17:48 | |
 | futon-warmth | おふとんがだんだんあったかくなるわけ | 作成中 | Claude | 2026-12-20 17:50 | |
