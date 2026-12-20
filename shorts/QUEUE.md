@@ -119,7 +119,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | summer-winter | 夏はあつくて冬はさむいわけ | 作成中 | Claude | 2026-12-20 19:42 | |
 | adult-height | 大人になると背がのびないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:45 |  |
 | aquarium-big-fish | 水族館の大きな魚が小さな魚を食べないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:48 |  |
-| cold | かぜをひくと熱が出るわけ | 作成中 | Claude | 2026-12-20 19:50 | |
+| cold | かぜをひくと熱が出るわけ | アップ済み | Claude | 2026-12-20 19:50 | eJ6WnXFpn8s |
 | bird-fly | 鳥が空を飛べるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:52 |  |
 | digestion | 食べたものがうんちになるわけ | 作成中 | Claude | 2026-12-20 19:56 | |
 | poop-color | うんちが茶色いわけ | 作成中 | Claude | 2026-12-20 19:57 | |
