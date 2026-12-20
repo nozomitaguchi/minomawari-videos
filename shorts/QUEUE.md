@@ -72,7 +72,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | umbrella | 傘がいっぺんに開くわけ | アップ済み | Claude | 2026-12-20 17:42 | zNIdl9Q5FH4 |
 | eye-tears-blink | 泣くと鼻水が出るわけ | 作成中 | Claude | 2026-12-20 17:45 | |
 | nails-and-hair | つめや髪を切っても痛くないわけ | アップ済み | Claude | 2026-12-20 17:48 | eJ5LcrepglE |
-| futon-warmth | おふとんがだんだんあったかくなるわけ | 作成中 | Claude | 2026-12-20 17:50 | |
+| futon-warmth | おふとんがだんだんあったかくなるわけ | アップ済み | Claude | 2026-12-20 17:50 | fd8y26sZbsA |
 | sweat | あせが出るわけ | 作成中 | Claude | 2026-12-20 17:51 | |
 | string-phone | 糸電話で声がとどくわけ | 作成中 | Claude | 2026-12-20 17:56 | |
 | dog-panting | 犬が舌を出してハアハアするわけ | 作成中 | Claude | 2026-12-20 17:56 | |
