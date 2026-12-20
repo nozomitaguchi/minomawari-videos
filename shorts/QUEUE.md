@@ -58,7 +58,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | fridge | 冷蔵庫の外があったかいわけ | アップ済み | Claude | 2026-12-20 17:05 | 3urAfKvM-KE |
 | washing-machine | 洗濯機が水をしぼるわけ | アップ済み | Claude | 2026-12-20 17:11 | QEqsOFrmvdw |
 | toilet | トイレに水が残るわけ | アップ済み | Claude | 2026-12-20 17:13 | A-Wad3hG7tw |
-| soap | 石けんでよごれが落ちるわけ | 作成中 | Claude | 2026-12-20 17:16 | |
+| soap | 石けんでよごれが落ちるわけ | アップ済み | Claude | 2026-12-20 17:16 | cM_eudrRLfI |
 | pencil | 鉛筆が消しゴムで消えるわけ | 作成中 | Claude | 2026-12-20 17:19 | |
 | lights-off-dark | 電気を消すと暗くなるわけ | 作成中 | Claude | 2026-12-20 17:22 | |
 | coin-holes | 5円玉と50円玉の穴 | 作成中 | Claude | 2026-12-20 17:24 | |
