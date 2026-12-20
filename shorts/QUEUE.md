@@ -51,9 +51,9 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | mochi-puff | おもちがふくらむわけ | アップ済み | Duet | 2026-12-13 08:28 | RqS9E-SX-bE（v2。旧 mvWnqZtmgcE は消す） |
 | sky-cloud-white | 雲の色 | アップ済み | Duet | 2026-12-13 08:31 | P65Ujx-zbF4 |
 | rain-ground-water | 雨水のゆくえ | アップ済み | Duet | 2026-12-13 08:40 | 8LDybjIOhD0 |
-| winter-trees | 冬の木 | 作成中 | Claude | 2026-12-20 16:52 | |
+| winter-trees | 冬の木 | アップ済み | Claude | 2026-12-20 16:52 | ZHoqIfvEdbM |
 | manhole | マンホールのふたが丸いわけ | アップ済み | Claude | 2026-12-20 16:51 | UhuI_baDnI0 |
-| faucet | 蛇口から水が出るわけ | 作成中 | Claude | 2026-12-20 16:53 | |
+| faucet | 蛇口から水が出るわけ | アップ済み | Claude | 2026-12-20 16:53 | 45VSE5eCjTA |
 | siren-doppler | 救急車のサイレンの音が変わるわけ | 作成中 | Claude | 2026-12-20 17:05 | |
 | fridge | 冷蔵庫の外があったかいわけ | 作成中 | Claude | 2026-12-20 17:05 | |
 | washing-machine | 洗濯機が水をしぼるわけ | 作成中 | Claude | 2026-12-20 17:11 | |
