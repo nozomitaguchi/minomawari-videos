@@ -71,3 +71,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | baby-teeth | 歯がぬけて生えかわるわけ | 作成中 | Claude | 2026-12-20 17:41 | |
 | umbrella | 傘がいっぺんに開くわけ | 作成中 | Claude | 2026-12-20 17:42 | |
 | eye-tears-blink | 泣くと鼻水が出るわけ | 作成中 | Claude | 2026-12-20 17:45 | |
+| nails-and-hair | つめや髪を切っても痛くないわけ | 作成中 | Claude | 2026-12-20 17:48 | |
