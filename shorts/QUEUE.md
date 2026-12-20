@@ -111,4 +111,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | itch | かくともっとかゆくなるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:22 |  |
 | bruise | ぶつけると青あざができるわけ | 作成中 | Claude | 2026-12-20 19:22 | |
 | motion-sickness | 乗りものよいのわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:28 |  |
-| numb-legs | 足がしびれるわけ | 作成中 | Claude | 2026-12-20 19:31 | |
+| numb-legs | 足がしびれるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:31 |  |
