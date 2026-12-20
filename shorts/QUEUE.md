@@ -55,6 +55,6 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | manhole | マンホールのふたが丸いわけ | アップ済み | Claude | 2026-12-20 16:51 | UhuI_baDnI0 |
 | faucet | 蛇口から水が出るわけ | アップ済み | Claude | 2026-12-20 16:53 | 45VSE5eCjTA |
 | siren-doppler | 救急車のサイレンの音が変わるわけ | 作成中 | Claude | 2026-12-20 17:05 | |
-| fridge | 冷蔵庫の外があったかいわけ | 作成中 | Claude | 2026-12-20 17:05 | |
+| fridge | 冷蔵庫の外があったかいわけ | アップ済み | Claude | 2026-12-20 17:05 | 3urAfKvM-KE |
 | washing-machine | 洗濯機が水をしぼるわけ | 作成中 | Claude | 2026-12-20 17:11 | |
 | toilet | トイレに水が残るわけ | 作成中 | Claude | 2026-12-20 17:13 | |
