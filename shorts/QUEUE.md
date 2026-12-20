@@ -124,4 +124,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | digestion | 食べたものがうんちになるわけ | 保留（できあがり・push ずみ。Gemini 検品が 429 で2回止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 19:56 | |
 | poop-color | うんちが茶色いわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:57 |  |
 | cold-mucus-color | かぜの鼻水が黄色くなるわけ | 保留（本編の動画IDが youtube-ids.json から消えている〔前は ep285j-apv0〕。本編が公開のままか たしかめてから作る） | Claude | 2026-12-20 20:00 |  |
-| shingou | 青信号はなぜ「青」？ | 作成中 | Claude | 2026-12-20 20:00 | |
+| shingou | 青信号はなぜ「青」？ | 保留（できあがり・push ずみ。Actions での書き出しは通った。Gemini 検品が 429 で止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 20:00 | |
