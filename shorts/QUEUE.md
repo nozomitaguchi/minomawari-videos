@@ -70,3 +70,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | mosquito-bite | 蚊にさされるとかゆいわけ | 作成中 | Claude | 2026-12-20 17:38 | |
 | baby-teeth | 歯がぬけて生えかわるわけ | 作成中 | Claude | 2026-12-20 17:41 | |
 | umbrella | 傘がいっぺんに開くわけ | 作成中 | Claude | 2026-12-20 17:42 | |
+| eye-tears-blink | 泣くと鼻水が出るわけ | 作成中 | Claude | 2026-12-20 17:45 | |
