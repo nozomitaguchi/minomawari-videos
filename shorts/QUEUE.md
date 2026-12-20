@@ -109,3 +109,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | bed-hair | ねぐせがつくわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:15 | |
 | heartbeat-running | 走るとドキドキするわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:18 |  |
 | itch | かくともっとかゆくなるわけ | 作成中 | Claude | 2026-12-20 19:22 | |
+| bruise | ぶつけると青あざができるわけ | 作成中 | Claude | 2026-12-20 19:22 | |
