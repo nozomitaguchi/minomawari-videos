@@ -127,11 +127,11 @@ window.SHORT = {
         c += `<rect x="-450" y="-52" width="${620 * grow}" height="80" rx="14" fill="${CC.soil}"/>`;
         for (let i = 0; i < 6; i++) if (grow > (i + 0.6) / 6) c += larva(-394 + i * 100, -10, 1.6, { c: '#e0bd8a' });
         c += g(text(-180, 84, '2ねん 〜 じゅうすうねん', { size: 44, w: 900, fill: CC.larvaDk }), { o: prog(t, bk + 1.0, 0.4) });
-        c += g(`<rect x="178" y="-52" width="${84 * g2}" height="80" rx="14" fill="${C.yellow}"/>` + cicadaTop(220, -14, 1.15) + text(330, -92, 'ちじょう', { size: 36, w: 900, fill: '#a86a10' }) + text(340, 66, 'すうしゅうかん〜', { size: 32, w: 900, fill: '#a86a10' }) + text(340, 108, '1かげつ ほど', { size: 40, w: 900, fill: '#a86a10' }), { o: prog(t, bk + 1.7, 0.3) });
+        c += g(`<rect x="178" y="-52" width="${84 * g2}" height="80" rx="14" fill="${C.yellow}"/>` + cicadaTop(220, -14, 1.15) + text(320, -92, 'おとなの セミ', { size: 34, w: 900, fill: '#a86a10' }) + text(340, 66, 'すうしゅうかん〜', { size: 32, w: 900, fill: '#a86a10' }) + text(340, 108, '1かげつ ほど', { size: 40, w: 900, fill: '#a86a10' }), { o: prog(t, bk + 1.7, 0.3) });
         out += g(c, { x: 540, y: 1160, o: prog(t, bk, 0.4), s: 0.92 * lerp(0.94, 1, eo(prog(t, bk, 0.4))) });
       }
       out += kidShow('B', t, 120, GY + OY + 6, { s: 0.36, start: cue(3) - 0.9, n: 0, side: 'right', size: 38, look: [5, -6] });
-      out += at('だから なくのは ちじょうに いる みじかい あいだ', t, c4 + 0.4, 1e9, '#e0662c', 540, 450, 34);
+      out += at('なくのは つちから でた みじかい あいだ だけ', t, c4 + 0.4, 1e9, '#e0662c', 540, 450, 38);
       return out;
     },
   },
