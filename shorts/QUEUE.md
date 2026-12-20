@@ -115,5 +115,5 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | snoring | いびきのわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:35 |  |
 | eyelash-length | まつげがのびすぎないわけ | 作成中 | Claude | 2026-12-20 19:35 | |
 | quiet-ringing | しずかだとキーンと聞こえるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:37 |  |
-| eyesight-blur | 遠くがぼやけるわけ | 作成中 | Claude | 2026-12-20 19:41 | |
+| eyesight-blur | 遠くがぼやけるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:41 |  |
 | summer-winter | 夏はあつくて冬はさむいわけ | 作成中 | Claude | 2026-12-20 19:42 | |
