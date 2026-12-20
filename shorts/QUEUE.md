@@ -105,4 +105,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | navel | おへそがあるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:06 | |
 | blinking | まばたきをするわけ | 作成中 | Claude | 2026-12-20 19:10 | |
 | dark-adaptation | 暗いところで目がなれるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:09 | |
-| sunburn | 日焼けするわけ | 作成中 | Claude | 2026-12-20 19:13 | |
+| sunburn | 日焼けするわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:13 | |
