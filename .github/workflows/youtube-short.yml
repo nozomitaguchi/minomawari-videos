@@ -63,7 +63,7 @@ jobs:
       - name: Render
         run: |
           SRC=$(python -c "import json,sys;print(json.load(open('shorts/'+sys.argv[1]+'/short.json'))['src'])" "$SHORT")
-          sh "$SRC/build_scenes.sh"
+          if [ -f "$SRC/build_scenes.sh" ]; then sh "$SRC/build_scenes.sh"; fi  # 古い本編（shingou）は scenes.js がそのまま
           python shorts/lib/build_timeline.py "shorts/$SHORT"
           python shorts/lib/mix.py "shorts/$SHORT"
           python shorts/lib/render.py "shorts/$SHORT" v

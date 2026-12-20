@@ -51,7 +51,7 @@ jobs:
             fi
             echo "$N: 書き出しがないので、ここで書き出す"
             SRC=$(python -c "import json,sys;print(json.load(open('shorts/'+sys.argv[1]+'/short.json'))['src'])" "$N")
-            sh "$SRC/build_scenes.sh" && python shorts/lib/build_timeline.py "shorts/$N" && python shorts/lib/mix.py "shorts/$N" && python shorts/lib/render.py "shorts/$N" v
+            { [ ! -f "$SRC/build_scenes.sh" ] || sh "$SRC/build_scenes.sh"; } && python shorts/lib/build_timeline.py "shorts/$N" && python shorts/lib/mix.py "shorts/$N" && python shorts/lib/render.py "shorts/$N" v
           done < /tmp/names.txt
       - name: Review
         id: review
