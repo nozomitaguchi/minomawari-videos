@@ -116,7 +116,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | eyelash-length | まつげがのびすぎないわけ | 保留（できあがり・push ずみ。Gemini 検品が 429 で2回止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 19:35 | |
 | quiet-ringing | しずかだとキーンと聞こえるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:37 |  |
 | eyesight-blur | 遠くがぼやけるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:41 |  |
-| summer-winter | 夏はあつくて冬はさむいわけ | 作成中 | Claude | 2026-12-20 19:42 | |
+| summer-winter | 夏はあつくて冬はさむいわけ | 保留（できあがり・push ずみ。Gemini 検品がタイムアウトと 429 で2回止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 19:42 | |
 | adult-height | 大人になると背がのびないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:45 |  |
 | aquarium-big-fish | 水族館の大きな魚が小さな魚を食べないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:48 |  |
 | cold | かぜをひくと熱が出るわけ | アップ済み | Claude | 2026-12-20 19:50 | eJ6WnXFpn8s |
