@@ -63,3 +63,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | lights-off-dark | 電気を消すと暗くなるわけ | 作成中 | Claude | 2026-12-20 17:22 | |
 | coin-holes | 5円玉と50円玉の穴 | 作成中 | Claude | 2026-12-20 17:24 | |
 | ant | アリの行列 | 作成中 | Claude | 2026-12-20 17:25 | |
+| tummy-rumble | おなかが鳴るわけ | 作成中 | Claude | 2026-12-20 17:28 | |
