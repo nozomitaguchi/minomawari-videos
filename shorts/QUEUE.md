@@ -68,7 +68,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | kettle-whistle | やかんがピーと鳴るわけ | アップ済み | Claude | 2026-12-20 17:34 | 2SutGqft5pM |
 | cicada | セミが夏に鳴くわけ | アップ済み | Claude | 2026-12-20 17:34 | 02NQgoPqTfE |
 | mosquito-bite | 蚊にさされるとかゆいわけ | アップ済み | Claude | 2026-12-20 17:38 | WnUtO1BbxUY |
-| baby-teeth | 歯がぬけて生えかわるわけ | 作成中 | Claude | 2026-12-20 17:41 | |
+| baby-teeth | 歯がぬけて生えかわるわけ | アップ済み | Claude | 2026-12-20 17:41 | Zuq9wAeLhEU |
 | umbrella | 傘がいっぺんに開くわけ | アップ済み | Claude | 2026-12-20 17:42 | zNIdl9Q5FH4 |
 | eye-tears-blink | 泣くと鼻水が出るわけ | 作成中 | Claude | 2026-12-20 17:45 | |
 | nails-and-hair | つめや髪を切っても痛くないわけ | アップ済み | Claude | 2026-12-20 17:48 | eJ5LcrepglE |
