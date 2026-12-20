@@ -124,3 +124,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | digestion | 食べたものがうんちになるわけ | 作成中 | Claude | 2026-12-20 19:56 | |
 | poop-color | うんちが茶色いわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:57 |  |
 | cold-mucus-color | かぜの鼻水が黄色くなるわけ | 作成中 | Claude | 2026-12-20 20:00 | |
+| shingou | 青信号はなぜ「青」？ | 作成中 | Claude | 2026-12-20 20:00 | |
