@@ -50,5 +50,5 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | rain-snow | 雨と雪 | アップ済み | Duet | 2026-12-13 08:26 | uuV7trgi7hg |
 | mochi-puff | おもちがふくらむわけ | アップ済み | Duet | 2026-12-13 08:28 | RqS9E-SX-bE（v2。旧 mvWnqZtmgcE は消す） |
 | sky-cloud-white | 雲の色 | アップ済み | Duet | 2026-12-13 08:31 | P65Ujx-zbF4 |
-| rain-ground-water | 雨水のゆくえ | 作成中 | Duet | 2026-12-13 08:40 |  |
-| winter-trees | 冬の木 | 作成中 | Duet | 2026-12-13 08:46 | |
+| rain-ground-water | 雨水のゆくえ | アップ済み | Duet | 2026-12-13 08:40 | 8LDybjIOhD0 |
+| winter-trees | 冬の木 | 作成中 | Claude | 2026-12-20 16:52 | |
