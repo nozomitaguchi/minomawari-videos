@@ -122,4 +122,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | cold | かぜをひくと熱が出るわけ | アップ済み | Claude | 2026-12-20 19:50 | eJ6WnXFpn8s |
 | bird-fly | 鳥が空を飛べるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:52 |  |
 | digestion | 食べたものがうんちになるわけ | 作成中 | Claude | 2026-12-20 19:56 | |
-| poop-color | うんちが茶色いわけ | 作成中 | Claude | 2026-12-20 19:57 | |
+| poop-color | うんちが茶色いわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:57 |  |
