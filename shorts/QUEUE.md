@@ -85,3 +85,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | contrail | 飛行機雲ができるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:07 | |
 | earwax | 耳あかができるわけ | 作成中 | Claude | 2026-12-20 18:09 | |
 | banana-seeds | バナナのたね | 作成中 | Claude | 2026-12-20 18:12 | |
+| strawberry-seeds | いちごのつぶつぶ | 作成中 | Claude | 2026-12-20 18:19 | |
