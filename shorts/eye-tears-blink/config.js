@@ -77,8 +77,7 @@ window.SHORT = {
         let b = roomV();
         b += kidShow('B', t, BX, BY, { s: BS, start: -1, n: 1, eyes: 'closed', mouth: 'open', bubble: false, enter: 'pop', act: 'nod' });
         b += cryOverlay(t, BX, BY, BS, { tears: 1, snot: 1 });
-        b += pop(badge('はなに ながれこんだ なみだ', { fill: '#5b8fb0', size: 42 }), t, cue(4) + 1.2, 540, 470);
-        b += g(arrow2(560, 520, BX - 9 * BS + 10, BY - 250 * BS - 20, '#5b8fb0', 10), { o: prog(t, cue(4) + 1.6, 0.3) });
+        b += callout(BX - 9 * BS, BY - 250 * BS + 14, 580, 1000, 'はなに ながれた なみだ', prog(t, cue(4) + 1.2, 0.3), { col: '#5b8fb0', size: 38 });
         out += g(b, { o: bO });
       }
       return out;
