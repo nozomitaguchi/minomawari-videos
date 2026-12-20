@@ -65,7 +65,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | ant | アリの行列 | アップ済み | Claude | 2026-12-20 17:25 | apvZ1g806ng |
 | tummy-rumble | おなかが鳴るわけ | アップ済み | Claude | 2026-12-20 17:28 | OSJB3W93HV0 |
 | scab | かさぶたができるわけ | アップ済み | Claude | 2026-12-20 17:30 | Q0Y9EtQSRnA |
-| kettle-whistle | やかんがピーと鳴るわけ | 作成中 | Claude | 2026-12-20 17:34 | |
+| kettle-whistle | やかんがピーと鳴るわけ | アップ済み | Claude | 2026-12-20 17:34 | 2SutGqft5pM |
 | cicada | セミが夏に鳴くわけ | 作成中 | Claude | 2026-12-20 17:34 | |
 | mosquito-bite | 蚊にさされるとかゆいわけ | 作成中 | Claude | 2026-12-20 17:38 | |
 | baby-teeth | 歯がぬけて生えかわるわけ | 作成中 | Claude | 2026-12-20 17:41 | |
