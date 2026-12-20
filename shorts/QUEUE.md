@@ -63,7 +63,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | lights-off-dark | 電気を消すと暗くなるわけ | アップ済み | Claude | 2026-12-20 17:22 | h-ZMXw5uDiY |
 | coin-holes | 5円玉と50円玉の穴 | アップ済み | Claude | 2026-12-20 17:24 | IBwZ-MUhG0A |
 | ant | アリの行列 | アップ済み | Claude | 2026-12-20 17:25 | apvZ1g806ng |
-| tummy-rumble | おなかが鳴るわけ | 作成中 | Claude | 2026-12-20 17:28 | |
+| tummy-rumble | おなかが鳴るわけ | アップ済み | Claude | 2026-12-20 17:28 | OSJB3W93HV0 |
 | scab | かさぶたができるわけ | 作成中 | Claude | 2026-12-20 17:30 | |
 | kettle-whistle | やかんがピーと鳴るわけ | 作成中 | Claude | 2026-12-20 17:34 | |
 | cicada | セミが夏に鳴くわけ | 作成中 | Claude | 2026-12-20 17:34 | |
