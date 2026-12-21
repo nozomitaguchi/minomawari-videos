@@ -1,0 +1,37 @@
+【タイトル案】
+貝を耳に当てると聞こえる「海の音」の正体は？｜みのまわり図鑑 かいの うみの おと
+
+【概要欄】
+巻き貝を耳に当てると、「ザーッ」と波のような音が聞こえます。貝の中に、海の音が残っているのでしょうか？
+じつは、聞こえているのは海の音ではなく、いま自分のまわりにある音。冷蔵庫や車、人の話し声が貝の中ではね返り、貝に合う高さの音だけが大きくなって聞こえています（共鳴）。からのコップや丸めた手でも聞こえること、中が大きい入れ物ほど低い音になること、音のない部屋では何も聞こえないだろうと研究者が言っていることを、親子で見られるようにアニメにしました。
+
+0:00 オープニング
+0:04 貝を耳に当てると「ザーッ」
+0:27 何の音だと思う？（予想）
+0:53 聞こえているのは、まわりの音
+1:13 にぎやかなほど、大きくなる
+1:28 貝に合う高さの音だけ大きくなる「共鳴」
+2:09 コップや手でも聞こえる
+2:30 血の音ではない・音のない部屋では？
+3:05 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「かいや コップを みみに あてると きこえる『うみの おと』の しょうたいは？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/seashell-sound/
+
+▼ 出典
+・ワシントン州立大学 Ask Dr. Universe「Why do we hear the sea in a seashell?」（2016年）
+  https://askdruniverse.wsu.edu/2016/08/25/seashell/
+・Live Science「Why do seashells sound like the ocean?」（2011年、2022年改稿）
+  https://www.livescience.com/33041-why-do-seashells-sound-like-the-ocean.html
+・カリフォルニア大学バークレー校 California magazine「Glad You Asked」（2007年7・8月号）
+  https://alumni.berkeley.edu/california-magazine/july-august-2007-summer-travel-issue/glad-you-asked/
+・Wonderopolis「Can You Really Hear the Ocean in a Shell?」
+  https://wonderopolis.org/wonder/Can-You-Really-Hear-the-Ocean-in-a-Shell
+・ジョージア州立大学 HyperPhysics「Cavity Resonance」
+  http://hyperphysics.phy-astr.gsu.edu/hbase/Waves/cavity.html
+
+※ 貝やコップは、耳に強く押しつけないでください。割れた貝や、ふちの欠けたコップは使わないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #貝 #海の音 #雑学 #親子で学ぶ
