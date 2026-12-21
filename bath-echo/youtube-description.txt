@@ -1,0 +1,52 @@
+【タイトル案】
+お風呂で歌うと、どうして声がよく響くの？｜みのまわり図鑑 おふろの こえ
+
+【概要欄】
+お風呂で歌うと、声が「ワーン」とのびて、よく響きます。でも、ふとんのある部屋では、あまり響きません。同じ声なのに、どうしてでしょう。
+声は空気のふるえで、壁や床や天井にあたると、はね返ります。お風呂は、タイルなどのかたい面でいっぱい。かたい物は音をほとんど吸わずにはね返し、布は音を吸います。そして、はね返った声が0.1秒より早く耳にもどると、もとの声とまざって、長くのびた1つの音に聞こえます。これが「残響」。山の「こだま」とのちがい、響きすぎてこまった講義室を座布団で調べたセービンの話も、親子で見られるアニメにしました。
+
+0:00 オープニング
+0:04 お風呂だと、声がよく響く
+0:29 どうして響く？（予想）
+0:56 声は、壁や床や天井ではね返る
+1:10 かたい物は吸わない、布は吸う
+1:40 0.1秒より早くもどると「残響」
+2:14 遠い山だと「こだま」
+2:33 新しい声と、消えかけた声が重なる
+2:51 響きすぎるとこまる：セービンの座布団
+3:20 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「おふろで うたうと、どうして こえが よく ひびくの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/voice-bath-reverb/
+https://nozomitaguchi.github.io/everyday-trivia/i/voice/
+
+▼ 出典
+・パナソニック「Library of Wonders: The Wonder of Sound」
+  https://holdings.panasonic/global/corporate/sustainability/citizenship/pks/library/002sound/sou004.html
+・ヒューストン自然科学博物館「Why you sound so good singing in the shower」（2019年）
+  https://blog.hmns.org/2019/03/just-why-do-we-sing-so-well-in-the-shower/
+・The Physics Classroom「Reflection, Refraction, and Diffraction」
+  https://www.physicsclassroom.com/Class/sound/U11L3d.cfm
+・The Physics Classroom「Echo vs. Reverberation」
+  https://www.physicsclassroom.com/mmedia/waves/er
+・日本建設業連合会「用語：吸音率」
+  https://www.nikkenren.com/kenchiku/sound/pdf/glossary/ka-0210.pdf
+・モンタナ州立大学 Robert C. Maher「EELE 217 Reverb Topics」
+  https://www.montana.edu/rmaher/eele217_fl19/lectures/lecture_12a.html
+・ハーバード大学物理学科 Paul Horowitz「Wallace Sabine and the birth of architectural acoustics」（2023年）
+  https://www.physics.harvard.edu/sites/projects.iq.harvard.edu/files/physics/files/2023-acoustics.pdf
+・米国科学アカデミー Edwin H. Hall「Biographical Memoir of Wallace Clement Sabine」
+  https://www.nasonline.org/wp-content/uploads/2024/10/Sabine_Wallace.pdf
+・リンダ・ホール図書館「Scientist of the Day: Wallace Clement Sabine」
+  https://www.lindahall.org/about/news/scientist-of-the-day/wallace-clement-sabine/
+（出典の全体は、サイトの記事にあります）
+
+※ 音の波、はね返る向き、時間のものさし、講義室の席や座布団の数は、しくみがわかるようにかいた、かんたんな絵です。
+※ 「100のうち、吸うのは2」は、打ちっぱなしのコンクリートの値、「半分」は、ひだを寄せてつるしたビロードのカーテンの値です（どちらも500ヘルツの音）。タイルそのものの値ではありません。
+※ 0.1秒と17メートルは、The Physics Classroom の説明によります（音は0.1秒でおよそ34メートル進むので、17メートルの往復にあたります）。
+※ 講義室の響きは、からっぽで5.62秒、全部の席に座布団を置くと2.03秒でした（米国科学アカデミーの伝記）。絵の途中の長さは、目安です。
+※ 手をたたいて聞きくらべるときは、お湯をためていないお風呂で、大人といっしょにしてください。お風呂の床は、ぬれているとすべりやすいので、走らないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #お風呂 #声 #音 #残響 #こだま #自由研究 #雑学 #親子で学ぶ #なぜなに
