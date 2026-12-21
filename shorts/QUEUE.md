@@ -75,7 +75,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | futon-warmth | おふとんがだんだんあったかくなるわけ | アップ済み | Claude | 2026-12-20 17:50 | fd8y26sZbsA |
 | sweat | あせが出るわけ | アップ済み | Claude | 2026-12-20 17:51 | 1lYdYpLjMqk（目で照合して上げた） |
 | string-phone | 糸電話で声がとどくわけ | アップ済み | Claude | 2026-12-20 17:56 | MDaWcvOvEZU（目で照合して上げた） |
-| dog-panting | 犬が舌を出してハアハアするわけ | 保留（検品が Gemini API 429（1日の上限）で止まった。中身の指摘はなし。上限が戻る日本時間17時以降に流しなおせばよい） | Claude | 2026-12-20 17:56 | |
+| dog-panting | 犬が舌を出してハアハアするわけ | アップ済み | Claude | 2026-12-20 17:56 | cQKRBWOCGio（目で照合して上げた） |
 | water-strider | アメンボが水に浮くわけ | アップ済み | Claude | 2026-12-20 17:58 | uddxYHorqFQ |
 | fish-gills | 魚が水の中で息ができるわけ | アップ済み | Claude | 2026-12-20 17:58 | RTosxeW2hGU（目で照合して上げた） |
 | zipper | ファスナーの歯がかみ合うわけ | アップ済み | Claude | 2026-12-20 18:00 | E3L6l6TiS10（目で照合して上げた） |
@@ -99,7 +99,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | fish-thirsty | 魚はのどがかわくの？ | アップ済み | Claude | 2026-12-20 18:51 | _NRr1MtPFC0（目で照合して上げた） |
 | bicycle-balance | 自転車がたおれないわけ | アップ済み | Claude | 2026-12-20 18:54 | hPmNOx39Q5g（目で照合して上げた） |
 | underwater-voice | 水の中で声が聞こえにくいわけ | アップ済み | Claude | 2026-12-20 18:58 | tuzOXlxkwNQ |
-| battery-toy | 電池でおもちゃが動くわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:57 | |
+| battery-toy | 電池でおもちゃが動くわけ | アップ済み | Claude | 2026-12-20 18:57 | 0Z1pEI2eoMU（目で照合して上げた） |
 | konbu-dashi | 昆布でだしが出るわけ | アップ済み | Claude | 2026-12-20 19:00 | ZdgpmAEIp7c（目で照合して上げた） |
 | mosquito-winter | 冬に蚊がいないわけ | アップ済み | Claude | 2026-12-20 19:03 | Lx9Tj0O__0c（目で照合して上げた） |
 | navel | おへそがあるわけ | アップ済み | Claude | 2026-12-20 19:06 | QSrqZjXxhJs（目で照合して上げた） |
