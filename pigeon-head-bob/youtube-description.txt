@@ -1,0 +1,39 @@
+【タイトル案】
+ハトは歩くとき、どうして首をふるの？｜みのまわり図鑑 ハトの くびふり
+
+【概要欄】
+公園のハトは、歩くたびに首を「ククッ、ククッ」とふっているように見えます。でも、うしろの柵を目じるしにして頭だけを見ると、頭はうしろへはもどっていません。前へつき出したら空中でピタッと止め、そのあいだに体が歩いて追いつく。そのくり返しです。
+頭を止めると景色がぶれずに見えること、動くベルトの上では首をふらないこと、手で運ぶと歩いていないのに首をふること、カモやハクチョウはふらないことを、親子で見られるようにアニメにしました。
+
+0:00 オープニング
+0:04 ハトは首をふって歩く？
+0:29 どうしてだと思う？（予想）
+0:55 頭は、うしろへはもどっていない
+1:14 「止まる」と「つき出す」のくり返し
+1:40 足をつくたびに、頭が止まる
+1:52 頭を止めると、景色がぶれずに見える
+2:19 動くベルトの上では、首をふらない
+2:56 カモやハクチョウは、ふらない
+3:05 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「ハトは あるく とき、どうして くびを ふるの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/bird-pigeon-head-bob/
+https://nozomitaguchi.github.io/everyday-trivia/i/bird/
+
+▼ 出典
+・M. B. Friedman「Visual control of head movements during avian locomotion」Nature 255: 67–69（1975年）
+  https://www.nature.com/articles/255067a0
+・M. N. O. Davies, P. R. Green「Head-bobbing during walking, running and flying: relative motion perception in the pigeon」Journal of Experimental Biology 138: 71–91（1988年）
+  https://cob.silverchair.com/jeb/article-pdf/2639033/jexbio_138_1_71.pdf
+・R. Necker「Head-bobbing of walking birds」Journal of Comparative Physiology A 193: 1177–1183（2007年、総説）
+  https://www.reinhold-necker.de/Head%20bobbing%20print.pdf
+・L. M. Theunissen, N. F. Troje「Head Stabilization in the Pigeon」Frontiers in Neuroscience 11: 551（2017年）
+  https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2017.00551/pdf
+・M. Fujita, K. Kawakami「Head-bobbing patterns, while walking, of Black-winged Stilts and various herons」Ornithological Science 2(1): 59–63（2003年）
+  https://www.jstage.jst.go.jp/article/osj/2/1/2_1_59/_article/-char/ja
+
+※ ハトには近づかない・追いかけない・エサをあげないでください。池や川のそばでは、大人といっしょにいて、水に近づきすぎないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #ハト #鳥 #雑学 #親子で学ぶ
