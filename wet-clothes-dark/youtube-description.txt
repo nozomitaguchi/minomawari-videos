@@ -1,0 +1,44 @@
+【タイトル案】
+ぬれた服は、どうして色がこく見えるの？｜みのまわり図鑑 ぬれた ふく
+
+【概要欄】
+シャツに水をこぼすと、ぬれたところだけ色がこく見えます。でも、水はすきとおっていて、色はついていません。どうしてでしょう。
+ひみつは、布の中のすき間。かわいた布は、細い糸と空気のすき間だらけで、光は糸と空気のさかい目に当たるたびに少しずつはね返ります。だから、かわいたシャツは、白っぽい光がたくさんもどって「白っぽい青」に見えています。水がすき間をうめると、さかい目ではね返る光がへり、光は布のおくまで進んで、色のもと（染料）にすいこまれます。目にもどる光がへるので、色がこく、あざやかに見えるのです。白いシャツがぬれるとすけるわけも、同じしくみ。親子で見られるアニメにしました。
+
+0:00 オープニング
+0:04 水をこぼすと、ぬれたところだけ こい
+0:34 どうしてこく見える？（予想）
+1:01 かわいた布の中は、空気のすき間だらけ
+1:37 水がすき間をうめると、光がはね返りにくくなる
+2:10 色があざやかにもなる。かわけば もとどおり
+2:30 白いシャツは、こくならずに すける
+2:51 砂もコンクリートも。まだ研究が必要なこと
+3:17 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「すきとおった みずで ぬらしたのに、ふくの いろが こく みえるのは どうして？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/clothes-wet-dark/
+https://nozomitaguchi.github.io/everyday-trivia/i/clothes/
+
+▼ 出典
+・Lekner & Dorf「Why some things are darker when wet」Applied Optics（1988年）
+  https://www.wgtn.ac.nz/scps/staff/pdf/darkerwhenwet.pdf
+・Twomey, Bohren & Mergenthaler「Reflectance and albedo differences between wet and dry surfaces」Applied Optics（1986年）
+  https://opg.optica.org/abstract.cfm?URI=ao-25-3-431
+・Christopher S. Baird（ウェストテキサスA&M大学）「Why does water make a shirt darker?」
+  https://wtamu.edu/~cbaird/sq/2013/11/06/why-does-water-make-a-shirt-darker
+・University of Illinois Physics Van「Why are wet Things Darker?」
+  https://van.physics.illinois.edu/ask/listing/21080
+・NC State University ECE「Why Do Things Look Darker When They're Wet?」
+  https://ece.ncsu.edu/2024/why-do-things-look-darker-when-theyre-wet
+・Jensen, Legakis & Dorsey（MIT）「Rendering of Wet Materials」
+  https://groups.csail.mit.edu/graphics/pubs/wet_materials_egwr99.pdf
+
+※ 糸のならびかた、光のすじ、色のまざりかたは、しくみがわかるようにかいた、かんたんな絵です。大きさや数は、じっさいとはちがいます。
+※ こく見える理由には、布の表面をおおう水のまくが、ななめに進む光を外へ出さずに下へもどすこともあります（レクナーとドルフ）。どちらの理由が大きいかは、ものによってちがいます。
+※ 砂の数字は、1925年のオングストロームの測定（かわいた砂 0.182、ぬれた砂 0.091）によります。
+※ なんでもこくなるわけではありません。つやのある白いペンキは、水でほとんど変わりません（イリノイ大学の解説）。
+※ 水は大人といっしょに、こぼしてもいい場所で使い、こぼれた水はふいてください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #服 #水 #光 #色 #自由研究 #雑学 #親子で学ぶ #なぜなに
