@@ -1,0 +1,49 @@
+【タイトル案】
+シャボン玉は、どうしてにじ色で、われる前に黒くなるの？｜みのまわり図鑑 シャボンだまの いろ
+
+【概要欄】
+シャボン玉は、すきとおった石けん水でできているのに、ふくらませるとにじ色。しかも色はくるくる動いて、われる前には、てっぺんが黒く見えてきます。どうしてでしょう。
+ひみつは、光の重なり。光は、まくのおもてとうらの2か所ではね返り、2つの光が重なると、ある色は強くなり、ある色は打ち消し合って消えます。どの色が強くなるかは、まくの厚さで決まります。まくの水は重さで下へ流れるので、シャボン玉はてっぺんからうすくなり、色もてっぺんから入れかわっていきます。そして、うんとうすくなると、どの色も打ち消し合って光がはね返らなくなり、うしろの暗いけしきがすけて、黒く見えます。親子で見られるアニメにしました。
+
+0:00 オープニング
+0:04 すきとおった石けん水なのに、にじ色？
+0:32 にじ色はどこから来る？（予想）
+0:59 まくのおもてとうらで、光は2回はね返る
+1:24 光は波。重なると、強くなったり消えたり
+1:41 色は、まくの厚さで決まる
+2:04 色が動くわけ（水が下へ流れる）
+2:30 われる前に、てっぺんが黒く見えるわけ
+3:09 水たまりの油のにじ色も、同じしくみ
+3:17 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「シャボンだまは どうして にじいろで、われる まえに くろく なるの？」）
+https://nozomitaguchi.github.io/everyday-trivia/t/soap-bubble-colors/
+https://nozomitaguchi.github.io/everyday-trivia/i/soap-bubble/
+
+▼ 出典
+・Exploratorium「Bubble Colors」
+  https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html
+・WebExhibits「Bubbles｜Causes of Color」
+  https://www.webexhibits.org/causesofcolor/15E.html
+・キヤノン サイエンスラボ「シャボン玉はなぜきれい？」
+  https://global.canon/ja/technology/s_labo/light/001/04.html
+・キヤノン サイエンスラボ・キッズ「流れる虹を写真に撮ろう」
+  https://global.canon/ja/technology/kids/experiment/e_01_09.html
+・田所利康「大人こそ楽しみたいシャボン玉の魅力」（大阪市立科学館）
+  https://www.sci-museum.jp/wp-content/uploads/2022/02/202201_04-09.pdf
+・長谷川能三「科学館のコレクション 多層膜干渉ミラー」（大阪市立科学館）
+  https://www.sci-museum.jp/wp-content/themes/scimuseum2021/pdf/study/universe/2014/06/201406_13.pdf
+・UNSW School of Physics「Soap bubbles（Physclips）」
+  https://www.animations.physics.unsw.edu.au/jw/light/soap-bubbles.htm
+・UC Santa Barbara Physics Lecture Demonstrations「84.24 Soap film interference」
+  https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/84.24.html
+
+※ まくの厚さ、光の波、石けんのつぶ、色のならびかたは、しくみがわかるようにかいた、かんたんな絵です。大きさや数は、じっさいとはちがいます。
+※ うすくなるにつれて見える色の順「青緑 → 青 → 赤むらさき（マゼンタ）→ 黄色 → 黒」は、Exploratorium の説明によります。
+※ 黒く見えるのは、まくが黒い色になったからではありません。はね返る光がなくなって、うしろの暗いけしきが見えています。
+※ 雨上がりの空のにじは、水のつぶで光が曲がってできるもので、シャボン玉の色とは別のしくみです。
+※ 石けん水は、口や目に入れないでください。ストローは吸わずにふき、人の顔に向けてふかないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #シャボン玉 #しゃぼんだま #にじ色 #光 #自由研究 #雑学 #親子で学ぶ #なぜなに
