@@ -54,7 +54,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | winter-trees | 冬の木 | アップ済み | Claude | 2026-12-20 16:52 | ZHoqIfvEdbM |
 | manhole | マンホールのふたが丸いわけ | アップ済み | Claude | 2026-12-20 16:51 | UhuI_baDnI0 |
 | faucet | 蛇口から水が出るわけ | アップ済み | Claude | 2026-12-20 16:53 | 45VSE5eCjTA |
-| siren-doppler | 救急車のサイレンの音が変わるわけ | 保留（検品が Gemini API 503 で2回止まった。中身の指摘はなし。流しなおせばよい） | Claude | 2026-12-20 17:05 | |
+| siren-doppler | 救急車のサイレンの音が変わるわけ | アップ済み | Claude | 2026-12-20 17:05 | GQeCOY54qMU（目で照合して上げた） |
 | fridge | 冷蔵庫の外があったかいわけ | アップ済み | Claude | 2026-12-20 17:05 | 3urAfKvM-KE |
 | washing-machine | 洗濯機が水をしぼるわけ | アップ済み | Claude | 2026-12-20 17:11 | QEqsOFrmvdw |
 | toilet | トイレに水が残るわけ | アップ済み | Claude | 2026-12-20 17:13 | A-Wad3hG7tw |
@@ -73,55 +73,55 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | eye-tears-blink | 泣くと鼻水が出るわけ | アップ済み | Claude | 2026-12-20 17:45 | XJ6IQeOZfjc |
 | nails-and-hair | つめや髪を切っても痛くないわけ | アップ済み | Claude | 2026-12-20 17:48 | eJ5LcrepglE |
 | futon-warmth | おふとんがだんだんあったかくなるわけ | アップ済み | Claude | 2026-12-20 17:50 | fd8y26sZbsA |
-| sweat | あせが出るわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 17:51 | |
-| string-phone | 糸電話で声がとどくわけ | 作成中 | Claude | 2026-12-20 17:56 | （動画はできている。検品が Gemini 429 で止まった。回復後に Actions を流すだけ） |
+| sweat | あせが出るわけ | アップ済み | Claude | 2026-12-20 17:51 | 1lYdYpLjMqk（目で照合して上げた） |
+| string-phone | 糸電話で声がとどくわけ | アップ済み | Claude | 2026-12-20 17:56 | MDaWcvOvEZU（目で照合して上げた） |
 | dog-panting | 犬が舌を出してハアハアするわけ | 保留（検品が Gemini API 429（1日の上限）で止まった。中身の指摘はなし。上限が戻る日本時間17時以降に流しなおせばよい） | Claude | 2026-12-20 17:56 | |
 | water-strider | アメンボが水に浮くわけ | アップ済み | Claude | 2026-12-20 17:58 | uddxYHorqFQ |
-| fish-gills | 魚が水の中で息ができるわけ | 保留（検品が Gemini API 429（1日の上限）で止まった。中身の指摘はなし。上限が戻る日本時間17時以降に流しなおせばよい） | Claude | 2026-12-20 17:58 | |
-| zipper | ファスナーの歯がかみ合うわけ | 保留（検品が Gemini API 429（1日の上限）で止まった。中身の指摘はなし。上限が戻る日本時間17時以降に流しなおせばよい） | Claude | 2026-12-20 18:00 | |
+| fish-gills | 魚が水の中で息ができるわけ | アップ済み | Claude | 2026-12-20 17:58 | RTosxeW2hGU（目で照合して上げた） |
+| zipper | ファスナーの歯がかみ合うわけ | アップ済み | Claude | 2026-12-20 18:00 | E3L6l6TiS10（目で照合して上げた） |
 | tape-sticky | テープがくっつくわけ | アップ済み | Claude | 2026-12-20 18:01 | UvXLnbbS3YM |
-| bicycle-freewheel | 自転車がペダルを止めても進むわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:03 | |
-| breath-warm-cool | はーっとあったか、ふーっとつめたいわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:05 | |
-| contrail | 飛行機雲ができるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:07 | |
-| earwax | 耳あかができるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:09 | |
-| banana-seeds | バナナのたね | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:12 | |
-| strawberry-seeds | いちごのつぶつぶ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:19 | |
-| snail-first-shell | カタツムリのからのはじまり | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:23 | |
-| pigeon-babies | ハトのひなを見ないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:26 | |
-| mikan-white-threads | みかんの白いすじ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:30 | |
-| ice-white | 氷のまんなかが白いわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:33 | |
-| garbage-truck | ごみ収集車がごみをのみこむわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:36 | |
-| braille-block | 点字ブロックの形のわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:39 | |
-| post-letter | ポストの手紙がとどくわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:42 | |
-| railroad-crossing | ふみきりが電車を知るわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:45 | |
-| spider-silk | クモの糸のもと | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:48 | |
+| bicycle-freewheel | 自転車がペダルを止めても進むわけ | アップ済み | Claude | 2026-12-20 18:03 | E005qxc6MfY（目で照合して上げた） |
+| breath-warm-cool | はーっとあったか、ふーっとつめたいわけ | アップ済み | Claude | 2026-12-20 18:05 | xAZDpMt2tOI（目で照合して上げた） |
+| contrail | 飛行機雲ができるわけ | アップ済み | Claude | 2026-12-20 18:07 | miua224qugM（目で照合して上げた） |
+| earwax | 耳あかができるわけ | アップ済み | Claude | 2026-12-20 18:09 | _NztX24cG5A（目で照合して上げた） |
+| banana-seeds | バナナのたね | アップ済み | Claude | 2026-12-20 18:12 | DxLw5VTjR24（目で照合して上げた） |
+| strawberry-seeds | いちごのつぶつぶ | アップ済み | Claude | 2026-12-20 18:19 | EhTh2i3WzsE（目で照合して上げた） |
+| snail-first-shell | カタツムリのからのはじまり | アップ済み | Claude | 2026-12-20 18:23 | 8WQQjwvLc_s（目で照合して上げた） |
+| pigeon-babies | ハトのひなを見ないわけ | アップ済み | Claude | 2026-12-20 18:26 | BEBedQGBXr8（目で照合して上げた） |
+| mikan-white-threads | みかんの白いすじ | アップ済み | Claude | 2026-12-20 18:30 | qcoaZC_0kTY（目で照合して上げた） |
+| ice-white | 氷のまんなかが白いわけ | アップ済み | Claude | 2026-12-20 18:33 | 83J_CEt7wwU（目で照合して上げた） |
+| garbage-truck | ごみ収集車がごみをのみこむわけ | アップ済み | Claude | 2026-12-20 18:36 | A3MSCe6ayxg（目で照合して上げた） |
+| braille-block | 点字ブロックの形のわけ | アップ済み | Claude | 2026-12-20 18:39 | fprZeXHQn2g（目で照合して上げた） |
+| post-letter | ポストの手紙がとどくわけ | アップ済み | Claude | 2026-12-20 18:42 | -zqUtOZl2yA（目で照合して上げた） |
+| railroad-crossing | ふみきりが電車を知るわけ | アップ済み | Claude | 2026-12-20 18:45 | ECOJ_x_FwMI（目で照合して上げた） |
+| spider-silk | クモの糸のもと | アップ済み | Claude | 2026-12-20 18:48 | B0Abpr-npDQ（目で照合して上げた） |
 | rail-joint | 電車のガタンゴトンが鳴るわけ | アップ済み | Claude | 2026-12-20 18:51 | BXEGh4kbH4c |
-| fish-thirsty | 魚はのどがかわくの？ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:51 | |
-| bicycle-balance | 自転車がたおれないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:54 | |
+| fish-thirsty | 魚はのどがかわくの？ | アップ済み | Claude | 2026-12-20 18:51 | _NRr1MtPFC0（目で照合して上げた） |
+| bicycle-balance | 自転車がたおれないわけ | アップ済み | Claude | 2026-12-20 18:54 | hPmNOx39Q5g（目で照合して上げた） |
 | underwater-voice | 水の中で声が聞こえにくいわけ | アップ済み | Claude | 2026-12-20 18:58 | tuzOXlxkwNQ |
 | battery-toy | 電池でおもちゃが動くわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 18:57 | |
-| konbu-dashi | 昆布でだしが出るわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:00 | |
-| mosquito-winter | 冬に蚊がいないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:03 | |
-| navel | おへそがあるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:06 | |
+| konbu-dashi | 昆布でだしが出るわけ | アップ済み | Claude | 2026-12-20 19:00 | ZdgpmAEIp7c（目で照合して上げた） |
+| mosquito-winter | 冬に蚊がいないわけ | アップ済み | Claude | 2026-12-20 19:03 | Lx9Tj0O__0c（目で照合して上げた） |
+| navel | おへそがあるわけ | アップ済み | Claude | 2026-12-20 19:06 | QSrqZjXxhJs（目で照合して上げた） |
 | blinking | まばたきをするわけ | アップ済み | Claude | 2026-12-20 19:10 | UKkmPFsu96I |
-| dark-adaptation | 暗いところで目がなれるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:09 | |
-| sunburn | 日焼けするわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:13 | |
-| bed-hair | ねぐせがつくわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:15 | |
-| heartbeat-running | 走るとドキドキするわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:18 |  |
-| itch | かくともっとかゆくなるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:22 |  |
-| bruise | ぶつけると青あざができるわけ | 保留（できあがり・push ずみ。Gemini 検品が 429 で2回止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 19:22 | |
-| motion-sickness | 乗りものよいのわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:28 |  |
-| numb-legs | 足がしびれるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:31 |  |
-| snoring | いびきのわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:35 |  |
-| eyelash-length | まつげがのびすぎないわけ | 保留（できあがり・push ずみ。Gemini 検品が 429 で2回止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 19:35 | |
-| quiet-ringing | しずかだとキーンと聞こえるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:37 |  |
-| eyesight-blur | 遠くがぼやけるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:41 |  |
-| summer-winter | 夏はあつくて冬はさむいわけ | 保留（できあがり・push ずみ。Gemini 検品がタイムアウトと 429 で2回止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 19:42 | |
-| adult-height | 大人になると背がのびないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:45 |  |
-| aquarium-big-fish | 水族館の大きな魚が小さな魚を食べないわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:48 |  |
+| dark-adaptation | 暗いところで目がなれるわけ | アップ済み | Claude | 2026-12-20 19:09 | zmmxko_TpcQ（目で照合して上げた） |
+| sunburn | 日焼けするわけ | アップ済み | Claude | 2026-12-20 19:13 | FzVO_Ce_nk8（目で照合して上げた） |
+| bed-hair | ねぐせがつくわけ | アップ済み | Claude | 2026-12-20 19:15 | u6SECOF-A8A（目で照合して上げた） |
+| heartbeat-running | 走るとドキドキするわけ | アップ済み | Claude | 2026-12-20 19:18 | lv4da_Bm7Cw（目で照合して上げた） |
+| itch | かくともっとかゆくなるわけ | アップ済み | Claude | 2026-12-20 19:22 | yQHVroVvGi0（目で照合して上げた） |
+| bruise | ぶつけると青あざができるわけ | アップ済み | Claude | 2026-12-20 19:22 | jTzHTkloSnc（目で照合して上げた） |
+| motion-sickness | 乗りものよいのわけ | アップ済み | Claude | 2026-12-20 19:28 | gMzHky03tno（目で照合して上げた） |
+| numb-legs | 足がしびれるわけ | アップ済み | Claude | 2026-12-20 19:31 | x91N2Lv1O2w（目で照合して上げた） |
+| snoring | いびきのわけ | アップ済み | Claude | 2026-12-20 19:35 | p8rkFEFCi3o（目で照合して上げた） |
+| eyelash-length | まつげがのびすぎないわけ | アップ済み | Claude | 2026-12-20 19:35 | L4NPV6qAdsM（目で照合して上げた） |
+| quiet-ringing | しずかだとキーンと聞こえるわけ | アップ済み | Claude | 2026-12-20 19:37 | RjMA4KNOo_Y（目で照合して上げた） |
+| eyesight-blur | 遠くがぼやけるわけ | アップ済み | Claude | 2026-12-20 19:41 | FBCNFrZ8hU4（目で照合して上げた） |
+| summer-winter | 夏はあつくて冬はさむいわけ | アップ済み | Claude | 2026-12-20 19:42 | 7d0ZXAfzMyw（目で照合して上げた） |
+| adult-height | 大人になると背がのびないわけ | アップ済み | Claude | 2026-12-20 19:45 | b2BjLwgg8bE（目で照合して上げた） |
+| aquarium-big-fish | 水族館の大きな魚が小さな魚を食べないわけ | アップ済み | Claude | 2026-12-20 19:48 | MV_ji8-4miI（目で照合して上げた） |
 | cold | かぜをひくと熱が出るわけ | アップ済み | Claude | 2026-12-20 19:50 | eJ6WnXFpn8s |
-| bird-fly | 鳥が空を飛べるわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:52 |  |
-| digestion | 食べたものがうんちになるわけ | 保留（できあがり・push ずみ。Gemini 検品が 429 で2回止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 19:56 | |
-| poop-color | うんちが茶色いわけ | 保留（できあがり・push ずみ。Gemini 検品の上限のため未アップ。日本時間17時以降に upload-private を流せばよい） | Claude | 2026-12-20 19:57 |  |
-| cold-mucus-color | かぜの鼻水が黄色くなるわけ | 作成中 | Claude | 2026-12-21 12:35 | （本編 ep285j-apv0 は公開中と本人が確認） |
-| shingou | 青信号はなぜ「青」？ | 保留（できあがり・push ずみ。Actions での書き出しは通った。Gemini 検品が 429 で止まった。中身の指摘はなし。upload-private を流しなおせばよい） | Claude | 2026-12-20 20:00 | |
+| bird-fly | 鳥が空を飛べるわけ | アップ済み | Claude | 2026-12-20 19:52 | 5mYruiU0GZw（目で照合して上げた） |
+| digestion | 食べたものがうんちになるわけ | アップ済み | Claude | 2026-12-20 19:56 | xTo1hTRe03E（目で照合して上げた） |
+| poop-color | うんちが茶色いわけ | アップ済み | Claude | 2026-12-20 19:57 | kHjAO0ye1VI（目で照合して上げた） |
+| cold-mucus-color | かぜの鼻水が黄色くなるわけ | アップ済み | Claude | 2026-12-21 12:35 | GFaNILrnWPI（目で照合して上げた） |
+| shingou | 青信号はなぜ「青」？ | アップ済み | Claude | 2026-12-20 20:00 | 9bFm5m5r2b8（目で照合して上げた） |
