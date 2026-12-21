@@ -1,0 +1,42 @@
+【タイトル案】
+風の強い日、電線はどうしてヒューヒュー鳴るの？｜みのまわり図鑑 でんせんのヒュー
+
+【概要欄】
+風の強い日、外から「ヒューヒュー」と音が聞こえてきます。この音の多くは、風が電線のような細いものにあたって出ています。
+風が電線にあたると、うしろに、くるくる回る空気のうずができます。うずは電線の両がわから、かわりばんこにはがれて流れていきます（カルマン渦）。うずがはがれるたびにまわりの空気がおされ、そのくり返しが「ヒュー」という音になります（エオルス音）。
+音の高さは、線の材料や長さ、はりぐあいには関係がなく、風の速さと線の太さで決まります。風が速いほど、線が細いほど、高い音になります。1878年に物理学者ストローハルが、針金を空気の中で動かす実験で見つけました。
+
+0:00 オープニング・風の日の「ヒューヒュー」
+0:31 どうして鳴るの？（予想）
+0:56 電線のうしろに、うずができる
+1:26 うずが音になる
+1:45 音の高さは何で決まる？
+2:12 ギターの弦とのちがい
+2:32 1878年、ストローハルの実験
+2:57 風で鳴る琴「エオリアン・ハープ」
+3:12 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「風はなぜ「ヒュー」と鳴るのか」）
+https://nozomitaguchi.github.io/everyday-trivia/t/wind-sound/
+
+▼ 出典
+・藤田肇「二次元物体から放射されるエオルス音の特性」数理解析研究所講究録 1697（2010年）
+  https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1697-02.pdf
+・吉川峻平ほか「エオルス音に基づく風速推定のための音源定位に関する基礎的検討」（京都大学防災研究所 研究発表講演会）
+  https://www.dpri.kyoto-u.ac.jp/hapyo/23/pdf/B109.pdf
+・E. Z. Stowell, A. F. Deming「Vortex Noise from Rotating Cylindrical Rods」NACA Technical Note No. 519（1935年、ストローハルの実験）
+  https://ntrs.nasa.gov/api/citations/19930081256/downloads/19930081256.pdf
+・Harvard Natural Sciences Lecture Demonstrations「Vortex Shedding in Air」
+  https://sciencedemonstrations.fas.harvard.edu/presentations/vortex-shedding-air
+・H. Joachim Schlichting「Wie der Wind die Äolsharfe spielt」Spektrum der Wissenschaft（2020年）
+  https://www.spektrum.de/kolumne/wie-der-wind-die-aeolsharfe-spielt/1773417
+・Colonial Williamsburg「Aeolian harp」（1775〜1790年ごろ、窓べに置く）
+  https://emuseum.history.org/objects/11064/aeolian-harp
+・気象庁「風の強さと吹き方」
+  https://www.jma.go.jp/jma/kishou/know/yougo_hp/kazehyo.pdf
+
+※ 電線や木には近づかず、窓をしめた部屋の中から聞いてください。切れてたれた電線には、ぜったいに近づかない・さわらないでください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #風 #電線 #雑学 #親子で学ぶ

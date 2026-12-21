@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>風の強い日、電線はどうしてヒューヒュー鳴るの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS;
+  o += `<linearGradient id="ts" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fbfe0"/><stop offset="1" stop-color="#e4eff5"/></linearGradient><rect width="1920" height="1080" fill="url(#ts)"/>`;
+  o += cloud(1500, 200, 1.2) + cloud(380, 160, 0.9, '#fff', 0.8);
+  o += windDash(0.4, { x1: 0, x2: 1920, ys: [120, 330, 560, 800, 960], speed: 300, len: 220, gap: 620, col: '#ffffff', w: 12, o: 0.9 });
+  // でんちゅうと でんせん
+  o += `<rect x="1270" y="330" width="40" height="760" fill="#8c7a66"/><rect x="1110" y="390" width="360" height="26" rx="6" fill="#6f6052"/>`;
+  [0, 1, 2].forEach(j => { const ax = 1150 + j * 140; o += `<rect x="${ax - 12}" y="368" width="24" height="24" rx="6" fill="#e9eef0" stroke="#6f6052" stroke-width="4"/><path d="M -40 ${520 + j * 26} Q ${ax / 2} ${600 + j * 10} ${ax} 372 Q ${(ax + 1960) / 2} ${520 + j * 8} 1960 ${440 + j * 20}" fill="none" stroke="#2e3238" stroke-width="9" stroke-linecap="round"/>`; });
+  o += g(swirl(54, false), { x: 1500, y: 700 }) + g(swirl(54, true), { x: 1660, y: 830, r: 40 }) + g(swirl(46, false), { x: 1810, y: 700, r: 80 });
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(330, `風の日の <tspan fill="${C.blue}">電線</tspan>`, 180);
+  o += T(580, `なぜ<tspan fill="${WW.sound}">ヒュー</tspan>と鳴る？`, 170);
+  o += `<g transform="translate(1040 1075) scale(0.9)">${brother(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [6, -10] })}</g>`;
+  o += g(bubble(190, 150, '？', { size: 100, tail: 'right' }), { x: 850, y: 720 });
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 300, y: 950 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
