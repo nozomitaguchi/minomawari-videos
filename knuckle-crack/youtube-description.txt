@@ -1,0 +1,37 @@
+【タイトル案】
+指をポキッと鳴らすと、何が鳴っているの？｜みのまわり図鑑 ゆびのポキッ
+
+【概要欄】
+指をぐっと曲げたり引っぱったりすると、「ポキッ」と音がすることがあります。鳴っているのは、骨ではありません。関節（骨と骨のつなぎ目）の中は、とてもすべりやすい液でみたされていて、その液には気体がとけこんでいます。関節が引きはなされると液の圧力が下がり、液の中に気体のあな（あわ）ができます。炭酸のふたを開けるとあわが出てくるのと、同じ考え方です。
+1947年のレントゲン、1971年の「あわがつぶれる音」説、2015年のMRI動画（あなができる瞬間に音が出て、あなは音のあとも残っていた）、2018年の「あわが少しだけつぶれる」計算。音のもとは、70年以上たっても、まだ決着していません。
+
+0:00 オープニング・ポキッ！
+0:27 何の音？（予想）
+0:51 関節の中は、すべりやすい液
+1:11 引きはなすと、気体のあなができる
+1:34 1947年のレントゲンと、1971年の説
+2:03 2015年、MRIの動画で見る
+2:31 まだ決着していない
+2:50 一度鳴ると、しばらく鳴らない
+3:11 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「指をポキッと鳴らすと、何が鳴っているのか」）
+https://nozomitaguchi.github.io/everyday-trivia/t/finger-crack/
+
+▼ 出典
+・Kawchuk GN ほか「Real-Time Visualization of Joint Cavitation」PLoS ONE 10(4): e0119470（2015年）
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549
+・アルバータ大学 Folio「'Pull my finger!' say scientists who solve knuckle-cracking riddle」（2015年）
+  https://www.ualberta.ca/en/folio/2015/04/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html
+・Chandran Suja V, Barakat AI「A Mathematical Model for the Sounds Produced by Knuckle Cracking」Scientific Reports 8: 4600（2018年）
+  https://researchportal.ip-paris.fr/en/publications/a-mathematical-model-for-the-sounds-produced-by-knuckle-cracking/
+・deWeber K ほか「Knuckle Cracking and Hand Osteoarthritis」J Am Board Fam Med 24(2)（2011年）
+  https://www.jabfm.org/content/24/2/169
+・Castellanos J, Axelrod D「Effect of habitual knuckle cracking on hand function」Ann Rheum Dis 49(5)（1990年、要旨）
+  https://www.scilit.com/publications/1e1bccaa3a77d1078364e22740163c69
+
+※ 自分の指や、だれかの指を、わざと引っぱったり鳴らしたりしないでください。痛みやはれがあるときは、大人に言いましょう。炭酸のペットボトルのふたは、大人が開けてください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #指 #関節 #雑学 #親子で学ぶ
