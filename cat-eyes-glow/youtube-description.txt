@@ -1,0 +1,35 @@
+【タイトル案】
+ネコの目は、どうして暗いところで光るの？｜みのまわり図鑑 ネコのめ
+
+【概要欄】
+夜、ライトの光があたると、ネコの目が緑や黄色にピカッと光って見えます。でも、ネコの目が自分で光を出しているのではありません。ライトを消すと、光りません。
+ネコの目の奥、光を感じる膜（網膜）のすぐうしろに、鏡のように光をはね返す層「タペタム」があります。網膜を通りぬけた光は、タペタムではね返って、もう一度、網膜を通ります。1回目につかまえられなかった光を、2回目でつかまえるチャンスがあるので、ネコは暗いところでもよく見えます。
+はね返った光は、光が来たほうへもどるので、ライトのすぐうしろにいる人に、目が光って見えます。タペタムはイヌやウシ、ウマ、ワニにもありますが、人やサル、鳥、ブタにはありません。
+
+0:00 オープニング・夜の道で、ネコの目がピカッ
+0:28 どうして光るの？（予想）
+0:53 ライトを消すと、光らない
+1:13 目の奥の鏡「タペタム」
+1:44 光が、網膜を2回通る
+2:14 光って見えるのは、ライトのうしろの人
+2:34 タペタムがある動物・ない動物
+3:06 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「ネコの目は、どうして暗いところで光るのか」）
+https://nozomitaguchi.github.io/everyday-trivia/t/cat-eyes-glow/
+
+▼ 出典
+・Braidee Foote「Why do cats' eyes glow in the dark? A veterinary student explains」The Conversation（WGBH掲載、2022年）
+  https://www.wgbh.org/news/national/2022-04-11/why-do-cats-eyes-glow-in-the-dark
+・Texas Parks and Wildlife「Young Naturalist: Eyeshine」
+  https://tpwd.texas.gov/publications/nonpwdpubs/young_naturalist/animals/eyeshine/index.phtml
+・Ollivier FJ ほか「Comparative morphology of the tapetum lucidum (among selected species)」Veterinary Ophthalmology（2004年）
+  https://pubmed.ncbi.nlm.nih.gov/14738502/
+・Beckwith-Cohen B, Petersen-Jones SM「Manifestations of systemic disease in the retina and fundus of cats and dogs」Frontiers in Veterinary Science（2024年）
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC10912207
+
+※ 動物の目に、懐中電灯やフラッシュを近くから当てないでください。まぶしくて、こわがらせてしまいます。目の色は、夜にとった写真でくらべてみてください。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #ネコ #目 #雑学 #親子で学ぶ
