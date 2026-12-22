@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ゼリー：生のパイナップルを入れると、どうしてゼリーが固まらないの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  CUPN = 0; PANN = 0;
+  let o = DEFS + room();
+  o += g(pineapple(), { x: 1640, y: 1000, s: 1.25 });
+  o += g(cup({ set: 0, fruit: 'raw', t: 0, tilt: -10 }), { x: 1150, y: 980, s: 1.45 });
+  o += g(scissors(0.9), { x: 700, y: 650, s: 2.3, r: -20 });
+  o += g(text(0, 0, 'とろ〜', { size: 110, w: 900, fill: '#e8541e', extra: 'stroke="#fffaf0" stroke-width="22" paint-order="stroke" stroke-linejoin="round"' }), { x: 1400, y: 520, r: 8 });
+  o += `<g transform="translate(280 1075) scale(0.92)">${brother(0.3, { pose: 'point', eyes: 'wide', mouth: 'open', look: [8, -4] })}</g>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(140, `なまの パイナップルで`, 138);
+  o += T(320, `ゼリーが <tspan fill="#e8541e">かたまらない</tspan>？`, 138);
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 640, y: 1000 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
