@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>納豆は、どうしてあんなにネバネバするの？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  let o = DEFS;
+  o += `<rect width="1920" height="1080" fill="#f9e2ae"/><rect y="840" width="1920" height="240" fill="#d6ad74"/>`;
+  const BX = 1130, BY = 740, tx = BX + 20, ty = BY - 170;
+  [[0, 0, 560, -150], [20, 16, 590, -112]].forEach(([a, b, c, d]) => { o += `<line x1="${tx + a}" y1="${ty + b}" x2="${tx + c}" y2="${ty + d}" stroke="#8a5a2c" stroke-width="22" stroke-linecap="round"/><line x1="${tx + a}" y1="${ty + b}" x2="${tx + c}" y2="${ty + d}" stroke="#c99a62" stroke-width="13" stroke-linecap="round"/>`; });
+  o += g(bowlG(), { x: BX, y: BY, s: 1.0 });
+  HB.forEach(([x, y, r]) => { o += g(beanG(0.8, r), { x: BX + x, y: BY + y }); });
+  for (let j = 0; j < 9; j++) { const bx = BX - 190 + j * 46, by = BY - 8; o += qthread(tx + (j - 4) * 7, ty + 26, (tx + bx) / 2, ty + (by - ty) * 0.86, bx, by, 6 + (j % 3)); }
+  [[-34, 18, 20], [22, 30, 70], [-6, 46, 130]].forEach(([dx, dy, r]) => { o += g(beanG(0.85, r), { x: tx + dx, y: ty + dy }); });
+  o += `<g transform="translate(1690 1078) scale(1.35)">${brother(0.3, { pose: 'stand', eyes: 'wide', mouth: 'o', look: [-10, 0] })}</g>`;
+  const T = (y, inner, size) => `<text x="70" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(190, `納豆は どうして`, 160);
+  o += T(390, `<tspan fill="${NT.nebaD}">ネバネバ</tspan> するの？`, 160);
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 300, y: 950 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
