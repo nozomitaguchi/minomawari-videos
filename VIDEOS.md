@@ -182,7 +182,7 @@
 | tadpole-tail | オタマジャクシのしっぽはどこに消えるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tadpole-tail.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/frog/#t-tadpole-tail)） | 下書き中（2026-12-22 18:15） |
 | kangaroo-pouch | カンガルーの赤ちゃんはどうやって袋に入るの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/kangaroo-pouch.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/kangaroo/#t-kangaroo-pouch)） | 候補 |
 | tissue-pop | ティッシュはどうして次の一枚が顔を出すの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tissue-pop.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/tissue/#t-tissue-pop)） | 候補 |
-| piano-action | ピアノの鍵盤を押すと中で何が動くの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/piano-action.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/piano/#t-piano-action)） | 候補 |
+| piano-action | ピアノの鍵盤を押すと中で何が動くの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/piano-action.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/piano/#t-piano-action)） | 下書き中（2026-12-22 17:56） |
 | knit-loops | セーターはどうして糸よりずっと伸びるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/knit-loops.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/clothes/#t-knit-loops)） | 候補 |
 | bottle-pitch | びんに水を足すと音は高くなる？低くなる？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/bottle-pitch.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/bottle/#t-bottle-pitch)） | 候補 |
 | butter-cream | 生クリームを振り続けるとどうしてバターになるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/butter-cream.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/butter/#t-butter-cream)） | 候補 |
