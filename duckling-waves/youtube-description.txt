@@ -1,0 +1,34 @@
+【タイトル案】
+カモの赤ちゃんは、一列で泳ぐとどんないいことがあるの？｜みのまわり図鑑 カモ
+
+【概要欄】
+池を泳ぐカモの親子。親ガモの後ろに、子ガモたちがきれいに一列にならんでいます。一列で泳ぐと、子ガモにはどんないいことがあるのでしょう？
+カモが水をおし分けて進むと、まわりに波ができます。親の後ろの波の、ちょうどよい場所に乗った子ガモは、水に前へおしてもらえる、と計算でわかりました。その力は、後ろの子へも受けわたされていきます。本物のマガモのひなを使った実験では、親の形の「おとり」のすぐ後ろを泳ぐひなは、一羽で泳ぐときより使うエネルギーが少なくなっていました。親子で見られるアニメにしました。
+
+0:00 オープニング・一列で泳ぐカモの親子
+0:27 どんないいこと？（予想）
+0:51 泳ぐと波ができる
+1:06 波のどこに乗る？
+1:36 くっつきすぎると
+1:49 後ろの子にもとどく？
+2:12 本物の子ガモでたしかめた
+2:43 まだわかっていないこと
+2:57 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「カモの赤ちゃんは一列で泳ぐと楽になるの？」）
+https://nozomitaguchi.github.io/everyday-trivia/i/duck/#t-duckling-waves
+
+▼ 出典
+・Zhi-Ming Yuan ほか「Wave-riding and wave-passing by ducklings in formation swimming」（Journal of Fluid Mechanics 928、2021年）
+  https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/waveriding-and-wavepassing-by-ducklings-in-formation-swimming/94759A0FF7070D9D7CAC5907594B1781
+・フランク・フィッシュ「Energetics of Swimming and Flying in Formation」（Comments on Theoretical Biology、1999年、ウエストチェスター大学）
+  https://www.wcupa.edu/sciences-mathematics/biology/fFish/documents/1999CTB%20FormationEnergetics.pdf#page=17
+・コトバンク「かも」（改訂新版 世界大百科事典）
+  https://kotobank.jp/word/%E3%81%8B%E3%82%82-466899
+
+※ 動画の中の波の形やカモの位置の絵は、しくみをわかりやすくしたイメージです。計算は、羽や足の動きをはぶいた、なめらかな形でしたもので、一列になる理由がこれだけと決まったわけではありません。
+※ 池のカモの親子は、近づかずに遠くから見ましょう。池のふちには近づきすぎず、おとなといっしょに見ましょう。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #カモ #子ガモ #波 #しくみ #雑学 #親子で学ぶ
