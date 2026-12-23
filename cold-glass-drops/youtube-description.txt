@@ -1,0 +1,35 @@
+【タイトル案】
+冷たいジュースのコップのまわりに、どうして水がつくの？｜みのまわり図鑑 コップ
+
+【概要欄】
+冷たいジュースを入れたコップを置いておくと、外がわが水のつぶでびっしょりになります。コップにあなはあいていないのに、この水はどこから来たのでしょう？
+答えは、まわりの空気の中。空気には、目に見えない水「水蒸気」がまじっています。空気がふくめる水蒸気の量は、あたたかいほど多く、冷えるとへります。冷たいコップのそばで冷やされた空気は、ふくみきれなくなった分を水のつぶにします。これが「結露」です。むし暑い日ほどたくさんつくわけや、めがねがくもるわけも、親子で見られるアニメにしました。
+
+0:00 オープニング・コップの外がびっしょり
+0:29 外の水はどこから？（予想）
+0:54 空気の中の、目に見えない水
+1:12 空気がふくめる水蒸気の量
+1:37 冷やされた空気が、水を出す
+2:00 ぎりぎりの温度「露点」
+2:19 むし暑い日ほど、たくさんつく
+2:34 めがねがくもるのも同じ
+2:49 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「冷たいジュースのコップのまわりに、どうして水がつくのか」）
+https://nozomitaguchi.github.io/everyday-trivia/t/steam-cold-glass/
+
+▼ 出典
+・USGS（アメリカ地質調査所）「Condensation and the Water Cycle」
+  https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle
+・Live Science「How does condensation happen?」
+  https://www.livescience.com/how-does-condensation-happen
+・OpenStax『College Physics』「Humidity, Evaporation, and Boiling」（セントラルフロリダ大学版）
+  https://pressbooks.online.ucf.edu/phy2053bc/chapter/humidity-evaporation-and-boiling/
+
+※ 水蒸気は目に見えません。動画の中の水蒸気のつぶ、空気の箱、つぶの数は、しくみをわかりやすくしたイメージです。
+※ 30.4グラム・9.4グラムは、空気1立方メートルがふくむことのできる水蒸気の量（30℃・10℃のとき）です。
+※ コップの外についた水は、なめずに、ふくだけにしましょう。ガラスのコップは、落とさないように大人といっしょに使いましょう。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #コップ #水蒸気 #結露 #空気 #夏 #雑学 #親子で学ぶ
