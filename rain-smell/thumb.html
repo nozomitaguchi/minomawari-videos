@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>雨のにおい：雨がふりはじめると、どうして？</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fffaf0; }
+  body { width: 1920px; height: 1080px; overflow: hidden; position: relative;
+         font-family: "Noto Sans CJK JP", "IPAGothic", sans-serif; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  #cap { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; pointer-events: none; }
+  #cap span { display: inline-block; max-width: 1640px; padding: 18px 44px 20px; border-radius: 22px;
+              background: rgba(30, 29, 25, 0.84); color: #fff; font-size: 52px; font-weight: 700;
+              letter-spacing: 0.04em; line-height: 1.45; text-align: center; white-space: pre-line; }
+  #cap span.night { background: rgba(255, 250, 240, 0.92); color: #1e1d19; }
+  #cap span:empty { display: none; }
+</style>
+</head>
+<body>
+<svg id="measure" width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="cap"><span></span></div>
+<script src="timeline.js"></script>
+<script src="scenes.js"></script>
+<script src="characters.js"></script>
+<script>
+function drawThumb() {
+  const GY = 760;
+  let o = DEFS + `<rect width="1920" height="1080" fill="${RS.rainSky}"/>` + cloudG(1450, 160, 1.7) + cloudG(820, 110, 1.2) + cloudG(1820, 300, 1.0);
+  o += rain(0.3, 30, { y1: GY, x0: 900, len: 56, w: 8 });
+  o += ground(GY, { grass: false, seed: 3 });
+  [[1100, 0.9], [1240, 1.15], [1380, 0.95], [1510, 1.2]].forEach(([x, s], i) => { o += wisp(x, GY - 20 - (i % 2) * 50, i * 0.7, 2.3 * s, 0.95, i); });
+  o += smellUp(0.8, 1300, GY, 14, { w: 560, h: 380, seed: 5, r: 16 });
+  o += `<g transform="translate(1700 1050) scale(0.95)">${brother(0.3, { pose: 'cheer', eyes: 'smile', mouth: 'open', look: [0, -6] })}</g>`;
+  const T = (y, inner, size) => `<text x="60" y="${y}" font-size="${size}" font-weight="900" letter-spacing="0.02em" fill="${C.ink}" stroke="#fffaf0" stroke-width="26" stroke-linejoin="round" paint-order="stroke" dominant-baseline="middle">${inner}</text>`;
+  o += T(200, `<tspan fill="${C.blueUi}">あめ</tspan>の <tspan fill="${RS.smellDk}">におい</tspan>は`, 190);
+  o += T(440, `どこから`, 190);
+  o += T(680, `くるの？`, 190);
+  o += g(badge('みのまわり図鑑', { fill: C.accent, size: 54, pad: 50 }), { x: 330, y: 960 });
+  document.getElementById('stage').innerHTML = o;
+  document.getElementById('cap').style.display = 'none';
+}
+</script>
+</body>
+</html>
