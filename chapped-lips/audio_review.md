@@ -1,3 +1,3 @@
-# chapped-lips ナレーションの耳レビュー
+# chapped-lips ナレーションの耳レビュー（gemini-3.6-flash）
 
-未レビュー（RuntimeError）。
+32行のうち、問題 0行。 OK
