@@ -1,0 +1,39 @@
+【タイトル案】
+ブランコは、こぐとどうして高くなるの？｜みのまわり図鑑 ブランコ
+
+【概要欄】
+ブランコにすわってこぐと、だれにも押してもらっていないのに、だんだん高くなります。地面をけっているわけでもないのに、どうしてでしょう？
+ブランコは、くさりでつり下がった1つのふりこ。すわってこぐときは、足よりも上の体の動きがだいじで、ゆれのはしで体を後ろへたおし、反対のはしで前へ起こすたびに、決まった分だけゆれがたされます。立ってこぐときはしくみがちがい、ゆれが何倍かになります。だから、ゆれが小さいうちはすわりこぎ、大きくなると立ちこぎのほうがよく効きます。10人のこぎ方をはかった日本の研究もしょうかいします。親子で見られるアニメにしました。
+
+0:00 オープニング・ブランコが高くなるふしぎ
+0:29 だいじなのはどこの動き？（予想）
+0:51 ブランコはふりこ
+1:15 すわりこぎ：上の体をたおして起こす
+1:43 立ちこぎ：下で立ち、はしでしゃがむ
+2:10 どちらがよく効く？
+2:34 タイミングは、ゆれの大きさで変わる
+3:15 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「ブランコは、足をこぐとどうして高くなるのか」）
+https://nozomitaguchi.github.io/everyday-trivia/t/swing-pumping/
+
+▼ 出典
+・Wirkus S, Rand R, Ruina A「Modeling the Pumping of a Swing」（1998年）をまとめた、コーネル大学の講義スライド（2017年）
+  https://pi.math.cornell.edu/files/Community/5080/2017mar11/swing2017.pdf
+・Smithsonian Magazine「What's the Best Way to Swing a Playground Swing?」
+  https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-swing-a-playground-swing-180948084/
+・Hirata C ほか、Physical Review E 107: 044203（2023年）の要旨
+  https://www.pubmed.gov/37198838/
+・Physics World のニュース記事（2023年）
+  https://physicsworld.com/?p=106997
+・横浜市「こうえんの Q&A（こども向け）」
+  https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/qa/kids/faqkids-2.html
+・国土交通省「都市公園における遊具の安全確保に関する指針（改訂第2版）」（2014年）
+  https://www.mlit.go.jp/common/001047051.pdf
+
+※ ゆれの大きさのぼうグラフや、すわりこぎ・立ちこぎをくらべるグラフ、体をたおす角度やタイミングの印は、しくみをわかりやすくしたイメージです。
+※ 立ちこぎや二人乗りは、公園や園のきまりで禁止されていることがあります。きまりを守って、すわったまま、くさりをしっかりにぎってこぎましょう。前や後ろを人が通っていないか見てからこぎましょう。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #ブランコ #公園 #ふりこ #しくみ #科学 #雑学 #親子で学ぶ
