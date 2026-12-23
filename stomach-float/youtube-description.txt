@@ -1,0 +1,37 @@
+【タイトル案】
+エレベーターで、おなかがフワッとするのはなぜ？｜みのまわり図鑑 エレベーター
+
+【概要欄】
+エレベーターが下へ動きだした一瞬、おなかがフワッと浮いたように感じます。すべり台の急なところでも同じです。どうしてでしょう？
+フワッとするのは、ずっとではなく、動きが変わる一瞬だけ。体重計がはかっているのは、台が体をおし返す力です。下へ速くなりはじめるときと、上へ行くのが止まりかけるときは、床のおす力が弱まって、体が軽くなったようになります。それを感じるのは、耳のおくの小さなつぶや、ゆるくぶら下がった胃や腸だと考えられていますが、くわしいことはまだよくわかっていません。親子で見られるアニメにしました。
+
+0:00 オープニング・エレベーターでフワッ
+0:29 フワッとするのはいつ？（予想）
+0:52 体重計がはかっているもの
+1:05 上へ動きだすと重くなる
+1:25 軽くなる一瞬
+1:53 ジェットコースターでも
+2:09 耳のおくが知らせる
+2:27 おなかの中がおくれる？
+2:57 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「エレベーターやすべり台で、おなかがフワッとするのはなぜか」）
+https://nozomitaguchi.github.io/everyday-trivia/t/elevator-stomach-float/
+
+▼ 出典
+・Live Science「Do you weigh more when an elevator goes up or when it comes down?」
+  https://www.livescience.com/physics-mathematics/do-you-weigh-more-when-an-elevator-goes-up-or-when-it-comes-down
+・ペリメーター理論物理学研究所「PI Kids are Asking: Why does your stomach drop when you're on a roller coaster?」
+  https://perimeterinstitute.ca/news/pi-kids-asking-stomach-drop-youre-roller-coaster
+・BBC Science Focus「This is what happens when your stomach drops on a rollercoaster」
+  https://www.sciencefocus.com/the-human-body/this-is-what-happens-when-your-stomach-drops-on-a-rollercoaster
+・NIDCD（アメリカ国立聴覚・伝達障害研究所）「Balance Disorders」
+  https://www.nidcd.nih.gov/health/balance-disorders
+
+※ 体重計の数字（68キロの人が約75キロ）は、地球の引く力の約10分の1の勢いで上へ速くなるエレベーターの場合です。はりの動きや矢印の大きさ、耳のおくやおなかの中の絵は、しくみをわかりやすくしたイメージです。
+※ 胃や腸がおくれて動くのを感じる、という説明は多いですが、本当のところはまだよくわかっていません。
+※ すべり台は、すわって足を前にしてすべり、前の人がおりてからすべりましょう。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #エレベーター #からだ #重さ #耳 #しくみ #雑学 #親子で学ぶ
