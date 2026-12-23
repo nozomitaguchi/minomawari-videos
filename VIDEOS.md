@@ -204,10 +204,10 @@
 | bear-hibernation | 冬眠中のクマは、トイレに行かないの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/bear-hibernation.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/bear-hibernation.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 仕上げ待ち |
 | crow-faces | カラスは、人の顔をおぼえているってほんと？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/bird-crow-faces.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/crow-faces.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 仕上げ待ち |
 | earthworm-rain | 雨の日、どうしてミミズが道に出てくるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/earthworm-rain.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/earthworm-rain.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 下書き中（2026-12-23 15:34） |
-| dragonfly-eyes | トンボの目は、どうしてあんなに大きいの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/dragonfly-eyes.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/dragonfly-eyes.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | ナレーション中（2026-12-23 16:06） |
+| dragonfly-eyes | トンボの目は、どうしてあんなに大きいの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/dragonfly-eyes.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/dragonfly-eyes.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 仕上げ待ち |
 | dog-colors | 犬には、どんな色が見えているの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/dog-basics.md)。既存記事の「目：白黒ではなく、2種類の錐体で色を見る」の節を使う。2026-12-21 元記事を作成（動画用メモ ideas/notes/dog-colors.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 候補 |
 | rain-smell | 雨がふりはじめると、どうして「雨のにおい」がするの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/rain-smell.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/rain-smell.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 候補 |
-| cold-glass-drops | 冷たいジュースのコップのまわりに、どうして水がつくの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/steam-cold-glass.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/cold-glass-drops.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | ナレーション中（2026-12-23 16:06） |
+| cold-glass-drops | 冷たいジュースのコップのまわりに、どうして水がつくの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/steam-cold-glass.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/cold-glass-drops.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 仕上げ待ち |
 
 ※ 問いの例は目安。元記事リンクがある行は、リンク先の問いをその動画で扱う。動画IDは制作フォルダ名として使う。
 
