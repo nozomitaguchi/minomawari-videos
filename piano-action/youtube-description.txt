@@ -1,0 +1,38 @@
+【タイトル案】
+ピアノのけんばんをおすと、中で何がうごくの？｜みのまわり図鑑 ピアノ
+
+【概要欄】
+鍵盤を押すと、ポーンと音が出るピアノ。中には、強くはった弦がずらりとならんでいます。では、鍵盤を押したとき、中では何が動いているのでしょう？
+鍵盤は、奥まで続く長い棒。手前を押すと奥が上がり、その動きが部品から部品へ伝わって、小さなハンマーを弦へはね上げます。ハンマーが打ったらすぐはなれるわけ、音を止めるフェルトの「ダンパー」、音を残す右のペダル、1秒間に何回も打てるしくみまで、親子で見られるアニメにしました。
+
+0:00 オープニング・鍵盤を押すと音が出る
+0:29 中で何が動く？（予想）
+0:53 鍵盤は、奥まで続く長い棒
+1:14 ハンマーは、打ったらすぐはなれる
+1:37 音を止めるダンパー
+2:02 糸電話も同じ
+2:18 右のペダルで、音が残る
+2:38 速く、何回も打てるしくみ
+2:59 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「ピアノの鍵盤を押すと中で何が動くの？」）
+https://nozomitaguchi.github.io/everyday-trivia/i/piano/#t-piano-action
+
+▼ 出典
+・ヤマハ 楽器解体全書「ピアノのアクションって、何？」
+  https://www.yamaha.com/ja/musical_instrument_guide/piano/mechanism/mechanism003.html
+・ヤマハ 楽器解体全書「手づくりから工業生産へ」（1821年 エラールのダブルエスケープメント）
+  https://www.yamaha.com/ja/musical_instrument_guide/piano/structure/structure003.html
+・メトロポリタン美術館「The Pianofortes of Bartolomeo Cristofori」
+  https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731
+・コトバンク「ピアノ」（日本大百科全書／世界大百科事典）
+  https://kotobank.jp/word/%E3%83%94%E3%82%A2%E3%83%8E
+・ヤマハ「ペダルについて」（よくあるご質問）
+  https://faq.yamaha.com/jp/s/article/J0010376
+
+※ 動画の中のピアノの中の絵は、しくみをわかりやすくしたイメージです（部品の数や形は、じっさいとはちがいます）。
+※ 本物のピアノをさわるときは、ふたで指をはさまないように気をつけましょう。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #ピアノ #しくみ #楽器 #雑学 #親子で学ぶ
