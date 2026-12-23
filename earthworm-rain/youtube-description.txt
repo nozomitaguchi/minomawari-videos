@@ -1,0 +1,37 @@
+【タイトル案】
+雨の日、どうしてミミズが道に出てくるの？｜みのまわり図鑑 ミミズ
+
+【概要欄】
+雨の日や雨上がりの朝、道にミミズがたくさん出てくることがあります。ふだんは土の中にいるのに、どうしてでしょう？
+「土が水びたしになって、おぼれそうだから」とよく言われますが、ミミズの研究者の多くは反対しています。ミミズは皮ふで息をしていて、水の中でも何日も生きられるからです。ぬれた地面なら体がかわかず、遠くまで速く動けるから、という説がいちばんありそうだと考えられていますが、モグラのゆれとまちがえる説や、酸素をたくさん使う種類ほど出てくるという研究もあり、まだはっきり決まっていません。親子で見られるアニメにしました。
+
+0:00 オープニング・雨上がりの道のミミズ
+0:26 どうして出てくる？（予想）
+0:53 ミミズは皮ふで息をする
+1:10 「おぼれるから」はほぼまちがい
+1:39 説1：ぬれた地面なら遠くまで行ける
+2:08 説2：雨をモグラとまちがえる？
+2:33 説3：酸素をたくさん使う種類ほど出てくる
+3:00 正解と、みてみよう
+
+▼ もっとくわしく（みのまわり図鑑「雨の日、どうしてミミズが道に出てくるのか」）
+https://nozomitaguchi.github.io/everyday-trivia/t/earthworm-rain/
+
+▼ 出典
+・Live Science「Why do worms come out in the rain?」
+  https://www.livescience.com/animals/why-do-worms-come-out-in-the-rain
+・Scientific American「Why Do Earthworms Surface After Rain?」
+  https://www.scientificamerican.com/article/why-earthworms-surface-after-rain/
+・ネイチャー・コンサーバンシー「The Real Reason You See Earthworms After Rain」（2019年）
+  https://blog.nature.org/2019/04/15/the-real-reason-you-see-earthworms-after-rain/
+・Catania KC「Worm Grunting, Fiddling, and Charming」PLoS ONE 3: e3472（2008年）
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC2566961
+
+※ なぜ出てくるのかは、いくつかの説があって、まだはっきり決まっていません。動画の「正解」は、ミミズの研究者がいちばんありそうだと考えている説です。
+※ 「31〜50週間」は、酸素のある水びたしの土の中で5種類のミミズが生きた、という1956年の研究です。「3割から5割」は、モグラがほるゆれでミミズが地面に出てきた2008年の実験（箱の大きさで約30〜47%）です。
+※ ミミズの動く速さや数、土の中のようすは、わかりやすくしたイメージです。
+※ ミミズをさわったあとは手をあらいましょう。車道には出ないでね。
+
+ナレーション：Gemini TTS（Google AI Studio）で生成
+
+#みのまわり図鑑 #ミミズ #雨 #いきもの #土 #ふしぎ #雑学 #親子で学ぶ
