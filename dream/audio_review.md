@@ -1,3 +1,3 @@
-# dream ナレーションの耳レビュー
+# dream ナレーションの耳レビュー（gemini-3.8-flash）
 
-未レビュー（RuntimeError）。
+34行のうち、問題 0行。 OK
