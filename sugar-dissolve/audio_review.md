@@ -1,3 +1,3 @@
-# sugar-dissolve ナレーションの耳レビュー
+# sugar-dissolve ナレーションの耳レビュー（gemini-3.6-flash）
 
-未レビュー（RuntimeError）。
+34行のうち、問題 0行。 OK
