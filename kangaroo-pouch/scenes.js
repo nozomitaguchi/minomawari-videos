@@ -721,7 +721,7 @@ SCENES.push({
         b += g(cd() + ruler(-210, 40, 150, 3, { h: 96, hi: 1 }) + g(neo(t * 1.5), { x: -60, y: -50, r: 90, s: 1.38, o: n2 }) + ctext(0, -218, '0から 2センチ', { size: 40, w: 900, fill: KG.hi }), { x: PX, y: PY, o: p1 });
       }
       const p3 = win(t, cue(3) + 0.1, cue(4) + 0.1, 0.3);
-      if (p3 > 0) b += g(cd() + g(roo({ t, peek: 1, bulge: 1 }), { x: 20, y: 232, s: 0.58 }) + `<circle cx="${20 + 90 * 0.58}" cy="${232 - 244 * 0.58}" r="56" fill="none" stroke="${KG.hi}" stroke-width="8"/>` + ctext(0, -222, 'かおを だして いる こ', { size: 36, w: 900, fill: KG.hi }), { x: PX, y: PY, o: p3 });
+      if (p3 > 0) b += g(cd() + g(roo({ t, peek: 1, bulge: 1 }), { x: 20, y: 232, s: 0.58 }) + `<circle cx="${20 + 90 * 0.58}" cy="${232 - 244 * 0.58}" r="56" fill="none" stroke="${KG.hi}" stroke-width="8"/>` + ctext(0, -222, 'かおを だした こ', { size: 36, w: 900, fill: KG.hi }), { x: PX, y: PY, o: p3 });
       const p4 = prog(t, cue(4) + 0.1, 0.3);
       if (p4 > 0) b += g(cd() + g(roo({ t, peek: 1, bulge: 1 }), { x: 20, y: 220, s: 0.56 }) + ctext(0, -200, 'しずかに みよう', { size: 42, w: 900, fill: C.accent }), { x: PX, y: PY, o: p4 });
       out += g(b, { o: bO });
