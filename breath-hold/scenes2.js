@@ -180,6 +180,7 @@ SCENES.push({
     const c0 = cue(0);
     let out = `<rect width="1920" height="1080" fill="${C.paper}"/>` + topBadge();
     out += titleAt('いきは、じぶんで かえる ことも できる', t, c0 + 0.2, 1e9, C.accent, 1100, 170, 44);
+    { const oB = prog(t, c0 + 0.5, 0.5) * (1 - prog(t, cue(1) - 0.2, 0.4)); if (oB > 0) out += g(breathBody(t, { see: 0 }), { x: 1060, y: 610, s: 0.72, o: oB }); }
     const items = [['はなす', { mouth: 'o' }, text(0, 0, 'あ', { size: 64, w: 900, fill: C.blueUi })], ['うたう', { mouth: 'o', eyes: 'closed' }, text(0, 0, '♪', { size: 84, w: 900, fill: C.redUi })], ['いきを とめる', { mouth: 'puff', eyes: 'tight', red: 0.6 }, '']];
     items.forEach(([s, o, ic], i) => {
       const st = [mid(1, 0.02), mid(1, 0.3), mid(1, 0.58)][i];
