@@ -1,3 +1,3 @@
-# firework-colors ナレーションの耳レビュー
+# firework-colors ナレーションの耳レビュー（gemini-3.6-flash）
 
-未レビュー（RemoteDisconnected）。
+34行のうち、問題 0行。 OK
