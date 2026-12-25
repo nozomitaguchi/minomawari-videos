@@ -33,7 +33,7 @@ function guessScene(t, title, OPTS, kid) {
   const c0 = cueE(3) + 0.3;
   [3, 2, 1].forEach((n, i) => {
     const st = c0 + i * 1.0, o = win(t, st, st + 1.0, 0.18);
-    if (o > 0) out += g(`<circle r="62" fill="${C.ochre}"/>` + text(0, 4, n, { size: 76, w: 900, fill: '#fff' }), { x: 1560, y: 215, o, s: lerp(1.25, 1, eo(prog(t, st, 0.3))) });
+    if (o > 0) out += g(`<circle r="62" fill="${C.ochre}"/>` + text(0, 4, n, { size: 76, w: 900, fill: '#fff' }), { x: 1700, y: 215, o, s: lerp(1.25, 1, eo(prog(t, st, 0.3))) });
   });
   return out;
 }
@@ -250,7 +250,7 @@ SCENES.push({
     out += P(960, 'ほのおを おもいだす', FT.red, b, c2 + 0.1, 'あか → ひ');
     // 3 ポスト
     let p = `<rect x="-250" y="96" width="500" height="10" rx="5" fill="#d8d3c6"/>` + g(grayHouse(), { x: -170, y: 98, s: 0.9 }) + g(grayHouse('#cfd2d5'), { x: 180, y: 98, s: 0.8 }) + g(postBox(), { x: 10, y: 100, s: 0.8 });
-    p += g(`<path d="M 0 0 L -22 -40 A 26 26 0 1 1 22 -40 Z" fill="${C.blueUi}"/><circle cx="0" cy="-52" r="10" fill="#fff"/>`, { x: 10, y: -96 + Math.sin(t * 4) * 6, o: prog(t, cueF(3, 0.5), 0.3) });
+    p += g(`<path d="M 0 0 L -22 -40 A 26 26 0 1 1 22 -40 Z" fill="${C.blueUi}"/><circle cx="0" cy="-52" r="10" fill="#fff"/>`, { x: 86, y: -30 + Math.sin(t * 4) * 6, s: 0.75, o: prog(t, cueF(3, 0.5), 0.3) });
     out += P(1570, 'まちの ポストも あか', C.redUi, p, c3 + 0.1, 'ばしょが わかりやすい');
     const bx = 1810, by = 850, bs = 0.36;
     out += kidShow('B', t, bx, by, { s: bs, start: cueE(3) - 1.0, n: 0, bubble: false });
