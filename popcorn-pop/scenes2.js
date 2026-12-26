@@ -117,7 +117,7 @@ SCENES.push({
     const sh = hk * 3 * (1 - brk);
     out += g(kernelCut(t, { heat, push: push * (1 - brk), crack: brk }), { x: KX + Math.sin(t * 40) * sh, y: KY + Math.cos(t * 33) * sh * 0.5, s: KS * (1 + 0.03 * hk) });
     if (brk > 0 && brk < 1) out += `<circle cx="${KX}" cy="${KY - 160}" r="${F1(60 + 260 * brk)}" fill="#fff" opacity="${F1(0.8 * (1 - brk))}"/>`;
-    if (t > tBreak && t < tBreak + 0.9) out += ponText(KX + 300, 260, (t - tBreak) / 0.9, 90);
+    if (t > tBreak && t < tBreak + 0.9) out += ponText(KX + 268, 250, (t - tBreak) / 0.9, 90);
     out += pop(badge('みず → ゆげ', { fill: PC.water, size: 46 }), t, cue(0) + 2.0, KX, 146, { end: cue(2) - 0.2 });
     // 温度計
     const TX = 1130, T0 = 660, T1 = 270, ty = lerp(T0, T1, hk);
