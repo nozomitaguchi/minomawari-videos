@@ -239,10 +239,10 @@ SCENES.push({
       g(simpleKid('sit', '#5f9e86'), { x: -14, y: -50 - lift * 20, s: 1.0 }) +
       `<path d="M -84 -30 L -84 -84 Q -84 -96 -72 -96 L -58 -96 L -58 -58 L 60 -58 Q 92 -58 92 -30 Z" fill="${C.yellow}" stroke="#c98f00" stroke-width="5" stroke-linejoin="round"/>`;
     out += g(cart, { x: cx, y: cy - 8, r: ang, o: edge });
-    out += fuwa(cx + 200, cy - 200, lift > 0.25 ? edge : 0, t, 1.0);
-    out += note('からだが うきそうに なる', t, cue(0) + 0.5 * (cueE(0) - cue(0)), cue(1) - 0.2, EV.fuwa, 1250, 150, 1000);
-    out += note('からだと ざせきが いっしょに おちる', t, cue(1) + 0.3, cue(1) + 0.55 * (cueE(1) - cue(1)), C.blueUi, 1250, 150, 1000);
-    out += note('ざせきが からだを ささえられない', t, cue(1) + 0.57 * (cueE(1) - cue(1)), 1e9, C.blueUi, 1250, 150, 1000);
+    out += fuwa(cx + 170, cy - 200, lift > 0.3 ? edge : 0, t, 1.0);
+    out += note('からだが うきそうに なる', t, cue(0) + 0.5 * (cueE(0) - cue(0)), cue(1) - 0.2, EV.fuwa, 1520, 300, 700);
+    out += note('からだと ざせきが いっしょに おちる', t, cue(1) + 0.3, cue(1) + 0.55 * (cueE(1) - cue(1)), C.blueUi, 1520, 300, 700);
+    out += note('ざせきが からだを ささえられない', t, cue(1) + 0.57 * (cueE(1) - cue(1)), 1e9, C.blueUi, 1520, 300, 700);
     return out;
   },
 });
