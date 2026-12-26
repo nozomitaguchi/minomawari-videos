@@ -1,3 +1,3 @@
-# sakura-bloom ナレーションの耳レビュー
+# sakura-bloom ナレーションの耳レビュー（クラウドの音声認識 SenseVoice）
 
-未レビュー（RuntimeError）。
+34行のうち、問題 0行。 OK
