@@ -185,7 +185,7 @@ SCENES.push({
     out += g(arrowR(74, BC.back, 18), { x: wx + 136 - p, y: wy, r: 180, o: wO }) + g(ctext(wx + 150, wy + 62, 'うしろへ', { size: 42, w: 900, fill: BC.back }), { o: wO });
     out += topNote('おもりと ふうせんは はんたいの むき', t, cue(2) + 0.4, 1e9, C.ochre, 1000);
     out += `<g transform="translate(3400 0) scale(-1 1)">${kidShow('K', t, 1700, 850, { s: 0.9, start: cue(3) - 1.2, n: 0, bubble: false })}</g>`;
-    out += talkBubble('K', 1600, 500, 1590, 632);
+    out += talkBubble('K', 1600, 500, 1612, 700);
     return out;
   },
 });
