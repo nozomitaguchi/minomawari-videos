@@ -431,7 +431,7 @@ SCENES.push({
     const y = lerp(900, 470, cl) - up * 1100, x = BX + up * 120;
     const flapping = t > cue(1) + 2.3;
     if (y > -300) out += g(bug({ open: op, wa: op > 0.9 ? (flapping ? flapA(t) : lerp(0, 92, un)) : null, fold: 1 - un, walk: cl > 0 && cl < 1 ? t : null }), { x, y, s: 0.9, r: up * 8 });
-    out += kidShow('B', t, 1500, 850, { s: 0.6, start: cue(1) + 0.6, n: 0, side: 'left', look: [-7, -7], end: cue(3) - 0.2 });
+    out += kidShow('B', t, 1500, 850, { s: 0.6, start: cue(1) + 0.6, n: 0, enter: 'slideR', side: 'left', look: [-7, -7], end: cue(3) - 0.2 });
     const cO = win(t, cue(3), cueE(3) + 0.5, 0.4);
     if (cO > 0) {
       let c = card(980, 470);
