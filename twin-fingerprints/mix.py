@@ -41,7 +41,7 @@ mus = np.zeros(N); sfx = np.zeros(N)
 IDENT = TL['scenes'][0]['dur']
 # BGM：動画ごとに変える（bgm.py の PRESETS から選ぶ。SEED でメロディが変わる）
 import sys; sys.path.insert(0, str(here.parent)); import bgm
-BGM_PRESET, BGM_SEED = 'musicbox', 7880
+BGM_PRESET, BGM_SEED = 'musicbox', 4161
 rng = np.random.default_rng(BGM_SEED)  # 効果音のノイズ用
 mus += bgm.render(BGM_PRESET, BGM_SEED, N, SR, IDENT, TOTAL)
 env = np.ones(N)
