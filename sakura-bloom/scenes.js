@@ -561,7 +561,7 @@ SCENES.push({
       out += g(bud, { x: BX, y: BY, s: 1.6 * Math.max(born, 0.001) * swell * (1 - open * 0.5), o: 1 - open });
     }
     if (open > 0) out += g(blossom(open), { x: BX, y: BY - 20, s: 3.6 * Math.max(back(open), 0.001), r: (1 - open) * -40 });
-    if (asleep) [0, 1, 2].forEach(i => { const f = ((t * 0.5 + i / 3) % 1); out += g(text(0, 0, 'z', { size: 44 + i * 16, w: 900, fill: C.blueUi }), { x: BX + 110 + f * 90, y: BY - 130 - f * 110, o: Math.sin(f * Math.PI) * prog(t, c1 + 0.6, 0.4) }); });
+    if (asleep) [0, 1, 2].forEach(i => { const f = ((t * 0.5 + i / 3) % 1); out += g(text(0, 0, 'z', { size: 44 + i * 16, w: 900, fill: C.blueUi }), { x: BX + 100 + f * 150, y: BY - 96 - f * 40, o: Math.sin(f * Math.PI) * prog(t, c1 + 0.6, 0.4) }); });
     if (t > wake && t < wake + 1.2) out += spark(BX, BY - 10, 150 + (t - wake) * 40, 1 - prog(t, wake + 0.6, 0.6), C.ochre);
     out += tag(BX + 60, BY + 30, 1380, 560, 'はなの め', win(t, c0 + 1.0, c1 + 0.3, 0.3), { col: SK.bud, size: 46 });
     const L = (s, a, b, col) => pop(lab(0, 0, s, 1, { size: 50, col }), t, a, 960, 770, { end: b });
