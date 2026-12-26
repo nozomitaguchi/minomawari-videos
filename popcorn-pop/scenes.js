@@ -532,7 +532,7 @@ SCENES.push({
       c += ctext(0, 156, 'あつりょくなべ みたい', { size: 36, w: 900 });
       out += g(c, { x: 1560, y: 340, o: pO, s: lerp(0.95, 1, eo(pO)) });
     }
-    out += pop(badge('かわが やぶれる！', { fill: '#e8412c', size: 48 }), t, tBreak + 0.5, KX, 146);
+    out += pop(badge('かわが やぶれる！', { fill: '#e8412c', size: 48 }), t, tBreak + 0.95, KX, 146);
     out += kidShow('B', t, 1700, 850, { s: 0.55, start: cue(1) - 1.3, n: 0, side: 'left', end: cue(2) + 0.3 });
     return out;
   },
@@ -700,7 +700,7 @@ SCENES.push({
     // 右：きずあり → 湯気がもれて、はじけない
     out += g(kernelCut(t, { heat: heat * 0.8, scar: true, leak: prog(t, cue(1) + 0.4, 1), push: 0.18 * hk }), { x: RX, y: KY, s: KS });
     out += pop(badge('きずの ない つぶ', { fill: C.accent, size: 42 }), t, 0.5, LX + 60, 152, { end: tPop });
-    out += pop(badge('はじけた！', { fill: '#e8541e', size: 46 }), t, tPop + 0.3, LX + 60, 152);
+    out += pop(badge('はじけた！', { fill: '#e8541e', size: 46 }), t, tPop + 0.95, LX + 60, 152);
     out += pop(badge('かわに きずが ある つぶ', { fill: PC.skinDark, size: 42 }), t, cue(0) + 1.2, RX - 130, 152);
     out += pop(badge('ゆげが もれる', { fill: C.red, size: 38 }), t, cue(1) + 1.6, RX + 290, KY - 40);
     out += pop(`<path d="M 180 -26 L 226 0 L 180 26 Z" fill="${C.ink}"/>` + card(380, 170, { fill: C.ink }) + ctext(0, -30, 'おす ちからが', { size: 42, w: 900, fill: '#fff' }) + ctext(0, 32, 'たかまらない', { size: 42, w: 900, fill: '#fff' }), t, cue(1) + 4.6, 960, 460);
