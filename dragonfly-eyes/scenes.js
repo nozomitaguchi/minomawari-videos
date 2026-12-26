@@ -598,7 +598,7 @@ SCENES.push({
   draw(t) {
     let out = meadow(820) + topBadge();
     // おいかける（左から 右へ。トンボも 虫も 右むき）
-    const T = 3.6, q = ((t - cue(0)) % T + T) % T / T, on = t > cue(0) - 0.3;
+    const T = 3.6, q = (Math.max(0, t - cue(0)) % T) / T, on = t >= cue(0);
     if (on) {
       const bx = lerp(260, 760, q) + 40, by = 470 + Math.sin(q * 9) * 40, dx = lerp(-260, 740, Math.pow(q, 1.25)), dy = lerp(700, 480, eo(q)) + Math.sin(q * 9 - 0.6) * 30 * q;
       const got = q > 0.88, e = Math.min(clamp(q / 0.06), clamp((1 - q) / 0.05));
@@ -627,7 +627,7 @@ SCENES.push({
   id: 'predict',
   draw(t) {
     let out = `<rect width="1920" height="1080" fill="${DF.sky}"/>` + cloud(1620, 700, 0.7, '#fff', 0.7) + cloud(300, 180, 0.6, '#fff', 0.7) + topBadge();
-    const T = 4.4, q = ((t - cue(0) - 0.4) % T + T) % T / T, u = clamp(q / 0.82), d1 = cueE(1) - cue(1), d3 = cueE(3) - cue(3);
+    const T = 4.4, q = (Math.max(0, t - cue(0) + 0.3) % T) / T, u = clamp(q / 0.82), d1 = cueE(1) - cue(1), d3 = cueE(3) - cue(3);
     const PX0 = 520, PX1 = 1380, PY = 420, px = lerp(PX0, PX1, u), py = PY;
     // トンボの 道（下から 上へ まがって 近づく）
     const D = v => { const m = 1 - v; return [m * m * 240 + 2 * m * v * 900 + v * v * (PX1 - 60), m * m * 760 + 2 * m * v * 780 + v * v * (PY + 50)]; };
