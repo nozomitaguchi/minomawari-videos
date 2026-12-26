@@ -269,7 +269,7 @@ SCENES.push({
     // 3番目より後ろ：ほぼゼロ
     const zO = prog(t, cue(1) + 0.5 * d1, 0.4) * lab;
     if (zO > 0) out += g(`<path d="M ${xs[3] - 90} ${Y + 110} L ${xs[3] - 90} ${Y + 130} L ${xs[2] + 90} ${Y + 130} L ${xs[2] + 90} ${Y + 110}" fill="none" stroke="${C.blueUi}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>` +
-      `<rect x="${(xs[2] + xs[3]) / 2 - 310}" y="${Y + 150}" width="620" height="80" rx="18" fill="#fff" opacity="0.92"/>` + ctext((xs[2] + xs[3]) / 2, Y + 192, 'なみの すすみにくさ ほぼ ゼロ', { size: 40, w: 900, fill: C.blueUi }), { o: zO });
+      `<rect x="${(xs[2] + xs[3]) / 2 - 365}" y="${Y + 150}" width="620" height="80" rx="18" fill="#fff" opacity="0.92"/>` + ctext((xs[2] + xs[3]) / 2 - 55, Y + 192, 'なみの すすみにくさ ほぼ ゼロ', { size: 40, w: 900, fill: C.blueUi }), { o: zO });
     out += pop(badge('なみの ちからを つぎの こへ うけわたす', { fill: C.ochre, size: 48 }), t, cue(2) + 0.6, 860, 750);
     out += kidShow('S', t, 1740, 850, { s: 0.5, start: cue(3) - 1.3, n: 0, side: 'left' });
     return out;
@@ -307,7 +307,7 @@ SCENES.push({
       let c = card(1000, 240);
       c += text(-460, -62, 'ひとりで およぐ', { size: 38, w: 900, anchor: 'start' }) + `<rect x="-40" y="-86" width="${L}" height="48" rx="12" fill="${C.muted}"/>`;
       c += text(-460, 18, 'おとりの すぐ うしろ', { size: 38, w: 900, anchor: 'start', fill: '#1f8a36' }) + `<rect x="-40" y="-6" width="${F1(L * (1 - 0.377 * k))}" height="48" rx="12" fill="${C.green}"/>`;
-      c += g(text(-460, 88, 'つかう エネルギー：うまれて 3かの ひなで 37.7％ すくない', { size: 34, w: 700, anchor: 'start' }), { o: prog(t, cue(2) + 2.8, 0.4) });
+      c += g(text(-460, 88, 'つかう エネルギー：うまれて 3かの ひなで 37.7％ すくない', { size: 31, w: 700, anchor: 'start' }), { o: prog(t, cue(2) + 2.8, 0.4) });
       out += g(c, { x: 880, y: 226, o: cO });
     }
     // 後ろほど得
