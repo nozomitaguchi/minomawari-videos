@@ -551,13 +551,13 @@ SCENES.push({
     const u = clamp((t - p0) / (p1 - p0)) * n, pull = t < p0 ? 0 : Math.min(1, (Math.floor(u) + eio(clamp((u % 1) * 2))) / n);
     const still = t > p1 + 0.4;
     out += g(sideBug(still ? 0 : bob * 9, pull), { x: X, y: Y, s: S });
-    out += pop(badge('よこから みた ず', { fill: C.muted, size: 34 }), t, 0.3, 1640, 180);
+    out += pop(badge('よこから みた ず', { fill: C.muted, size: 34 }), t, 0.3, 1640, 165);
     if (!still && t > b0) out += g(`<path d="M 0 30 L 0 -30 M -22 -6 L 0 -32 L 22 -6" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`, { x: X + 150 * S, y: Y - 62 * S - bob * 30, o: 0.4 + 0.6 * bob });
     out += pop(badge('おなかを もちあげる', { fill: C.ink, size: 46 }), t, cue(0) + 1.0, 520, 250, { end: cue(1) + 0.2 });
     out += tag(1420, 330, 'うすい はね', X + (262 + 135 * (1 - pull) * 0.6) * S, Y - 40 * S, win(t, cue(0) + 2.6, cue(2) + 0.2, 0.3), { col: C.blueUi, size: 46 });
     out += pop(badge('すこしずつ ふたの したへ', { fill: C.blueUi, size: 46 }), t, cue(1) + 0.4, 520, 250, { end: cue(2) + 0.2 });
     out += tag(560, 230, 'あかい ふた（さやばね）', X - 40 * S, Y - 262 * S, prog(t, cue(2) + 0.3, 0.4), { col: LB.redDk, size: 46 });
-    out += pop(badge('しまう ための どうぐにも なる', { fill: LB.redDk, size: 46 }), t, cue(2) + 1.6, 1380, 250);
+    out += pop(badge('しまう ための どうぐにも なる', { fill: LB.redDk, size: 46 }), t, cue(2) + 1.6, 1380, 264);
     return out;
   },
 });
