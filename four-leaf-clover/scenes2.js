@@ -270,7 +270,7 @@ SCENES.push({
       // 手で受粉
       const sw = Math.sin(t * 1.6);
       let p = card(860, 330) + g(flowerPic(0.9), { x: -340, y: -60 }) + g(flowerPic(0.9), { x: -120, y: -60 });
-      p += g(`<rect x="-7" y="-10" width="14" height="110" rx="6" fill="#c99a5b" stroke="#8a6a3a" stroke-width="3"/><path d="M -9 -8 Q 0 -44 9 -8 Z" fill="#f6e3a0" stroke="#c9a94a" stroke-width="3"/>`, { x: -230 + sw * 100, y: -84 - Math.abs(Math.cos(t * 1.6)) * 26, r: 160 + sw * 12 });
+      p += g(`<rect x="-7" y="-10" width="14" height="84" rx="6" fill="#c99a5b" stroke="#8a6a3a" stroke-width="3"/><path d="M -9 -8 Q 0 -44 9 -8 Z" fill="#f6e3a0" stroke="#c9a94a" stroke-width="3"/>`, { x: -230 + sw * 100, y: -72 - Math.abs(Math.cos(t * 1.6)) * 26, r: 160 + sw * 12 });
       p += text(0, -50, 'はの おおい', { size: 36, w: 900, anchor: 'start' }) + text(0, 0, 'クローバーどうしを', { size: 36, w: 900, anchor: 'start' }) + text(0, 50, 'てで じゅふん', { size: 36, w: 900, anchor: 'start', fill: C.accent });
       p += text(0, 112, '2012ねんから', { size: 34, w: 900, anchor: 'start', fill: C.muted });
       b += pop(p, t, c2 + 0.3, 1400, 520);
