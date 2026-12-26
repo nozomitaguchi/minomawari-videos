@@ -246,7 +246,7 @@ SCENES.push({
       out += g(card(600, 540) + g(bigGlob(140, { crack: ck, leak: lk }), { x: -50, y: -40 }) +
         g(ctext(0, 200, 'まくが やぶれる', { size: 50, w: 900, fill: BT.mem }), { o: 1 - prog(t, c2 + 0.2, 0.3) }) + g(ctext(0, 200, 'あぶらが「のり」に なる', { size: 46, w: 900, fill: BT.butterDk }), { o: prog(t, c2 + 0.5, 0.3) }), { x: 1500, y: 450, o: cO });
     }
-    out += tag(ZX + 150, ZY + 60, 1500, 790, 'つぶが つながって いく', prog(t, mid(2, 0.6), 0.3), { col: BT.butterDk, size: 46 });
+    out += tag(ZX + 130, ZY + 95, 1250, 795, 'つぶが つながって いく', prog(t, mid(2, 0.6), 0.3), { col: BT.butterDk, size: 46 });
     return out;
   },
 });
