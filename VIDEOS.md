@@ -181,7 +181,7 @@
 | corn-silk | とうもろこしのヒゲは何のためにあるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/corn-silk.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/corn/#t-corn-silk)） | ナレーション中（2026-12-22 21:48） |
 | tadpole-tail | オタマジャクシのしっぽはどこに消えるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tadpole-tail.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/frog/#t-tadpole-tail)） | 仕上げ中（2026-12-26 14:25） |
 | kangaroo-pouch | カンガルーの赤ちゃんはどうやって袋に入るの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/kangaroo-pouch.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/kangaroo/#t-kangaroo-pouch)） | 完成 |
-| tissue-pop | ティッシュはどうして次の一枚が顔を出すの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tissue-pop.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/tissue/#t-tissue-pop)） | 仕上げ待ち |
+| tissue-pop | ティッシュはどうして次の一枚が顔を出すの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/tissue-pop.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/tissue/#t-tissue-pop)） | 仕上げ中（2026-12-26 17:25） |
 | piano-action | ピアノの鍵盤を押すと中で何が動くの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/piano-action.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/piano/#t-piano-action)） | 仕上げ待ち |
 | knit-loops | セーターはどうして糸よりずっと伸びるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/knit-loops.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/clothes/#t-knit-loops)） | 完成 |
 | bottle-pitch | びんに水を足すと音は高くなる？低くなる？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/bottle-pitch.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/bottle/#t-bottle-pitch)） | 完成 |
