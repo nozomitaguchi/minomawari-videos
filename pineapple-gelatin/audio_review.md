@@ -1,3 +1,3 @@
-# pineapple-gelatin ナレーションの耳レビュー
+# pineapple-gelatin ナレーションの耳レビュー（クラウドの音声認識 SenseVoice）
 
-未レビュー（RuntimeError）。
+32行のうち、問題 0行。 OK

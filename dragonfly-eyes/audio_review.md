@@ -1,3 +1,3 @@
-# dragonfly-eyes ナレーションの耳レビュー
+# dragonfly-eyes ナレーションの耳レビュー（クラウドの音声認識 SenseVoice）
 
-未レビュー（RuntimeError）。
+33行のうち、問題 0行。 OK
