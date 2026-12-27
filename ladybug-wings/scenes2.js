@@ -314,7 +314,7 @@ SCENES.push({
     let out = `<rect width="1920" height="1080" fill="${C.paper}"/>` + topBadge();
     // たたむ ⇔ 広げる
     const c = (t % 3.6), fold = c < 1.2 ? 1 - eio(c / 1.2) : c < 2.2 ? 0 : c < 3.2 ? eio((c - 2.2) / 1.0) : 1;
-    out += pop(`<g transform="rotate(-90) scale(2.2)"><g transform="translate(30 80)">${hindWingL(0, fold)}</g></g>`, t, 0.4, 140, 290);
+    out += pop(`<g transform="rotate(-90) scale(2.2)"><g transform="translate(30 80)">${hindWingL(0, fold)}</g></g>`, t, -1, 140, 290);   // 場面の頭で背景だけにならないよう、はねは最初から出しておく
     out += pop(badge('おりたためる', { fill: LB.redDk, size: 44 }), t, cue(0) + 0.6, 1030, 250);
     out += pop(badge('ひろげると かたい', { fill: C.blueUi, size: 44 }), t, cue(0) + 2.2, 1440, 250);
     out += g(ctext(1235, 360, 'ひとの どうぐにも やくだつと きたい されて いる', { size: 38, w: 900, fill: C.accent }), { o: prog(t, cue(0) + 4.2, 0.4) });
