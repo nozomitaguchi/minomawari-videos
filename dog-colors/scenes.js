@@ -443,7 +443,8 @@ SCENES.push({
     const gO = win(t, mid(1, 0.25), cue(3) + 0.5, 0.6);
     out += asGray(skyBg() + park, gO) + topBadge();
     out += g(text(0, 0, 'しろくろ？', { size: 120, w: 900, fill: C.ink, extra: outl }), { x: 960, y: 250, o: win(t, mid(1, 0.45), cue(3) + 0.3, 0.3), s: lerp(0.9, 1, eo(prog(t, mid(1, 0.45), 0.4))) });
-    out += kidShow('S', t, 1690, 900, { s: 0.5, start: cue(2) - 1.0, n: 0 });
+    out += kidShow('S', t, 1690, 900, { s: 0.5, start: cue(2) - 1.0, n: 0, bubble: false });
+    out += talkBubble('S', 1390, 770, 1632, 752);   // 走りぬける犬にかぶらないよう、吹き出しは犬の通り道より下・左に置く
     out += qMark(960, 250, t, win(t, cue(3) + 0.5, cueE(3) + 0.6, 0.3), 200);
     const t0 = cueE(3) + 0.6, tk = prog(t, t0, 0.6);
     if (tk > 0) {
