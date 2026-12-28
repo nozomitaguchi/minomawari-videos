@@ -15,6 +15,21 @@ function stageV(t, S) {
   o += g(badge('ふた', { fill: CD.jellyD, size: 40 }), { x: 960, y: 1130 });
   return o;
 }
+// ふたの おおきな ず：くだを まっすぐに ひらいて、ふたが ながれに おされて たおれる むきを くらべる
+function lidPanel(x, lean, dir, label, dim) {
+  const Y0 = 760, Y1 = 960;
+  let p = g(card(440, 620, { fill: dim ? '#f3f0ea' : '#fff' }), { x, y: 880 });
+  p += text(x, 640, label, { size: 42, w: 900, fill: dim ? C.muted : C.ink });
+  p += `<rect x="${x - 190}" y="${Y0}" width="380" height="${Y1 - Y0}" fill="${CD.fluid}"/><rect x="${x - 190}" y="${Y0 - 14}" width="380" height="16" fill="${CD.tube}"/><rect x="${x - 190}" y="${Y1 - 2}" width="380" height="16" fill="${CD.tube}"/>`;
+  let lid = `<rect x="-26" y="2" width="52" height="68" rx="24" fill="${CD.jelly}" stroke="${CD.jellyD}" stroke-width="4"/>`;
+  [-15, -5, 5, 15].forEach(xx => { lid += `<line x1="${xx}" y1="4" x2="${f1(xx * 0.8)}" y2="44" stroke="${CD.hair}" stroke-width="4.5" stroke-linecap="round"/>`; });
+  p += `<g transform="translate(${x} ${Y0 + 4}) scale(2.3)"><ellipse cx="0" cy="0" rx="40" ry="13" fill="${CD.tubeD}"/><g transform="rotate(${f1(lean)})">${lid}</g></g>`;
+  const ay = 1060, ax0 = x - dir * 130, ax1 = x + dir * 130;
+  p += `<line x1="${ax0}" y1="${ay}" x2="${ax1 - dir * 30}" y2="${ay}" stroke="${CD.fluidD}" stroke-width="16" stroke-linecap="round"/><path d="M ${ax1} ${ay} L ${ax1 - dir * 44} ${ay - 30} L ${ax1 - dir * 44} ${ay + 30} Z" fill="${CD.fluidD}"/>`;
+  p += text(x, 1130, 'えきの ながれ', { size: 36, w: 900, fill: CD.fluidD });
+  return p;
+}
+const lidCmp = (t, st) => lidPanel(290, 32, -1, 'まわって いるとき', 1) + g(lidPanel(790, -32 * eio(prog(t, st + 0.3, 0.6)), 1, 'とまった あと', 0), { o: prog(t, st, 0.3) });
 const brainMsg = (t, st, en, msg, hot) => pop(g(card(720, 96, { fill: hot ? '#fff6d8' : '#fff' }) + g(brainIcon(0.52), { x: -300, y: 0 }) + text(-240, 3, msg, { size: 44, w: 900, anchor: 'start', fill: hot ? CD.head : C.muted }), {}), t, st, 540, 1226, { end: en });
 
 window.SHORT = {
@@ -73,7 +88,10 @@ window.SHORT = {
       let out = bgV();
       const hw = u => 1 - clamp((u - s0) / 0.45), rw = u => u < s0 ? 0 : clamp((u - s0) / 0.45) * Math.exp(-(u - s0) / 16);
       const S = spinSim(t, hw, rw);
-      out += stageV(t, S);
+      // 「はんたいの むきに たおれる」の あいだは、ふたを おおきく ならべて くらべる
+      const kc = prog(t, c1 - 0.1, 0.35) * (1 - prog(t, c2 + 0.1, 0.35));
+      out += g(stageV(t, S), { o: 1 - kc });
+      if (kc > 0) out += g(lidCmp(t, cueF(1, 0.3)), { o: kc });
       out += burst(860, 590, 'ぴたっ', t, s0, { col: C.red, size: 56, end: c1 });
       out += head('えきは いきおいで まわりつづける', t, c0 + 0.5, c1 - 0.1, CD.fluidD, 42);
       out += head('ふたは はんたいに たおれる', t, c1 + 0.2, c2 - 0.1, CD.jellyD, 46);

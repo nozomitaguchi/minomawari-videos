@@ -133,7 +133,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | bubble-colors | シャボン玉のにじ色 | アップ済み | Claude | 2026-12-28 20:19 | qHat4tEMbLo |
 | wire-whistle | 電線が風でヒューと鳴るわけ | アップ済み | Claude | 2026-12-28 20:19 | 9dEgfnfSo_A |
 | dessert-stomach | デザートは べつばら | 作成中 | Claude | 2026-12-28 20:19 |  |
-| wet-clothes-dark | ぬれた服が こくなるわけ | 作成中 | Claude | 2026-12-28 20:19 | |
+| wet-clothes-dark | ぬれた服が こくなるわけ | アップ済み | Claude | 2026-12-28 20:19 | N-mfuA7CPKE |
 | fart | おならは どうして くさい？ | アップ済み | Claude | 2026-12-28 20:19 | HYtIR6z48n0 |
 | seashell-sound | 貝の「海の音」の正体 | アップ済み | Claude | 2026-12-28 20:19 | Kofk3wAa1S4 |
 | tooth-decay | むし歯はどうしてできる | アップ済み | Claude | 2026-12-28 20:19 | 7RVzqqTNPhA |
@@ -152,7 +152,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | tongue-map | 舌の味の地図はほんとう？ | アップ済み | Claude | 2026-12-28 20:23 | BShXgcYptZ8 |
 | sleepy-night | 夜になるとねむくなるわけ | 作成中 | Claude | 2026-12-28 20:23 | |
 | sour-saliva | すっぱいものでつばが出るわけ | 作成中 | Claude | 2026-12-28 20:23 | |
-| breath-hold | 息を止めると苦しくなるわけ | 作成中 | Claude | 2026-12-28 20:23 | |
+| breath-hold | 息を止めると苦しくなるわけ | アップ済み | Claude | 2026-12-28 20:23 | By8MnqiK-k4 |
 | nose-hair | はなげは なんの ため？ | 作成中 | Claude | 2026-12-28 20:24 |  |
 | nasal-cycle | 鼻づまりがかたほうだけのわけ | 作成中 | Claude | 2026-12-28 20:24 | |
 | elephant-trunk | ゾウの鼻が長いわけ | アップ済み | Claude | 2026-12-28 20:24 | FPx9fk6_WZc |
@@ -161,7 +161,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | left-handed | 右ききが多いわけ | 作成中 | Claude | 2026-12-28 20:24 | |
 | banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | iron-bar-smell | てつぼうのあとの手のにおい | アップ済み | Claude | 2026-12-28 20:25 | F2Jr8VmJ_a8 |
-| sakura-bloom | 桜がいっせいにさくわけ | 作成中 | Claude | 2026-12-28 20:25 | |
+| sakura-bloom | 桜がいっせいにさくわけ | アップ済み | Claude | 2026-12-28 20:25 | Y2hvQQDz6GA |
 | side-stitch | 走ると横っ腹が痛くなるわけ | アップ済み | Claude | 2026-12-28 20:24 | 9nhObUq4A7Y |
 | fire-truck-red | しょうぼうしゃは なぜ あかい？ | 作成中 | Claude | 2026-12-28 20:25 |  |
 | four-leaf-clover | 四つ葉のクローバーがめずらしいわけ | 作成中 | Claude | 2026-12-28 20:26 | |
