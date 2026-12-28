@@ -126,3 +126,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | cold-mucus-color | かぜの鼻水が黄色くなるわけ | アップ済み | Claude | 2026-12-21 12:35 | GFaNILrnWPI（目で照合して上げた） |
 | shingou | 青信号はなぜ「青」？ | アップ済み | Claude | 2026-12-20 20:00 | 9bFm5m5r2b8（目で照合して上げた） |
 | clock-hands | 時計の針が同じ速さで進むわけ | 作成中 | Claude | 2026-12-28 20:00 | |
+| bread-holes | パンの中に穴がたくさんあるわけ | 作成中 | Claude | 2026-12-28 20:05 | |
