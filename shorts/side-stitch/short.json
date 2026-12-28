@@ -1,0 +1,12 @@
+{
+ "src": "side-stitch",
+ "title": ["はしると どうして", "<em>よこっぱら</em> いたい？"],
+ "scenes": [
+  {"id": "hook",     "lead": 0.4, "rows": [["N", 1, 0], ["N", 2, 0.3]], "tail": 0.6},
+  {"id": "where",    "lead": 0.3, "rows": [["N", 8, 0], ["N", 9, 0.3]], "tail": 0.6},
+  {"id": "unknown",  "lead": 0.3, "rows": [["N", 16, 0], ["N", 17, 0.3]], "tail": 1.0},
+  {"id": "membrane", "lead": 0.3, "rows": [["N", 22, 0], ["N", 23, 0.3]], "tail": 0.8},
+  {"id": "food",     "lead": 0.3, "rows": [["N", 26, 0], ["N", 28, 0.3]], "tail": 1.0}
+ ],
+ "outro": {"dur": 3.2}
+}
