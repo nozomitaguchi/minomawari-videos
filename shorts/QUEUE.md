@@ -185,3 +185,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | duckling-waves | 子ガモが一列で泳ぐわけ | 作成中 | Claude | 2026-12-28 20:40 | |
 | twin-fingerprints | 双子の指紋は同じ？ | 作成中 | Claude | 2026-12-28 20:41 | |
 | skating-spin | スケートのスピンが速くなるわけ | 作成中 | Claude | 2026-12-28 20:41 | |
+| bottle-pitch | びんを吹くと鳴る音 | 作成中 | Claude | 2026-12-28 20:41 | |
