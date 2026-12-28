@@ -137,7 +137,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | fart | おならは どうして くさい？ | アップ済み | Claude | 2026-12-28 20:19 | HYtIR6z48n0 |
 | seashell-sound | 貝の「海の音」の正体 | アップ済み | Claude | 2026-12-28 20:19 | Kofk3wAa1S4 |
 | tooth-decay | むし歯はどうしてできる | アップ済み | Claude | 2026-12-28 20:19 | 7RVzqqTNPhA |
-| cat-eyes-glow | ネコの目が光るわけ | 作成中 | Claude | 2026-12-28 20:20 | |
+| cat-eyes-glow | ネコの目が光るわけ | アップ済み | Claude | 2026-12-28 20:20 | yrxhMqeOuZU |
 | bath-echo | おふろで声がひびくわけ | アップ済み | Claude | 2026-12-28 20:19 | C9psJ3PSe7w |
 | knuckle-crack | 指をならすとポキッと鳴るわけ | アップ済み | Claude | 2026-12-28 20:34 | o5-USiemfeM |
 | chapped-lips | くちびるが乾きやすいわけ | 作成中 | Claude | 2026-12-28 20:21 | |
@@ -147,7 +147,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | baby-bones | 赤ちゃんの骨は大人より多い | アップ済み | Claude | 2026-12-28 20:22 | Xwdr0xv2778 |
 | voice-source | 声はどこで生まれる | アップ済み | Claude | 2026-12-28 20:22 | YwSkSV8dxAg |
 | yellow-pee | おしっこが きいろい わけ | 作成中 | Claude | 2026-12-28 20:22 |  |
-| dream | 夢を見るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
+| dream | 夢を見るわけ | アップ済み | Claude | 2026-12-28 20:22 | E8xiN7jQMWA |
 | booger | 鼻くそは何でできている | アップ済み | Claude | 2026-12-28 20:22 | W7dSKpHKvm8 |
 | tongue-map | 舌の味の地図はほんとう？ | アップ済み | Claude | 2026-12-28 20:23 | BShXgcYptZ8 |
 | sleepy-night | 夜になるとねむくなるわけ | 作成中 | Claude | 2026-12-28 20:23 | |
@@ -158,7 +158,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | elephant-trunk | ゾウの鼻が長いわけ | アップ済み | Claude | 2026-12-28 20:24 | FPx9fk6_WZc |
 | natto-sticky | なっとうの ねばねば | 作成中 | Claude | 2026-12-28 20:24 |  |
 | sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
-| left-handed | 右ききが多いわけ | 作成中 | Claude | 2026-12-28 20:24 | |
+| left-handed | 右ききが多いわけ | アップ済み | Claude | 2026-12-28 20:24 | tsqfe87ACm4 |
 | banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | iron-bar-smell | てつぼうのあとの手のにおい | アップ済み | Claude | 2026-12-28 20:25 | F2Jr8VmJ_a8 |
 | sakura-bloom | 桜がいっせいにさくわけ | アップ済み | Claude | 2026-12-28 20:25 | Y2hvQQDz6GA |
