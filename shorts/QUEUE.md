@@ -141,7 +141,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | bath-echo | おふろで声がひびくわけ | アップ済み | Claude | 2026-12-28 20:19 | C9psJ3PSe7w |
 | knuckle-crack | 指をならすとポキッと鳴るわけ | アップ済み | Claude | 2026-12-28 20:34 | o5-USiemfeM |
 | chapped-lips | くちびるが乾きやすいわけ | アップ済み | Claude | 2026-12-28 20:21 | Mq1NHhqV2oE |
-| dizzy-spin | 回ると目が回るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
+| dizzy-spin | 回ると目が回るわけ | 保留（2回目は Gemini 429 で検品できず。1回目の指摘「ふたが反対にたおれて見えない」は直して push ずみ） | Claude | 2026-12-28 20:22 |  |
 | leg-cramp | 足がつるのは どうして？ | アップ済み | Claude | 2026-12-28 20:22 | D4P336HL-pw |
 | chameleon-color | カメレオンの色が変わるわけ | アップ済み | Claude | 2026-12-28 20:22 | 5WSTv_c_vYo |
 | baby-bones | 赤ちゃんの骨は大人より多い | アップ済み | Claude | 2026-12-28 20:22 | Xwdr0xv2778 |
