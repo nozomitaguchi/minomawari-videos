@@ -172,7 +172,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | firework-colors | 花火の色 | 作成中 | Claude | 2026-12-28 20:27 | |
 | piano-action | ピアノの音が出るしくみ | 作成中 | Claude | 2026-12-28 20:27 | |
 | tadpole-tail | おたまじゃくしのしっぽはどこへ | アップ済み | Claude | 2026-12-28 20:27 | Esq4bZKOKCc |
-| butter-cream | バターは なにから できる？ | 作成中 | Claude | 2026-12-28 20:28 |  |
+| butter-cream | バターは なにから できる？ | 保留（1回目は書き出しのフォント読みこみ失敗、2回目は検品の Gemini 上限429。中身の指摘はなし） | Claude | 2026-12-28 20:28 | |
 | knit-loops | セーターがのびるわけ | アップ済み | Claude | 2026-12-28 20:28 | dwVfZ5puQjE |
 | tissue-pop | ティッシュがつぎつぎ出てくるわけ | 作成中 | Claude | 2026-12-28 20:28 | |
 | turtle-shell | カメのこうら | 作成中 | Claude | 2026-12-28 20:28 | |
@@ -180,7 +180,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | pineapple-gelatin | パイナップルでゼリーがかたまらない | 作成中 | Claude | 2026-12-28 20:37 | |
 | swing-pumping | ブランコをこぐしくみ | 作成中 | Claude | 2026-12-28 20:37 | |
 | balloon-car | 車が走りだすと風船はどっちへ | 作成中 | Claude | 2026-12-28 20:39 | |
-| popcorn-pop | ポップコーンは なぜ はじける？ | 作成中 | Claude | 2026-12-28 20:40 | |
+| popcorn-pop | ポップコーンは なぜ はじける？ | 保留（検品の Gemini 上限429。全体で上限切れのため再実行は回復後に。中身の指摘はなし） | Claude | 2026-12-28 20:40 | |
 | tree-branch-height | 木が大きくなると低い枝も高くなる？ | 作成中 | Claude | 2026-12-28 20:40 | |
 | duckling-waves | 子ガモが一列で泳ぐわけ | 作成中 | Claude | 2026-12-28 20:40 | |
 | twin-fingerprints | 双子の指紋は同じ？ | 作成中 | Claude | 2026-12-28 20:41 | |
@@ -188,7 +188,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | bottle-pitch | びんを吹くと鳴る音 | 作成中 | Claude | 2026-12-28 20:41 | |
 | nose-pinch-taste | 鼻をつまむと味がわからないわけ | 作成中 | Claude | 2026-12-28 20:42 | |
 | ladybug-wings | てんとうむしの はね | 作成中 | Claude | 2026-12-28 20:40 | |
-| cold-glass-drops | つめたい コップの みずてき | 作成中 | Claude | 2026-12-28 20:43 | |
+| cold-glass-drops | つめたい コップの みずてき | 保留（検品の Gemini 上限429。全体で上限切れのため再実行は回復後に。中身の指摘はなし） | Claude | 2026-12-28 20:43 | |
 | earthworm-rain | 雨の日にミミズが道に出るわけ | 作成中 | Claude | 2026-12-28 20:43 | |
 | dragonfly-eyes | トンボの目が大きいわけ | 作成中 | Claude | 2026-12-28 20:43 | |
 | slinky-drop | ばねを落とすと下のはしは | 作成中 | Claude | 2026-12-28 20:44 | |
