@@ -170,7 +170,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | mixer-drum | ミキサーしゃの ドラム | アップ済み | Claude | 2026-12-28 20:27 | juyxmQTlSF4 |
 | sunflower | ひまわりはずっとお日さまを向く？ | アップ済み | Claude | 2026-12-28 20:27 | GN4wxSpfEC0 |
 | firework-colors | 花火の色 | 作成中 | Claude | 2026-12-28 20:27 | |
-| piano-action | ピアノの音が出るしくみ | 作成中 | Claude | 2026-12-28 20:27 | |
+| piano-action | ピアノの音が出るしくみ | 保留（2回目は Gemini 429 で検品できず。1回目の指摘「ハンマーの名前が別の部品を指す」は直して push ずみ） | Claude | 2026-12-28 20:27 |  |
 | tadpole-tail | おたまじゃくしのしっぽはどこへ | アップ済み | Claude | 2026-12-28 20:27 | Esq4bZKOKCc |
 | butter-cream | バターは なにから できる？ | 保留（1回目は書き出しのフォント読みこみ失敗、2回目は検品の Gemini 上限429。中身の指摘はなし） | Claude | 2026-12-28 20:28 | |
 | knit-loops | セーターがのびるわけ | アップ済み | Claude | 2026-12-28 20:28 | dwVfZ5puQjE |
