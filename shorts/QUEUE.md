@@ -132,3 +132,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | pigeon-head-bob | ハトが首をふって歩くわけ | 作成中 | Claude | 2026-12-28 20:19 | |
 | bubble-colors | シャボン玉のにじ色 | 作成中 | Claude | 2026-12-28 20:19 | |
 | wire-whistle | 電線が風でヒューと鳴るわけ | 作成中 | Claude | 2026-12-28 20:19 | |
+| dessert-stomach | デザートは べつばら | 作成中 | Claude | 2026-12-28 20:19 |  |
