@@ -129,7 +129,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | bread-holes | パンの中に穴がたくさんあるわけ | 保留（検品が Gemini の 503・429 で2回できず。中身の指摘はなし） | Claude | 2026-12-28 20:05 | |
 | train-motor-sound | 電車が走り出すときのウィーンの音 | アップ済み | Claude | 2026-12-28 20:09 | raQHF4JUK3A |
 | mikan-segments | みかんの中が袋に分かれているわけ | アップ済み | Claude | 2026-12-28 20:13 | 2LeU_4OAHKk |
-| pigeon-head-bob | ハトが首をふって歩くわけ | 作成中 | Claude | 2026-12-28 20:19 | |
+| pigeon-head-bob | ハトが首をふって歩くわけ | 保留（検品が2回とも Gemini の 429 で止まった。中身の指摘はなし） | Claude | 2026-12-28 20:19 | |
 | bubble-colors | シャボン玉のにじ色 | アップ済み | Claude | 2026-12-28 20:19 | qHat4tEMbLo |
 | wire-whistle | 電線が風でヒューと鳴るわけ | アップ済み | Claude | 2026-12-28 20:19 | 9dEgfnfSo_A |
 | dessert-stomach | デザートは べつばら | アップ済み | Claude | 2026-12-28 20:19 | YBH7sGQEMTM |
@@ -157,7 +157,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | nasal-cycle | 鼻づまりがかたほうだけのわけ | 保留（検品できず2回：描画のネットワークエラーと Gemini 503。中身の指摘はなし） | Claude | 2026-12-28 20:24 | |
 | elephant-trunk | ゾウの鼻が長いわけ | アップ済み | Claude | 2026-12-28 20:24 | FPx9fk6_WZc |
 | natto-sticky | なっとうの ねばねば | 保留（1回目は概要欄の push 前に流れて失敗、2回目は検品が Gemini 429。中身の指摘はなし） | Claude | 2026-12-28 20:24 |  |
-| sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
+| sugar-dissolve | さとうが水にとけて見えなくなるわけ | アップ済み | Claude | 2026-12-28 20:25 | GRowW1B8GEM |
 | left-handed | 右ききが多いわけ | アップ済み | Claude | 2026-12-28 20:24 | tsqfe87ACm4 |
 | banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 保留（1回目の指摘「45秒に余分な声『これを』」は行を差しかえて直した。2回目は Gemini の 429 で検品できず） | Claude | 2026-12-28 20:25 | |
 | iron-bar-smell | てつぼうのあとの手のにおい | アップ済み | Claude | 2026-12-28 20:25 | F2Jr8VmJ_a8 |
@@ -166,7 +166,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | fire-truck-red | しょうぼうしゃは なぜ あかい？ | アップ済み | Claude | 2026-12-28 20:25 | ByukHYrDp4U |
 | four-leaf-clover | 四つ葉のクローバーがめずらしいわけ | 保留（検品できず2回：Gemini 429。中身の指摘はなし） | Claude | 2026-12-28 20:26 | |
 | bus-pshh | バスのプシューの音 | 作成中 | Claude | 2026-12-28 20:26 | |
-| corn-silk | とうもろこしのひげ | 作成中 | Claude | 2026-12-28 20:26 | |
+| corn-silk | とうもろこしのひげ | 保留（検品が2回とも Gemini の 429 で止まった。中身の指摘はなし） | Claude | 2026-12-28 20:26 | |
 | mixer-drum | ミキサーしゃの ドラム | アップ済み | Claude | 2026-12-28 20:27 | juyxmQTlSF4 |
 | sunflower | ひまわりはずっとお日さまを向く？ | アップ済み | Claude | 2026-12-28 20:27 | GN4wxSpfEC0 |
 | firework-colors | 花火の色 | 作成中 | Claude | 2026-12-28 20:27 | |
@@ -186,7 +186,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | twin-fingerprints | 双子の指紋は同じ？ | 作成中 | Claude | 2026-12-28 20:41 | |
 | skating-spin | スケートのスピンが速くなるわけ | アップ済み | Claude | 2026-12-28 20:41 | PBTaom7XsQw |
 | bottle-pitch | びんを吹くと鳴る音 | 作成中 | Claude | 2026-12-28 20:41 | |
-| nose-pinch-taste | 鼻をつまむと味がわからないわけ | 作成中 | Claude | 2026-12-28 20:42 | |
+| nose-pinch-taste | 鼻をつまむと味がわからないわけ | アップ済み | Claude | 2026-12-28 20:42 | 0iMEIqvxQIU |
 | ladybug-wings | てんとうむしの はね | 作成中 | Claude | 2026-12-28 20:40 | |
 | cold-glass-drops | つめたい コップの みずてき | 保留（検品の Gemini 上限429。全体で上限切れのため再実行は回復後に。中身の指摘はなし） | Claude | 2026-12-28 20:43 | |
 | earthworm-rain | 雨の日にミミズが道に出るわけ | 作成中 | Claude | 2026-12-28 20:43 | |
