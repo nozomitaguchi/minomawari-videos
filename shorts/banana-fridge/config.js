@@ -14,7 +14,7 @@ const kitchenV = () => `<rect width="${W}" height="1920" fill="${BF.wall}"/><rec
 const tableV = (x, y, w) => `<rect x="${x - w / 2}" y="${y}" width="${w}" height="26" rx="10" fill="#b98a55"/><rect x="${x - w / 2 + 30}" y="${y + 26}" width="24" height="${1200 - y - 26}" fill="#a2743f"/><rect x="${x + w / 2 - 54}" y="${y + 26}" width="24" height="${1200 - y - 26}" fill="#a2743f"/>`;
 
 window.SHORT = {
-  words: ['バナナ', '冷蔵庫', 'まっ黒', '黒く', '暖かい国', '寒いのが苦手', '13度から14度', '13度', 'ずっと寒い', '皮の細胞', '酵素', '中身は白いまま', '中身'],
+  words: ['バナナ', '冷蔵庫', 'まっ黒', '黒く', '暖かい国', '寒いのが苦手', '13度から14度', '13度', 'ずっと寒い', '皮の細胞', '10度以下', '茶色く', '中身は白いまま', '中身'],
   capMax: 11,
   override: {
     // 1. 黄色いバナナ → 冷蔵庫に入れたら次の日まっ黒 → 冷やしただけなのに、どうして？
@@ -63,7 +63,7 @@ window.SHORT = {
       }
       return out;
     },
-    // 3. 冷蔵庫の中は船の中よりずっと寒い → 13度より寒いと皮の細胞がこわれる → 酵素のはたらきでできたものが皮を黒く変える
+    // 3. 冷蔵庫の中は船の中よりずっと寒い → 13度より寒いと皮の細胞がこわれる → 香川県の資料：10度以下でたちまち皮が茶色く
     cells(t) {
       const c0 = cue(0), c1 = cue(1), c2 = cue(2), FX = 300, FY = 1200, FS = 0.9;
       let out = kitchenV();
@@ -82,16 +82,14 @@ window.SHORT = {
       if (lO > 0) {
         const LX = 540, LY = 860, R = 330;
         let v = `<clipPath id="vcellc"><circle r="${R}"/></clipPath><g clip-path="url(#vcellc)"><rect x="${-R}" y="${-R}" width="${R * 2}" height="${R * 2}" fill="${mix('#f6dc70', '#3a2a1e', dk * 0.8)}"/>${cellGrid(t, br, dk)}`;
-        const ez = prog(t, c2 + 0.3, 1.2);
-        if (ez > 0) for (let i = 0; i < 14; i++) { const x = -250 + rnd(i, 61) * 500, y = -250 + rnd(i, 62) * 500, k = clamp(ez * 1.5 - rnd(i, 63) * 0.5); v += `<circle cx="${x + Math.sin(t * 2 + i) * 14}" cy="${y + Math.cos(t * 1.7 + i) * 14}" r="${14 * k}" fill="#e8892e" stroke="#fff" stroke-width="4"/>`; }
         v += [0, 1, 2, 3].map(i => snow(-210 + i * 140, -260 + ((t * 70 + i * 90) % 560), 26, win(t, c1 + 1.2, c2 + 0.5, 0.4), t * 40)).join('');
         v += `</g><circle r="${R}" fill="none" stroke="${C.blueUi}" stroke-width="18"/>`;
         out += g(v, { x: LX, y: LY, s: lerp(0.6, 1, eo(lO)), o: lO });
         out += g(banana(dk), { x: 880, y: 1200, s: 0.5, o: lO });
         out += head('13どより さむいと…', t, c1 + 0.2, c1 + 2.6, C.blueUi, 46);
         out += head('かわの さいぼうが こわれる', t, c1 + 2.8, c2 - 0.1, C.redUi, 46);
-        out += head('こうその はたらきで…', t, c2 + 0.3, c2 + 3.4, '#d0761f', 46);
-        out += head('かわが くろく かわる', t, c2 + 3.6, 1e9, BF.blk, 48);
+        out += head('10どいかに おかれると…', t, c2 + 0.3, c2 + 4.7, '#d0761f', 46);
+        out += head('たちまち かわが ちゃいろに', t, c2 + 4.9, 1e9, BF.blk, 46);
         out += lab(210, 1215, 'かわの さいぼう', lO, { size: 38, col: C.blueUi });
       }
       return out;
