@@ -135,7 +135,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | dessert-stomach | デザートは べつばら | 作成中 | Claude | 2026-12-28 20:19 |  |
 | wet-clothes-dark | ぬれた服が こくなるわけ | 作成中 | Claude | 2026-12-28 20:19 | |
 | fart | おならは どうして くさい？ | 作成中 | Claude | 2026-12-28 20:19 | |
-| seashell-sound | 貝の「海の音」の正体 | 作成中 | Claude | 2026-12-28 20:19 | |
+| seashell-sound | 貝の「海の音」の正体 | アップ済み | Claude | 2026-12-28 20:19 | Kofk3wAa1S4 |
 | tooth-decay | むし歯はどうしてできる | 作成中 | Claude | 2026-12-28 20:19 | |
 | cat-eyes-glow | ネコの目が光るわけ | 作成中 | Claude | 2026-12-28 20:20 | |
 | bath-echo | おふろで声がひびくわけ | アップ済み | Claude | 2026-12-28 20:19 | C9psJ3PSe7w |
