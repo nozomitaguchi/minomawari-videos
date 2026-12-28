@@ -10,6 +10,8 @@ const bigQv = (size = 170) => text(0, 0, '？', { size, w: 900, fill: C.yellow, 
 // 横から見たアクション（本編の絵は よこ 1350）を 縦の画面に置く
 const MS = 0.76, MX = 467, MY = 1000;
 const mxy = (lx, ly) => [MX + lx * MS, MY + ly * MS];
+// ハンマーの あたま（フェルト）の いち。軸 (470,-150)、あたまは 軸から (-300,-60)、かたむきは ham で かわる
+const hamTip = st => { const a = lerp(-17.6, 10.7, st.ham) * Math.PI / 180, x = -300, y = -60; return mxy(470 + x * Math.cos(a) - y * Math.sin(a), -150 + x * Math.sin(a) + y * Math.cos(a)); };
 const mechV = (st, t, opt) => `<g transform="translate(${MX} ${MY}) scale(${MS})">${pianoAction(st, t, { ...opt, labels: {} })}</g>`;
 
 window.SHORT = {
@@ -62,7 +64,7 @@ window.SHORT = {
       out += mechV(st, t, { po, finger: fo, hi: t < c2 - 0.3 ? 'key' : t > c2 + 1.0 && t < c3 ? 'ham' : null });
       out += g(ctext(540, 640, 'ピアノの なかを よこから みた ところ', { size: 34, w: 700, fill: C.muted }), { o: prog(t, 0.2, 0.4) });
       out += note(...mxy(-300, 100), 200, 1215, 'けんばん', prog(t, 0.4, 0.4) * (1 - win(t, c1 + 0.1, c2 - 0.2, 0.3)));
-      out += note(...mxy(150, -70), 170, 900, 'ハンマー', prog(t, c2 + 0.6, 0.4) * (st.ham < 0.75 ? 1 : 0.35));
+      out += note(...hamTip(st), 170, 900, 'ハンマー', prog(t, c2 + 0.6, 0.4) * (st.ham < 0.75 ? 1 : 0.35));
       out += note(...mxy(-20, -300), 150, 700, 'げん', prog(t, c2 + 1.2, 0.4), C.ochre);
       // 手前が下がると、奥が上がる
       const aO = win(t, c1 + 0.3, c2 - 0.4, 0.3);
@@ -85,7 +87,7 @@ window.SHORT = {
       const st = pianoSim(t, presses, { slow: 6 });
       const mo = 1 - prog(t, c1 - 0.4, 0.4);
       if (mo > 0) {
-        out += g(mechV(st, t, { finger: win(t, 0.2, cueE(0) + 1.0, 0.3), hi: 'ham' }) + note(...mxy(150, -70), 170, 900, 'ハンマー', st.ham < 0.75 ? 1 : 0.35) + note(...mxy(-20, -300), 150, 700, 'げん', 1, C.ochre), { o: mo });
+        out += g(mechV(st, t, { finger: win(t, 0.2, cueE(0) + 1.0, 0.3), hi: 'ham' }) + note(...hamTip(st), 170, 900, 'ハンマー', st.ham < 0.75 ? 1 : 0.35) + note(...mxy(-20, -300), 150, 700, 'げん', 1, C.ochre), { o: mo });
         out += head('うったら すぐ はなれる', t, c0 + 0.4, c1 - 0.3, C.redUi, 50);
       }
       const cO = prog(t, c1 - 0.2, 0.5);
