@@ -143,7 +143,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | chapped-lips | くちびるが乾きやすいわけ | 作成中 | Claude | 2026-12-28 20:21 | |
 | dizzy-spin | 回ると目が回るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
 | leg-cramp | 足がつるのは どうして？ | 作成中 | Claude | 2026-12-28 20:22 |  |
-| chameleon-color | カメレオンの色が変わるわけ | 作成中 | Claude | 2026-12-28 20:22 | |
+| chameleon-color | カメレオンの色が変わるわけ | アップ済み | Claude | 2026-12-28 20:22 | 5WSTv_c_vYo |
 | baby-bones | 赤ちゃんの骨は大人より多い | 作成中 | Claude | 2026-12-28 20:22 | |
 | voice-source | 声はどこで生まれる | アップ済み | Claude | 2026-12-28 20:22 | YwSkSV8dxAg |
 | yellow-pee | おしっこが きいろい わけ | 作成中 | Claude | 2026-12-28 20:22 |  |
@@ -160,7 +160,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | left-handed | 右ききが多いわけ | 作成中 | Claude | 2026-12-28 20:24 | |
 | banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
-| iron-bar-smell | てつぼうのあとの手のにおい | 作成中 | Claude | 2026-12-28 20:25 | |
+| iron-bar-smell | てつぼうのあとの手のにおい | アップ済み | Claude | 2026-12-28 20:25 | F2Jr8VmJ_a8 |
 | sakura-bloom | 桜がいっせいにさくわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | side-stitch | 走ると横っ腹が痛くなるわけ | 作成中 | Claude | 2026-12-28 20:24 | |
 | fire-truck-red | しょうぼうしゃは なぜ あかい？ | 作成中 | Claude | 2026-12-28 20:25 |  |

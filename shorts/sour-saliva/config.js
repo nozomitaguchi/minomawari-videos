@@ -68,7 +68,7 @@ window.SHORT = {
         out += pop(g(plateG(120) + umeG(), { s: 0.9 }), t, c1 + 0.2, 880, 1140);
         const ring = win(t, c2, 99, 0.3) * (0.5 + 0.5 * Math.sin(t * 6));
         out += pop(g(thought(260, 150, g(umeG(), { x: -50, s: 0.5, o: 0.25 }) + g(bigQ(84), { x: 40, y: 2 }) + (ring > 0 ? `<ellipse rx="138" ry="83" fill="none" stroke="${C.redUi}" stroke-width="6" opacity="${f1(ring)}"/>` : ''), -1), { s: 1.3 }), t, c1 + 0.6, PX + 190, 690);
-        out += head('たべた ことが ない ひとは…', t, c1 + 0.2, cueF(1, 0.55), C.blueUi, 46);
+        out += head('たべた ことが ない ひとは…', t, c1 + 0.2, cueF(1, 0.55), C.blueUi, 52);
         out += head('つばは でない', t, cueF(1, 0.55) + 0.1, c2 - 0.1, C.redUi, 52);
         out += head('すっぱい おもいでが ないから', t, c2 + 0.1, 1e9, C.redUi, 46);
       }
