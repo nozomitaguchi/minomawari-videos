@@ -128,3 +128,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | clock-hands | 時計の針が同じ速さで進むわけ | 作成中 | Claude | 2026-12-28 20:00 | |
 | bread-holes | パンの中に穴がたくさんあるわけ | 作成中 | Claude | 2026-12-28 20:05 | |
 | train-motor-sound | 電車が走り出すときのウィーンの音 | 作成中 | Claude | 2026-12-28 20:09 | |
+| mikan-segments | みかんの中が袋に分かれているわけ | 作成中 | Claude | 2026-12-28 20:13 | |
