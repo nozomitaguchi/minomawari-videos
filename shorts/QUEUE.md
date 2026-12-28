@@ -131,7 +131,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | mikan-segments | みかんの中が袋に分かれているわけ | 作成中 | Claude | 2026-12-28 20:13 | |
 | pigeon-head-bob | ハトが首をふって歩くわけ | 作成中 | Claude | 2026-12-28 20:19 | |
 | bubble-colors | シャボン玉のにじ色 | アップ済み | Claude | 2026-12-28 20:19 | qHat4tEMbLo |
-| wire-whistle | 電線が風でヒューと鳴るわけ | 作成中 | Claude | 2026-12-28 20:19 | |
+| wire-whistle | 電線が風でヒューと鳴るわけ | アップ済み | Claude | 2026-12-28 20:19 | 9dEgfnfSo_A |
 | dessert-stomach | デザートは べつばら | 作成中 | Claude | 2026-12-28 20:19 |  |
 | wet-clothes-dark | ぬれた服が こくなるわけ | 作成中 | Claude | 2026-12-28 20:19 | |
 | fart | おならは どうして くさい？ | アップ済み | Claude | 2026-12-28 20:19 | HYtIR6z48n0 |
@@ -149,7 +149,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | yellow-pee | おしっこが きいろい わけ | 作成中 | Claude | 2026-12-28 20:22 |  |
 | dream | 夢を見るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
 | booger | 鼻くそは何でできている | アップ済み | Claude | 2026-12-28 20:22 | W7dSKpHKvm8 |
-| tongue-map | 舌の味の地図はほんとう？ | 作成中 | Claude | 2026-12-28 20:23 | |
+| tongue-map | 舌の味の地図はほんとう？ | アップ済み | Claude | 2026-12-28 20:23 | BShXgcYptZ8 |
 | sleepy-night | 夜になるとねむくなるわけ | 作成中 | Claude | 2026-12-28 20:23 | |
 | sour-saliva | すっぱいものでつばが出るわけ | 作成中 | Claude | 2026-12-28 20:23 | |
 | breath-hold | 息を止めると苦しくなるわけ | 作成中 | Claude | 2026-12-28 20:23 | |
