@@ -132,7 +132,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | pigeon-head-bob | ハトが首をふって歩くわけ | 作成中 | Claude | 2026-12-28 20:19 | |
 | bubble-colors | シャボン玉のにじ色 | アップ済み | Claude | 2026-12-28 20:19 | qHat4tEMbLo |
 | wire-whistle | 電線が風でヒューと鳴るわけ | アップ済み | Claude | 2026-12-28 20:19 | 9dEgfnfSo_A |
-| dessert-stomach | デザートは べつばら | 作成中 | Claude | 2026-12-28 20:19 |  |
+| dessert-stomach | デザートは べつばら | アップ済み | Claude | 2026-12-28 20:19 | YBH7sGQEMTM |
 | wet-clothes-dark | ぬれた服が こくなるわけ | アップ済み | Claude | 2026-12-28 20:19 | N-mfuA7CPKE |
 | fart | おならは どうして くさい？ | アップ済み | Claude | 2026-12-28 20:19 | HYtIR6z48n0 |
 | seashell-sound | 貝の「海の音」の正体 | アップ済み | Claude | 2026-12-28 20:19 | Kofk3wAa1S4 |
@@ -146,7 +146,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | chameleon-color | カメレオンの色が変わるわけ | アップ済み | Claude | 2026-12-28 20:22 | 5WSTv_c_vYo |
 | baby-bones | 赤ちゃんの骨は大人より多い | アップ済み | Claude | 2026-12-28 20:22 | Xwdr0xv2778 |
 | voice-source | 声はどこで生まれる | アップ済み | Claude | 2026-12-28 20:22 | YwSkSV8dxAg |
-| yellow-pee | おしっこが きいろい わけ | 作成中 | Claude | 2026-12-28 20:22 |  |
+| yellow-pee | おしっこが きいろい わけ | 保留（検品が Gemini 429 で2回止まった。中身の指摘はなし） | Claude | 2026-12-28 20:22 |  |
 | dream | 夢を見るわけ | アップ済み | Claude | 2026-12-28 20:22 | E8xiN7jQMWA |
 | booger | 鼻くそは何でできている | アップ済み | Claude | 2026-12-28 20:22 | W7dSKpHKvm8 |
 | tongue-map | 舌の味の地図はほんとう？ | アップ済み | Claude | 2026-12-28 20:23 | BShXgcYptZ8 |
@@ -156,7 +156,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | nose-hair | はなげは なんの ため？ | アップ済み | Claude | 2026-12-28 20:24 | DrjGiuuLDo4 |
 | nasal-cycle | 鼻づまりがかたほうだけのわけ | 作成中 | Claude | 2026-12-28 20:24 | |
 | elephant-trunk | ゾウの鼻が長いわけ | アップ済み | Claude | 2026-12-28 20:24 | FPx9fk6_WZc |
-| natto-sticky | なっとうの ねばねば | 作成中 | Claude | 2026-12-28 20:24 |  |
+| natto-sticky | なっとうの ねばねば | 保留（1回目は概要欄の push 前に流れて失敗、2回目は検品が Gemini 429。中身の指摘はなし） | Claude | 2026-12-28 20:24 |  |
 | sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | left-handed | 右ききが多いわけ | アップ済み | Claude | 2026-12-28 20:24 | tsqfe87ACm4 |
 | banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 保留（1回目の指摘「45秒に余分な声『これを』」は行を差しかえて直した。2回目は Gemini の 429 で検品できず） | Claude | 2026-12-28 20:25 | |
@@ -167,7 +167,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | four-leaf-clover | 四つ葉のクローバーがめずらしいわけ | 作成中 | Claude | 2026-12-28 20:26 | |
 | bus-pshh | バスのプシューの音 | 作成中 | Claude | 2026-12-28 20:26 | |
 | corn-silk | とうもろこしのひげ | 作成中 | Claude | 2026-12-28 20:26 | |
-| mixer-drum | ミキサーしゃの ドラム | 作成中 | Claude | 2026-12-28 20:27 |  |
+| mixer-drum | ミキサーしゃの ドラム | アップ済み | Claude | 2026-12-28 20:27 | juyxmQTlSF4 |
 | sunflower | ひまわりはずっとお日さまを向く？ | アップ済み | Claude | 2026-12-28 20:27 | GN4wxSpfEC0 |
 | firework-colors | 花火の色 | 作成中 | Claude | 2026-12-28 20:27 | |
 | piano-action | ピアノの音が出るしくみ | 作成中 | Claude | 2026-12-28 20:27 | |
@@ -195,3 +195,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | crow-faces | カラスは人の顔をおぼえている？ | 作成中 | Claude | 2026-12-28 20:44 | |
 | bear-hibernation | クマの冬ごもり | 作成中 | Claude | 2026-12-28 20:44 | |
 | dog-colors | 犬に見えている色 | 作成中 | Claude | 2026-12-28 20:44 | |
+| stomach-float | おなかが ぷかぷか うく？ | 作成中 | Claude | 2026-12-28 20:45 | |
