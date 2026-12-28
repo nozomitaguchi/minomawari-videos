@@ -171,7 +171,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | sunflower | ひまわりはずっとお日さまを向く？ | アップ済み | Claude | 2026-12-28 20:27 | GN4wxSpfEC0 |
 | firework-colors | 花火の色 | 作成中 | Claude | 2026-12-28 20:27 | |
 | piano-action | ピアノの音が出るしくみ | 作成中 | Claude | 2026-12-28 20:27 | |
-| tadpole-tail | おたまじゃくしのしっぽはどこへ | 作成中 | Claude | 2026-12-28 20:27 | |
+| tadpole-tail | おたまじゃくしのしっぽはどこへ | アップ済み | Claude | 2026-12-28 20:27 | Esq4bZKOKCc |
 | butter-cream | バターは なにから できる？ | 作成中 | Claude | 2026-12-28 20:28 |  |
 | knit-loops | セーターがのびるわけ | アップ済み | Claude | 2026-12-28 20:28 | dwVfZ5puQjE |
 | tissue-pop | ティッシュがつぎつぎ出てくるわけ | 作成中 | Claude | 2026-12-28 20:28 | |
