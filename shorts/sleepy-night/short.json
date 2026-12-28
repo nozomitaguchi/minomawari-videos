@@ -1,0 +1,11 @@
+{
+ "src": "sleepy-night",
+ "title": ["よるに なると", "どうして <em>ねむく</em> なる？"],
+ "scenes": [
+  {"id": "hook",     "lead": 0.4, "rows": [["N", 0, 0], ["N", 2, 0.3]], "tail": 0.6},
+  {"id": "pineal",   "lead": 0.3, "rows": [["N", 8, 0], ["N", 9, 0.3], ["N", 12, 0.3], ["N", 13, 0.3]], "tail": 0.8},
+  {"id": "daynight", "lead": 0.3, "rows": [["N", 14, 0], ["N", 15, 0.3]], "tail": 0.8},
+  {"id": "light",    "lead": 0.3, "rows": [["N", 16, 0]], "tail": 1.1}
+ ],
+ "outro": {"dur": 3.2}
+}
