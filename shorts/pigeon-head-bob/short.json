@@ -1,0 +1,11 @@
+{
+ "src": "pigeon-head-bob",
+ "title": ["ハトは あるく とき", "どうして <em>くび</em>を ふる？"],
+ "scenes": [
+  {"id": "hook",     "lead": 0.4, "rows": [["N", 0, 0], ["N", 2, 0.3]], "tail": 0.6},
+  {"id": "illusion", "lead": 0.3, "rows": [["N", 8, 0], ["N", 9, 0.3], ["N", 10, 0.3]], "tail": 0.8},
+  {"id": "hold",     "lead": 0.3, "rows": [["N", 11, 0], ["N", 12, 0.3]], "tail": 0.8},
+  {"id": "still",    "lead": 0.3, "rows": [["N", 18, 0], ["N", 19, 0.3]], "tail": 1.1}
+ ],
+ "outro": {"dur": 3.2}
+}
