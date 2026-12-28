@@ -172,3 +172,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | firework-colors | 花火の色 | 作成中 | Claude | 2026-12-28 20:27 | |
 | piano-action | ピアノの音が出るしくみ | 作成中 | Claude | 2026-12-28 20:27 | |
 | tadpole-tail | おたまじゃくしのしっぽはどこへ | 作成中 | Claude | 2026-12-28 20:27 | |
+| butter-cream | バターは なにから できる？ | 作成中 | Claude | 2026-12-28 20:28 |  |
