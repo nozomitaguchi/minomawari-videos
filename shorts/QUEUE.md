@@ -165,7 +165,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | side-stitch | 走ると横っ腹が痛くなるわけ | アップ済み | Claude | 2026-12-28 20:24 | 9nhObUq4A7Y |
 | fire-truck-red | しょうぼうしゃは なぜ あかい？ | アップ済み | Claude | 2026-12-28 20:25 | ByukHYrDp4U |
 | four-leaf-clover | 四つ葉のクローバーがめずらしいわけ | 保留（検品できず2回：Gemini 429。中身の指摘はなし） | Claude | 2026-12-28 20:26 | |
-| bus-pshh | バスのプシューの音 | 作成中 | Claude | 2026-12-28 20:26 | |
+| bus-pshh | バスのプシューの音 | 保留（Gemini 上限 429 で2回とも検品できず。中身の指摘はなし。上限が戻ってから1回流せばよい） | Claude | 2026-12-28 20:26 | |
 | corn-silk | とうもろこしのひげ | 保留（検品が2回とも Gemini の 429 で止まった。中身の指摘はなし） | Claude | 2026-12-28 20:26 | |
 | mixer-drum | ミキサーしゃの ドラム | アップ済み | Claude | 2026-12-28 20:27 | juyxmQTlSF4 |
 | sunflower | ひまわりはずっとお日さまを向く？ | アップ済み | Claude | 2026-12-28 20:27 | GN4wxSpfEC0 |
