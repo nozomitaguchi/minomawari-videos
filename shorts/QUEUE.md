@@ -180,3 +180,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | pineapple-gelatin | パイナップルでゼリーがかたまらない | 作成中 | Claude | 2026-12-28 20:37 | |
 | swing-pumping | ブランコをこぐしくみ | 作成中 | Claude | 2026-12-28 20:37 | |
 | balloon-car | 車が走りだすと風船はどっちへ | 作成中 | Claude | 2026-12-28 20:39 | |
+| popcorn-pop | ポップコーンは なぜ はじける？ | 作成中 | Claude | 2026-12-28 20:40 | |
