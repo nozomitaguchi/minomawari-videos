@@ -160,3 +160,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | left-handed | 右ききが多いわけ | 作成中 | Claude | 2026-12-28 20:24 | |
 | banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
+| iron-bar-smell | てつぼうのあとの手のにおい | 作成中 | Claude | 2026-12-28 20:25 | |
