@@ -129,3 +129,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | bread-holes | パンの中に穴がたくさんあるわけ | 作成中 | Claude | 2026-12-28 20:05 | |
 | train-motor-sound | 電車が走り出すときのウィーンの音 | 作成中 | Claude | 2026-12-28 20:09 | |
 | mikan-segments | みかんの中が袋に分かれているわけ | 作成中 | Claude | 2026-12-28 20:13 | |
+| pigeon-head-bob | ハトが首をふって歩くわけ | 作成中 | Claude | 2026-12-28 20:19 | |
