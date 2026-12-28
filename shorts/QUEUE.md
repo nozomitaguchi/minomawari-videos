@@ -142,7 +142,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | knuckle-crack | 指をならすとポキッと鳴るわけ | アップ済み | Claude | 2026-12-28 20:34 | o5-USiemfeM |
 | chapped-lips | くちびるが乾きやすいわけ | アップ済み | Claude | 2026-12-28 20:21 | Mq1NHhqV2oE |
 | dizzy-spin | 回ると目が回るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
-| leg-cramp | 足がつるのは どうして？ | 作成中 | Claude | 2026-12-28 20:22 |  |
+| leg-cramp | 足がつるのは どうして？ | アップ済み | Claude | 2026-12-28 20:22 | D4P336HL-pw |
 | chameleon-color | カメレオンの色が変わるわけ | アップ済み | Claude | 2026-12-28 20:22 | 5WSTv_c_vYo |
 | baby-bones | 赤ちゃんの骨は大人より多い | アップ済み | Claude | 2026-12-28 20:22 | Xwdr0xv2778 |
 | voice-source | 声はどこで生まれる | アップ済み | Claude | 2026-12-28 20:22 | YwSkSV8dxAg |
@@ -153,7 +153,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | sleepy-night | 夜になるとねむくなるわけ | アップ済み | Claude | 2026-12-28 20:23 | 2RSgtGsamGE |
 | sour-saliva | すっぱいものでつばが出るわけ | 作成中 | Claude | 2026-12-28 20:23 | |
 | breath-hold | 息を止めると苦しくなるわけ | アップ済み | Claude | 2026-12-28 20:23 | By8MnqiK-k4 |
-| nose-hair | はなげは なんの ため？ | 作成中 | Claude | 2026-12-28 20:24 |  |
+| nose-hair | はなげは なんの ため？ | アップ済み | Claude | 2026-12-28 20:24 | DrjGiuuLDo4 |
 | nasal-cycle | 鼻づまりがかたほうだけのわけ | 作成中 | Claude | 2026-12-28 20:24 | |
 | elephant-trunk | ゾウの鼻が長いわけ | アップ済み | Claude | 2026-12-28 20:24 | FPx9fk6_WZc |
 | natto-sticky | なっとうの ねばねば | 作成中 | Claude | 2026-12-28 20:24 |  |
@@ -163,7 +163,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | iron-bar-smell | てつぼうのあとの手のにおい | アップ済み | Claude | 2026-12-28 20:25 | F2Jr8VmJ_a8 |
 | sakura-bloom | 桜がいっせいにさくわけ | アップ済み | Claude | 2026-12-28 20:25 | Y2hvQQDz6GA |
 | side-stitch | 走ると横っ腹が痛くなるわけ | アップ済み | Claude | 2026-12-28 20:24 | 9nhObUq4A7Y |
-| fire-truck-red | しょうぼうしゃは なぜ あかい？ | 作成中 | Claude | 2026-12-28 20:25 |  |
+| fire-truck-red | しょうぼうしゃは なぜ あかい？ | アップ済み | Claude | 2026-12-28 20:25 | ByukHYrDp4U |
 | four-leaf-clover | 四つ葉のクローバーがめずらしいわけ | 作成中 | Claude | 2026-12-28 20:26 | |
 | bus-pshh | バスのプシューの音 | 作成中 | Claude | 2026-12-28 20:26 | |
 | corn-silk | とうもろこしのひげ | 作成中 | Claude | 2026-12-28 20:26 | |
@@ -188,3 +188,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | bottle-pitch | びんを吹くと鳴る音 | 作成中 | Claude | 2026-12-28 20:41 | |
 | nose-pinch-taste | 鼻をつまむと味がわからないわけ | 作成中 | Claude | 2026-12-28 20:42 | |
 | ladybug-wings | てんとうむしの はね | 作成中 | Claude | 2026-12-28 20:40 | |
+| cold-glass-drops | つめたい コップの みずてき | 作成中 | Claude | 2026-12-28 20:43 | |
