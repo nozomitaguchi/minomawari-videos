@@ -58,27 +58,27 @@ window.SHORT = {
     },
     // 3. すわって こぐときは、上の体。はしで 後ろへ たおして 足を のばす、反対の はしで 前へ 起こして 足を まげる
     seated(t) {
-      const c0 = cue(0), c1 = cue(1), c2 = cue(2), d1 = cueE(1) - c1, d2 = cueE(2) - c2, ts = cueE(2) + 0.4, AE = 28;
+      const c0 = cue(0), c1 = cue(1), c2 = cue(2), d1 = cueE(1) - c1, d2 = cueE(2) - c2, ts = cueE(2) + 0.4, AE = 12;
       let out = parkV() + frameG(VX, VT, VG, 230);
       let a, lean, leg, A = 22;
       const p0 = pump(WS * t);
       if (t < c1 - 0.4) { a = A * p0.u; lean = p0.lean; leg = p0.leg; }
       else if (t < ts) {
-        const k1 = eio(prog(t, c1 - 0.4, 0.8)), kb = eio(prog(t, c1 + 0.3 * d1, 0.7)), kl = eio(prog(t, c1 + 0.62 * d1, 0.6));
-        const mv = eio(prog(t, c2 - 0.3, 1.1)), kf = eio(prog(t, c2 + 0.3 * d2, 0.7)), kg = eio(prog(t, c2 + 0.65 * d2, 0.6));
+        const k1 = eio(prog(t, c1 - 0.4, 0.8)), kb = eio(prog(t, c1 + 0.15 * d1, 0.7)), kl = eio(prog(t, c1 + 0.45 * d1, 0.6));
+        const mv = eio(prog(t, c2 - 0.3, 1.1)), kf = eio(prog(t, c2 + 0.15 * d2, 0.7)), kg = eio(prog(t, c2 + 0.4 * d2, 0.6));
         a = lerp(lerp(A * p0.u, -AE, k1), AE, mv);
-        lean = lerp(lerp(lerp(p0.lean, 0, k1), 36, kb), -16, kf); leg = lerp(lerp(lerp(p0.leg, 0.4, k1), 1, kl), 0, kg);
+        lean = lerp(lerp(lerp(p0.lean, 0, k1), 48, kb), -26, kf); leg = lerp(lerp(lerp(p0.leg, 0.4, k1), 1, kl), 0, kg);
       } else {
         const tau = t - ts, p = pump(Math.PI / 2 + WS * tau), kk = prog(t, ts, 0.5);
-        A = AE; a = A * p.u; lean = lerp(-16, p.lean, kk); leg = lerp(0, p.leg, kk);
+        A = AE; a = A * p.u; lean = lerp(-26, p.lean, kk); leg = lerp(0, p.leg, kk);
       }
       out += arcPath(VX, VT, VL + 60, -Math.max(A, AE), Math.max(A, AE), '#fff', 8) + swingG(VX, VT, VL, a, sitRider(lean, leg));
       const [ux, uy] = swPt(VX, VT, VL, a, 120, -Math.sin(lean * RAD) * 80), rO = win(t, c0 + 0.45 * (cueE(0) - c0), c1 - 0.3, 0.3);
       if (rO > 0) out += g(`<circle cx="${F1(ux)}" cy="${F1(uy)}" r="135" fill="none" stroke="${C.red}" stroke-width="9" stroke-dasharray="20 14"/>`, { o: rO });
-      out += lab('うしろへ たおす', SW.add, 230, 590, win(t, c1 + 0.3 * d1, c2 - 0.3, 0.3)) + lab('あしを のばす', SW.mul, 230, 680, win(t, c1 + 0.62 * d1, c2 - 0.3, 0.3));
-      out += lab('まえへ おこす', SW.add, 850, 590, win(t, c2 + 0.3 * d2, 1e9, 0.3)) + lab('あしを まげる', SW.mul, 850, 680, win(t, c2 + 0.65 * d2, 1e9, 0.3));
-      if (t > c1 + 0.3 * d1 && t < c2 - 0.3) { const [hx, hy] = swPt(VX, VT, VL, -AE, 250); out += g(`<g transform="translate(${F1(hx - 60)} ${F1(hy - 70)}) rotate(205)">${arrowR(90, SW.add, 14)}</g>`, { o: win(t, c1 + 0.3 * d1, c1 + 0.3 * d1 + 1.6, 0.25) }); }
-      if (t > c2 + 0.3 * d2 && t < ts) { const [hx, hy] = swPt(VX, VT, VL, AE, 250); out += g(`<g transform="translate(${F1(hx - 10)} ${F1(hy - 90)}) rotate(-20)">${arrowR(90, SW.add, 14)}</g>`, { o: win(t, c2 + 0.3 * d2, c2 + 0.3 * d2 + 1.6, 0.25) }); }
+      out += lab('うしろへ たおす', SW.add, 230, 590, win(t, c1 + 0.15 * d1, c2 - 0.3, 0.3)) + lab('あしを のばす', SW.mul, 230, 680, win(t, c1 + 0.45 * d1, c2 - 0.3, 0.3));
+      out += lab('まえへ おこす', SW.add, 850, 590, win(t, c2 + 0.15 * d2, 1e9, 0.3)) + lab('あしを まげる', SW.mul, 850, 680, win(t, c2 + 0.4 * d2, 1e9, 0.3));
+      if (t > c1 + 0.15 * d1 && t < c2 - 0.3) { const [hx, hy] = swPt(VX, VT, VL, -AE, 250); out += g(`<g transform="translate(${F1(hx - 60)} ${F1(hy - 70)}) rotate(205)">${arrowR(90, SW.add, 14)}</g>`, { o: win(t, c1 + 0.15 * d1, c1 + 0.15 * d1 + 1.6, 0.25) }); }
+      if (t > c2 + 0.15 * d2 && t < ts) { const [hx, hy] = swPt(VX, VT, VL, AE, 250); out += g(`<g transform="translate(${F1(hx - 10)} ${F1(hy - 90)}) rotate(-20)">${arrowR(90, SW.add, 14)}</g>`, { o: win(t, c2 + 0.15 * d2, c2 + 0.15 * d2 + 1.6, 0.25) }); }
       out += head('あしよりも うえの からだ', t, c0 + 0.3, c1 - 0.1, C.red, 46);
       out += head('ゆれの はしで うしろへ', t, c1 + 0.2, c2 - 0.1, SW.add, 46);
       out += head('はんたいの はしで まえへ', t, c2 + 0.2, 1e9, SW.add, 46);
