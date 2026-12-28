@@ -154,7 +154,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | sour-saliva | すっぱいものでつばが出るわけ | 保留（2回止まった。1回目は検品の読みちがい「たべた→たたた」で字を大きくした、2回目は Gemini 429。中身の指摘はなし） | Claude | 2026-12-28 20:23 | |
 | breath-hold | 息を止めると苦しくなるわけ | アップ済み | Claude | 2026-12-28 20:23 | By8MnqiK-k4 |
 | nose-hair | はなげは なんの ため？ | アップ済み | Claude | 2026-12-28 20:24 | DrjGiuuLDo4 |
-| nasal-cycle | 鼻づまりがかたほうだけのわけ | 作成中 | Claude | 2026-12-28 20:24 | |
+| nasal-cycle | 鼻づまりがかたほうだけのわけ | 保留（検品できず2回：描画のネットワークエラーと Gemini 503。中身の指摘はなし） | Claude | 2026-12-28 20:24 | |
 | elephant-trunk | ゾウの鼻が長いわけ | アップ済み | Claude | 2026-12-28 20:24 | FPx9fk6_WZc |
 | natto-sticky | なっとうの ねばねば | 保留（1回目は概要欄の push 前に流れて失敗、2回目は検品が Gemini 429。中身の指摘はなし） | Claude | 2026-12-28 20:24 |  |
 | sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
@@ -164,7 +164,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | sakura-bloom | 桜がいっせいにさくわけ | アップ済み | Claude | 2026-12-28 20:25 | Y2hvQQDz6GA |
 | side-stitch | 走ると横っ腹が痛くなるわけ | アップ済み | Claude | 2026-12-28 20:24 | 9nhObUq4A7Y |
 | fire-truck-red | しょうぼうしゃは なぜ あかい？ | アップ済み | Claude | 2026-12-28 20:25 | ByukHYrDp4U |
-| four-leaf-clover | 四つ葉のクローバーがめずらしいわけ | 作成中 | Claude | 2026-12-28 20:26 | |
+| four-leaf-clover | 四つ葉のクローバーがめずらしいわけ | 保留（検品できず2回：Gemini 429。中身の指摘はなし） | Claude | 2026-12-28 20:26 | |
 | bus-pshh | バスのプシューの音 | 作成中 | Claude | 2026-12-28 20:26 | |
 | corn-silk | とうもろこしのひげ | 作成中 | Claude | 2026-12-28 20:26 | |
 | mixer-drum | ミキサーしゃの ドラム | アップ済み | Claude | 2026-12-28 20:27 | juyxmQTlSF4 |
