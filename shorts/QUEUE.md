@@ -139,3 +139,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | tooth-decay | むし歯はどうしてできる | 作成中 | Claude | 2026-12-28 20:19 | |
 | cat-eyes-glow | ネコの目が光るわけ | 作成中 | Claude | 2026-12-28 20:20 | |
 | bath-echo | おふろで声がひびくわけ | 作成中 | Claude | 2026-12-28 20:19 | |
+| knuckle-crack | 指をならすとポキッと鳴るわけ | 作成中 | Claude | 2026-12-28 20:21 | |
