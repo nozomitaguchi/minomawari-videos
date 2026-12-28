@@ -125,7 +125,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | poop-color | うんちが茶色いわけ | アップ済み | Claude | 2026-12-20 19:57 | kHjAO0ye1VI（目で照合して上げた） |
 | cold-mucus-color | かぜの鼻水が黄色くなるわけ | アップ済み | Claude | 2026-12-21 12:35 | GFaNILrnWPI（目で照合して上げた） |
 | shingou | 青信号はなぜ「青」？ | アップ済み | Claude | 2026-12-20 20:00 | 9bFm5m5r2b8（目で照合して上げた） |
-| clock-hands | 時計の針が同じ速さで進むわけ | 作成中 | Claude | 2026-12-28 20:00 | |
+| clock-hands | 時計の針が同じ速さで進むわけ | 保留（検品が2回とも Gemini の 503・429 で止まった。中身の指摘はなし） | Claude | 2026-12-28 20:00 | |
 | bread-holes | パンの中に穴がたくさんあるわけ | 作成中 | Claude | 2026-12-28 20:05 | |
 | train-motor-sound | 電車が走り出すときのウィーンの音 | アップ済み | Claude | 2026-12-28 20:09 | raQHF4JUK3A |
 | mikan-segments | みかんの中が袋に分かれているわけ | アップ済み | Claude | 2026-12-28 20:13 | 2LeU_4OAHKk |
@@ -140,7 +140,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | cat-eyes-glow | ネコの目が光るわけ | アップ済み | Claude | 2026-12-28 20:20 | yrxhMqeOuZU |
 | bath-echo | おふろで声がひびくわけ | アップ済み | Claude | 2026-12-28 20:19 | C9psJ3PSe7w |
 | knuckle-crack | 指をならすとポキッと鳴るわけ | アップ済み | Claude | 2026-12-28 20:34 | o5-USiemfeM |
-| chapped-lips | くちびるが乾きやすいわけ | 作成中 | Claude | 2026-12-28 20:21 | |
+| chapped-lips | くちびるが乾きやすいわけ | アップ済み | Claude | 2026-12-28 20:21 | Mq1NHhqV2oE |
 | dizzy-spin | 回ると目が回るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
 | leg-cramp | 足がつるのは どうして？ | 作成中 | Claude | 2026-12-28 20:22 |  |
 | chameleon-color | カメレオンの色が変わるわけ | アップ済み | Claude | 2026-12-28 20:22 | 5WSTv_c_vYo |
@@ -150,7 +150,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | dream | 夢を見るわけ | アップ済み | Claude | 2026-12-28 20:22 | E8xiN7jQMWA |
 | booger | 鼻くそは何でできている | アップ済み | Claude | 2026-12-28 20:22 | W7dSKpHKvm8 |
 | tongue-map | 舌の味の地図はほんとう？ | アップ済み | Claude | 2026-12-28 20:23 | BShXgcYptZ8 |
-| sleepy-night | 夜になるとねむくなるわけ | 作成中 | Claude | 2026-12-28 20:23 | |
+| sleepy-night | 夜になるとねむくなるわけ | アップ済み | Claude | 2026-12-28 20:23 | 2RSgtGsamGE |
 | sour-saliva | すっぱいものでつばが出るわけ | 作成中 | Claude | 2026-12-28 20:23 | |
 | breath-hold | 息を止めると苦しくなるわけ | アップ済み | Claude | 2026-12-28 20:23 | By8MnqiK-k4 |
 | nose-hair | はなげは なんの ため？ | 作成中 | Claude | 2026-12-28 20:24 |  |
@@ -186,3 +186,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | twin-fingerprints | 双子の指紋は同じ？ | 作成中 | Claude | 2026-12-28 20:41 | |
 | skating-spin | スケートのスピンが速くなるわけ | 作成中 | Claude | 2026-12-28 20:41 | |
 | bottle-pitch | びんを吹くと鳴る音 | 作成中 | Claude | 2026-12-28 20:41 | |
+| nose-pinch-taste | 鼻をつまむと味がわからないわけ | 作成中 | Claude | 2026-12-28 20:42 | |
