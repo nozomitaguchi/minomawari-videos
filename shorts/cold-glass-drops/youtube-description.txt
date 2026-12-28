@@ -1,0 +1,25 @@
+【タイトル案】
+冷たいコップのまわりに、どうして水がつくの？ #shorts
+
+【概要欄】
+冷たいジュースを入れたコップ。しばらく置いておくと、外がわが水のつぶでびっしょりになります。コップに、あなはあいていません。この水は、どこから来たのでしょう。
+じつは、空気の中には、目に見えない水がまじっています。これを「水蒸気」といいます。コップの外の水は、この水蒸気が、水にもどったものです。
+空気がふくめる水蒸気の量には、かぎりがあります。あたたかい空気ほど、たくさんふくめます。
+冷たいコップのすぐそばの空気は、コップに冷やされます。冷えると、ふくめる水蒸気の量がへってしまいます。ふくみきれなくなった分が、コップの表面で水のつぶになるのです。これを「結露」といいます。
+
+▶ 本編（空気がふくめる量の数字、露点、めがねがくもるわけも）
+https://www.youtube.com/watch?v=TmlW50iDqps
+
+▼ みのまわり図鑑「冷たいジュースのコップのまわりに、どうして水がつくのか」
+https://nozomitaguchi.github.io/everyday-trivia/t/steam-cold-glass/
+
+▼ 出典
+・USGS（アメリカ地質調査所）「Condensation and the Water Cycle」
+  https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle
+・OpenStax『College Physics』「Humidity, Evaporation, and Boiling」（セントラルフロリダ大学版）
+  https://pressbooks.online.ucf.edu/phy2053bc/chapter/humidity-evaporation-and-boiling/
+（くわしくは本編の概要欄と、サイトの記事にあります）
+
+※ 水蒸気のつぶや空気の箱の絵は、しくみをわかりやすくしたイメージです（水蒸気は、ほんとうは目に見えません）。
+
+#みのまわり図鑑 #結露 #なぜなに #親子で見る
