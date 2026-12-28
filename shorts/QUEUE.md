@@ -126,7 +126,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | cold-mucus-color | かぜの鼻水が黄色くなるわけ | アップ済み | Claude | 2026-12-21 12:35 | GFaNILrnWPI（目で照合して上げた） |
 | shingou | 青信号はなぜ「青」？ | アップ済み | Claude | 2026-12-20 20:00 | 9bFm5m5r2b8（目で照合して上げた） |
 | clock-hands | 時計の針が同じ速さで進むわけ | 保留（検品が2回とも Gemini の 503・429 で止まった。中身の指摘はなし） | Claude | 2026-12-28 20:00 | |
-| bread-holes | パンの中に穴がたくさんあるわけ | 作成中 | Claude | 2026-12-28 20:05 | |
+| bread-holes | パンの中に穴がたくさんあるわけ | 保留（検品が Gemini の 503・429 で2回できず。中身の指摘はなし） | Claude | 2026-12-28 20:05 | |
 | train-motor-sound | 電車が走り出すときのウィーンの音 | アップ済み | Claude | 2026-12-28 20:09 | raQHF4JUK3A |
 | mikan-segments | みかんの中が袋に分かれているわけ | アップ済み | Claude | 2026-12-28 20:13 | 2LeU_4OAHKk |
 | pigeon-head-bob | ハトが首をふって歩くわけ | 作成中 | Claude | 2026-12-28 20:19 | |
@@ -159,7 +159,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | natto-sticky | なっとうの ねばねば | 作成中 | Claude | 2026-12-28 20:24 |  |
 | sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | left-handed | 右ききが多いわけ | アップ済み | Claude | 2026-12-28 20:24 | tsqfe87ACm4 |
-| banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
+| banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 保留（1回目の指摘「45秒に余分な声『これを』」は行を差しかえて直した。2回目は Gemini の 429 で検品できず） | Claude | 2026-12-28 20:25 | |
 | iron-bar-smell | てつぼうのあとの手のにおい | アップ済み | Claude | 2026-12-28 20:25 | F2Jr8VmJ_a8 |
 | sakura-bloom | 桜がいっせいにさくわけ | アップ済み | Claude | 2026-12-28 20:25 | Y2hvQQDz6GA |
 | side-stitch | 走ると横っ腹が痛くなるわけ | アップ済み | Claude | 2026-12-28 20:24 | 9nhObUq4A7Y |
