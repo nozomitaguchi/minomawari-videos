@@ -151,7 +151,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | booger | 鼻くそは何でできている | アップ済み | Claude | 2026-12-28 20:22 | W7dSKpHKvm8 |
 | tongue-map | 舌の味の地図はほんとう？ | アップ済み | Claude | 2026-12-28 20:23 | BShXgcYptZ8 |
 | sleepy-night | 夜になるとねむくなるわけ | アップ済み | Claude | 2026-12-28 20:23 | 2RSgtGsamGE |
-| sour-saliva | すっぱいものでつばが出るわけ | 作成中 | Claude | 2026-12-28 20:23 | |
+| sour-saliva | すっぱいものでつばが出るわけ | 保留（2回止まった。1回目は検品の読みちがい「たべた→たたた」で字を大きくした、2回目は Gemini 429。中身の指摘はなし） | Claude | 2026-12-28 20:23 | |
 | breath-hold | 息を止めると苦しくなるわけ | アップ済み | Claude | 2026-12-28 20:23 | By8MnqiK-k4 |
 | nose-hair | はなげは なんの ため？ | アップ済み | Claude | 2026-12-28 20:24 | DrjGiuuLDo4 |
 | nasal-cycle | 鼻づまりがかたほうだけのわけ | 作成中 | Claude | 2026-12-28 20:24 | |
@@ -173,7 +173,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | piano-action | ピアノの音が出るしくみ | 作成中 | Claude | 2026-12-28 20:27 | |
 | tadpole-tail | おたまじゃくしのしっぽはどこへ | 作成中 | Claude | 2026-12-28 20:27 | |
 | butter-cream | バターは なにから できる？ | 作成中 | Claude | 2026-12-28 20:28 |  |
-| knit-loops | セーターがのびるわけ | 作成中 | Claude | 2026-12-28 20:28 | |
+| knit-loops | セーターがのびるわけ | アップ済み | Claude | 2026-12-28 20:28 | dwVfZ5puQjE |
 | tissue-pop | ティッシュがつぎつぎ出てくるわけ | 作成中 | Claude | 2026-12-28 20:28 | |
 | turtle-shell | カメのこうら | 作成中 | Claude | 2026-12-28 20:28 | |
 | kangaroo-pouch | カンガルーの赤ちゃんはどうやってふくろに入る | 作成中 | Claude | 2026-12-28 20:29 | |
@@ -194,3 +194,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | slinky-drop | ばねを落とすと下のはしは | 作成中 | Claude | 2026-12-28 20:44 | |
 | crow-faces | カラスは人の顔をおぼえている？ | 作成中 | Claude | 2026-12-28 20:44 | |
 | bear-hibernation | クマの冬ごもり | 作成中 | Claude | 2026-12-28 20:44 | |
+| dog-colors | 犬に見えている色 | 作成中 | Claude | 2026-12-28 20:44 | |
