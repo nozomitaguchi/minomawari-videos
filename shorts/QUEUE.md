@@ -143,3 +143,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | chapped-lips | くちびるが乾きやすいわけ | 作成中 | Claude | 2026-12-28 20:21 | |
 | dizzy-spin | 回ると目が回るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
 | leg-cramp | 足がつるのは どうして？ | 作成中 | Claude | 2026-12-28 20:22 |  |
+| chameleon-color | カメレオンの色が変わるわけ | 作成中 | Claude | 2026-12-28 20:22 | |
