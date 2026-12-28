@@ -175,3 +175,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | butter-cream | バターは なにから できる？ | 作成中 | Claude | 2026-12-28 20:28 |  |
 | knit-loops | セーターがのびるわけ | 作成中 | Claude | 2026-12-28 20:28 | |
 | tissue-pop | ティッシュがつぎつぎ出てくるわけ | 作成中 | Claude | 2026-12-28 20:28 | |
+| turtle-shell | カメのこうら | 作成中 | Claude | 2026-12-28 20:28 | |
