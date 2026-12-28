@@ -1,0 +1,27 @@
+【タイトル案】
+時計の針は、どうしていつも同じ速さで進むの？ #shorts
+
+【概要欄】
+かべの時計の細い針は、カチッ、カチッと、いつも同じ速さで進みます。どうしてでしょう？
+いまの電池の時計は、水晶という石のふるえを数えています。電気を流すと、水晶はブルブルとふるえます。その数は、ふつう1秒間に3万2768回。
+回路が、ふるえの数を半分、また半分とわっていき、15回わると、ちょうど1秒に1回の合図になります。合図が来るたびに、小さなモーターの中で磁石がくるっと半回転。これが「カチッ」の正体です。
+
+▶ 本編（むかしの振り子時計、分針と時針のしくみも）
+https://www.youtube.com/watch?v=9hg8Wa3PrfE
+
+▼ みのまわり図鑑「とけいの はりは どうして いつも おなじ はやさで すすむの？」
+https://nozomitaguchi.github.io/everyday-trivia/t/clock-hands/
+
+▼ 出典
+・NIST（アメリカ国立標準技術研究所）「Timekeeping and clocks FAQs」（2024年）
+  https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs
+・M. A. Lombardi「The Evolution of Time Measurement, Part 2: Quartz Clocks」IEEE Instrumentation & Measurement Magazine（2011年）
+  https://tf.boulder.nist.gov/general/pdf/2534.pdf
+・名古屋市科学館 展示解説「S319 時計」
+  https://www.ncsm.city.nagoya.jp/exhibit_files/pdf/S319.pdf
+（くわしくは本編の概要欄と、サイトの記事にあります）
+
+※ 水晶・回路・モーターの絵は、しくみがわかるようにかいた、かんたんな絵です。
+※ 時計をはずしたり、電池のふたを開けたりするのは大人にまかせてね。電池は口に入れないでね。
+
+#みのまわり図鑑 #とけい #なぜなに #親子で見る
