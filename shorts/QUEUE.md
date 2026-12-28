@@ -127,10 +127,10 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | shingou | 青信号はなぜ「青」？ | アップ済み | Claude | 2026-12-20 20:00 | 9bFm5m5r2b8（目で照合して上げた） |
 | clock-hands | 時計の針が同じ速さで進むわけ | 作成中 | Claude | 2026-12-28 20:00 | |
 | bread-holes | パンの中に穴がたくさんあるわけ | 作成中 | Claude | 2026-12-28 20:05 | |
-| train-motor-sound | 電車が走り出すときのウィーンの音 | 作成中 | Claude | 2026-12-28 20:09 | |
+| train-motor-sound | 電車が走り出すときのウィーンの音 | アップ済み | Claude | 2026-12-28 20:09 | raQHF4JUK3A |
 | mikan-segments | みかんの中が袋に分かれているわけ | 作成中 | Claude | 2026-12-28 20:13 | |
 | pigeon-head-bob | ハトが首をふって歩くわけ | 作成中 | Claude | 2026-12-28 20:19 | |
-| bubble-colors | シャボン玉のにじ色 | 作成中 | Claude | 2026-12-28 20:19 | |
+| bubble-colors | シャボン玉のにじ色 | アップ済み | Claude | 2026-12-28 20:19 | qHat4tEMbLo |
 | wire-whistle | 電線が風でヒューと鳴るわけ | 作成中 | Claude | 2026-12-28 20:19 | |
 | dessert-stomach | デザートは べつばら | 作成中 | Claude | 2026-12-28 20:19 |  |
 | wet-clothes-dark | ぬれた服が こくなるわけ | 作成中 | Claude | 2026-12-28 20:19 | |
@@ -148,7 +148,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | voice-source | 声はどこで生まれる | アップ済み | Claude | 2026-12-28 20:22 | YwSkSV8dxAg |
 | yellow-pee | おしっこが きいろい わけ | 作成中 | Claude | 2026-12-28 20:22 |  |
 | dream | 夢を見るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
-| booger | 鼻くそは何でできている | 作成中 | Claude | 2026-12-28 20:22 | |
+| booger | 鼻くそは何でできている | アップ済み | Claude | 2026-12-28 20:22 | W7dSKpHKvm8 |
 | tongue-map | 舌の味の地図はほんとう？ | 作成中 | Claude | 2026-12-28 20:23 | |
 | sleepy-night | 夜になるとねむくなるわけ | 作成中 | Claude | 2026-12-28 20:23 | |
 | sour-saliva | すっぱいものでつばが出るわけ | 作成中 | Claude | 2026-12-28 20:23 | |
@@ -162,13 +162,13 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | banana-fridge | バナナを冷蔵庫に入れると黒くなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | iron-bar-smell | てつぼうのあとの手のにおい | アップ済み | Claude | 2026-12-28 20:25 | F2Jr8VmJ_a8 |
 | sakura-bloom | 桜がいっせいにさくわけ | 作成中 | Claude | 2026-12-28 20:25 | |
-| side-stitch | 走ると横っ腹が痛くなるわけ | 作成中 | Claude | 2026-12-28 20:24 | |
+| side-stitch | 走ると横っ腹が痛くなるわけ | アップ済み | Claude | 2026-12-28 20:24 | 9nhObUq4A7Y |
 | fire-truck-red | しょうぼうしゃは なぜ あかい？ | 作成中 | Claude | 2026-12-28 20:25 |  |
 | four-leaf-clover | 四つ葉のクローバーがめずらしいわけ | 作成中 | Claude | 2026-12-28 20:26 | |
 | bus-pshh | バスのプシューの音 | 作成中 | Claude | 2026-12-28 20:26 | |
 | corn-silk | とうもろこしのひげ | 作成中 | Claude | 2026-12-28 20:26 | |
 | mixer-drum | ミキサーしゃの ドラム | 作成中 | Claude | 2026-12-28 20:27 |  |
-| sunflower | ひまわりはずっとお日さまを向く？ | 作成中 | Claude | 2026-12-28 20:27 | |
+| sunflower | ひまわりはずっとお日さまを向く？ | アップ済み | Claude | 2026-12-28 20:27 | GN4wxSpfEC0 |
 | firework-colors | 花火の色 | 作成中 | Claude | 2026-12-28 20:27 | |
 | piano-action | ピアノの音が出るしくみ | 作成中 | Claude | 2026-12-28 20:27 | |
 | tadpole-tail | おたまじゃくしのしっぽはどこへ | 作成中 | Claude | 2026-12-28 20:27 | |
