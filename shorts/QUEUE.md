@@ -139,7 +139,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | tooth-decay | むし歯はどうしてできる | 作成中 | Claude | 2026-12-28 20:19 | |
 | cat-eyes-glow | ネコの目が光るわけ | 作成中 | Claude | 2026-12-28 20:20 | |
 | bath-echo | おふろで声がひびくわけ | アップ済み | Claude | 2026-12-28 20:19 | C9psJ3PSe7w |
-| knuckle-crack | 指をならすとポキッと鳴るわけ | 作成中 | Claude | 2026-12-28 20:21 | |
+| knuckle-crack | 指をならすとポキッと鳴るわけ | アップ済み | Claude | 2026-12-28 20:34 | o5-USiemfeM |
 | chapped-lips | くちびるが乾きやすいわけ | 作成中 | Claude | 2026-12-28 20:21 | |
 | dizzy-spin | 回ると目が回るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
 | leg-cramp | 足がつるのは どうして？ | 作成中 | Claude | 2026-12-28 20:22 |  |
