@@ -136,7 +136,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | wet-clothes-dark | ぬれた服が こくなるわけ | 作成中 | Claude | 2026-12-28 20:19 | |
 | fart | おならは どうして くさい？ | アップ済み | Claude | 2026-12-28 20:19 | HYtIR6z48n0 |
 | seashell-sound | 貝の「海の音」の正体 | アップ済み | Claude | 2026-12-28 20:19 | Kofk3wAa1S4 |
-| tooth-decay | むし歯はどうしてできる | 作成中 | Claude | 2026-12-28 20:19 | |
+| tooth-decay | むし歯はどうしてできる | アップ済み | Claude | 2026-12-28 20:19 | 7RVzqqTNPhA |
 | cat-eyes-glow | ネコの目が光るわけ | 作成中 | Claude | 2026-12-28 20:20 | |
 | bath-echo | おふろで声がひびくわけ | アップ済み | Claude | 2026-12-28 20:19 | C9psJ3PSe7w |
 | knuckle-crack | 指をならすとポキッと鳴るわけ | アップ済み | Claude | 2026-12-28 20:34 | o5-USiemfeM |
@@ -145,7 +145,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | leg-cramp | 足がつるのは どうして？ | 作成中 | Claude | 2026-12-28 20:22 |  |
 | chameleon-color | カメレオンの色が変わるわけ | 作成中 | Claude | 2026-12-28 20:22 | |
 | baby-bones | 赤ちゃんの骨は大人より多い | 作成中 | Claude | 2026-12-28 20:22 | |
-| voice-source | 声はどこで生まれる | 作成中 | Claude | 2026-12-28 20:22 | |
+| voice-source | 声はどこで生まれる | アップ済み | Claude | 2026-12-28 20:22 | YwSkSV8dxAg |
 | yellow-pee | おしっこが きいろい わけ | 作成中 | Claude | 2026-12-28 20:22 |  |
 | dream | 夢を見るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
 | booger | 鼻くそは何でできている | 作成中 | Claude | 2026-12-28 20:22 | |
@@ -155,7 +155,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | breath-hold | 息を止めると苦しくなるわけ | 作成中 | Claude | 2026-12-28 20:23 | |
 | nose-hair | はなげは なんの ため？ | 作成中 | Claude | 2026-12-28 20:24 |  |
 | nasal-cycle | 鼻づまりがかたほうだけのわけ | 作成中 | Claude | 2026-12-28 20:24 | |
-| elephant-trunk | ゾウの鼻が長いわけ | 作成中 | Claude | 2026-12-28 20:24 | |
+| elephant-trunk | ゾウの鼻が長いわけ | アップ済み | Claude | 2026-12-28 20:24 | FPx9fk6_WZc |
 | natto-sticky | なっとうの ねばねば | 作成中 | Claude | 2026-12-28 20:24 |  |
 | sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
 | left-handed | 右ききが多いわけ | 作成中 | Claude | 2026-12-28 20:24 | |
@@ -177,3 +177,5 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | tissue-pop | ティッシュがつぎつぎ出てくるわけ | 作成中 | Claude | 2026-12-28 20:28 | |
 | turtle-shell | カメのこうら | 作成中 | Claude | 2026-12-28 20:28 | |
 | kangaroo-pouch | カンガルーの赤ちゃんはどうやってふくろに入る | 作成中 | Claude | 2026-12-28 20:29 | |
+| pineapple-gelatin | パイナップルでゼリーがかたまらない | 作成中 | Claude | 2026-12-28 20:37 | |
+| swing-pumping | ブランコをこぐしくみ | 作成中 | Claude | 2026-12-28 20:37 | |
