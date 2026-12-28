@@ -184,7 +184,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | tree-branch-height | 木が大きくなると低い枝も高くなる？ | 作成中 | Claude | 2026-12-28 20:40 | |
 | duckling-waves | 子ガモが一列で泳ぐわけ | 作成中 | Claude | 2026-12-28 20:40 | |
 | twin-fingerprints | 双子の指紋は同じ？ | 作成中 | Claude | 2026-12-28 20:41 | |
-| skating-spin | スケートのスピンが速くなるわけ | 作成中 | Claude | 2026-12-28 20:41 | |
+| skating-spin | スケートのスピンが速くなるわけ | アップ済み | Claude | 2026-12-28 20:41 | PBTaom7XsQw |
 | bottle-pitch | びんを吹くと鳴る音 | 作成中 | Claude | 2026-12-28 20:41 | |
 | nose-pinch-taste | 鼻をつまむと味がわからないわけ | 作成中 | Claude | 2026-12-28 20:42 | |
 | ladybug-wings | てんとうむしの はね | 作成中 | Claude | 2026-12-28 20:40 | |
