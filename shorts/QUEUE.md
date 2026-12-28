@@ -158,3 +158,4 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | elephant-trunk | ゾウの鼻が長いわけ | 作成中 | Claude | 2026-12-28 20:24 | |
 | natto-sticky | なっとうの ねばねば | 作成中 | Claude | 2026-12-28 20:24 |  |
 | sugar-dissolve | さとうが水にとけて見えなくなるわけ | 作成中 | Claude | 2026-12-28 20:25 | |
+| left-handed | 右ききが多いわけ | 作成中 | Claude | 2026-12-28 20:24 | |
