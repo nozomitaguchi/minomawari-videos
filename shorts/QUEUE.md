@@ -128,7 +128,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | clock-hands | 時計の針が同じ速さで進むわけ | 作成中 | Claude | 2026-12-28 20:00 | |
 | bread-holes | パンの中に穴がたくさんあるわけ | 作成中 | Claude | 2026-12-28 20:05 | |
 | train-motor-sound | 電車が走り出すときのウィーンの音 | アップ済み | Claude | 2026-12-28 20:09 | raQHF4JUK3A |
-| mikan-segments | みかんの中が袋に分かれているわけ | 作成中 | Claude | 2026-12-28 20:13 | |
+| mikan-segments | みかんの中が袋に分かれているわけ | アップ済み | Claude | 2026-12-28 20:13 | 2LeU_4OAHKk |
 | pigeon-head-bob | ハトが首をふって歩くわけ | 作成中 | Claude | 2026-12-28 20:19 | |
 | bubble-colors | シャボン玉のにじ色 | アップ済み | Claude | 2026-12-28 20:19 | qHat4tEMbLo |
 | wire-whistle | 電線が風でヒューと鳴るわけ | アップ済み | Claude | 2026-12-28 20:19 | 9dEgfnfSo_A |
@@ -144,7 +144,7 @@ push がぶつかったら `git pull --rebase` して、だれかが同じテー
 | dizzy-spin | 回ると目が回るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
 | leg-cramp | 足がつるのは どうして？ | 作成中 | Claude | 2026-12-28 20:22 |  |
 | chameleon-color | カメレオンの色が変わるわけ | アップ済み | Claude | 2026-12-28 20:22 | 5WSTv_c_vYo |
-| baby-bones | 赤ちゃんの骨は大人より多い | 作成中 | Claude | 2026-12-28 20:22 | |
+| baby-bones | 赤ちゃんの骨は大人より多い | アップ済み | Claude | 2026-12-28 20:22 | Xwdr0xv2778 |
 | voice-source | 声はどこで生まれる | アップ済み | Claude | 2026-12-28 20:22 | YwSkSV8dxAg |
 | yellow-pee | おしっこが きいろい わけ | 作成中 | Claude | 2026-12-28 20:22 |  |
 | dream | 夢を見るわけ | 作成中 | Claude | 2026-12-28 20:22 | |
