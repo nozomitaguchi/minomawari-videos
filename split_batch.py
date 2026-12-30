@@ -8,7 +8,7 @@ import numpy as np
 root = pathlib.Path(__file__).parent
 
 def ntexts(slug):
-    return [l['text'] for l in json.load(open(root / slug / 'narration.json'))['lines'] if l['who'] == 'N']
+    return [l.get('say', l['text']) for l in json.load(open(root / slug / 'narration.json'))['lines'] if l['who'] == 'N']  # say＝読みまちがいを防ぐための読み上げ用の文（字幕は text のまま）
 
 def cut(src, texts):
     n = len(texts)
