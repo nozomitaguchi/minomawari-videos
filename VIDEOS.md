@@ -188,7 +188,7 @@
 | butter-cream | 生クリームを振り続けるとどうしてバターになるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/butter-cream.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/butter/#t-butter-cream)） | 公開 |
 | pineapple-gelatin | 生のパイナップルを入れるとゼリーが固まりにくいのはなぜ？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/pineapple-gelatin.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/jelly/#t-pineapple-gelatin)） | 公開 |
 | peanut-underground | ピーナッツは花が咲いたあとどうやって土の中へ行くの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/peanut-underground.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/peanut/#t-peanut-underground)） | 完成（4K 3分24秒） |
-| ladybug-wings | テントウムシの大きな羽はどこにしまってあるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/ladybug-wings.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/ladybug/#t-ladybug-wings)） | 公開 |
+| ladybug-wings | テントウムシの大きな羽はどこにしまってあるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/ladybug-wings.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/ladybug/#t-ladybug-wings)） | 完成 |
 | turtle-shell | カメは甲羅を脱げるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/turtle-shell.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/turtle/#t-turtle-shell)） | 公開 |
 | duckling-waves | カモの赤ちゃんは一列で泳ぐと楽になるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/duckling-waves.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/duck/#t-duckling-waves)） | 公開 |
 | moon-jelly-growth | クラゲの赤ちゃんは最初から傘の形なの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/moon-jelly-growth.md)・[Web](https://nozomitaguchi.github.io/everyday-trivia/i/jellyfish/#t-moon-jelly-growth)） | 完成（4K 3分22秒） |
@@ -205,7 +205,7 @@
 | crow-faces | カラスは、人の顔をおぼえているってほんと？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/bird-crow-faces.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/crow-faces.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 公開 |
 | earthworm-rain | 雨の日、どうしてミミズが道に出てくるの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/earthworm-rain.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/earthworm-rain.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 公開 |
 | dragonfly-eyes | トンボの目は、どうしてあんなに大きいの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/dragonfly-eyes.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/dragonfly-eyes.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 公開 |
-| dog-colors | 犬には、どんな色が見えているの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/dog-basics.md)。既存記事の「目：白黒ではなく、2種類の錐体で色を見る」の節を使う。2026-12-21 元記事を作成（動画用メモ ideas/notes/dog-colors.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 公開 |
+| dog-colors | 犬には、どんな色が見えているの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/dog-basics.md)。既存記事の「目：白黒ではなく、2種類の錐体で色を見る」の節を使う。2026-12-21 元記事を作成（動画用メモ ideas/notes/dog-colors.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 完成 |
 | rain-smell | 雨がふりはじめると、どうして「雨のにおい」がするの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/rain-smell.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/rain-smell.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 公開 |
 | cold-glass-drops | 冷たいジュースのコップのまわりに、どうして水がつくの？（[元記事](https://github.com/nozomitaguchi/everyday-trivia/blob/main/trivia/steam-cold-glass.md)。2026-12-21 元記事を作成（動画用メモ ideas/notes/cold-glass-drops.md）。2026-12-21 ユーザーがテーマ候補 第4弾から採用） | 公開 |
 
