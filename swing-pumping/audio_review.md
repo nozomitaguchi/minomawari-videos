@@ -1,3 +1,3 @@
-# swing-pumping ナレーションの耳レビュー
+# swing-pumping ナレーションの耳レビュー（gemini-3.8-flash）
 
-未レビュー（Gemini の耳レビュー待ち。切れ目はクラウドの音声認識で確認ずみ）。
+34行のうち、問題 0行。 OK
