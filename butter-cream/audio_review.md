@@ -1,3 +1,3 @@
-# butter-cream ナレーションの耳レビュー（クラウドの音声認識 SenseVoice）
+# butter-cream ナレーションの耳レビュー（gemini-3.8-flash）
 
 34行のうち、問題 0行。 OK
