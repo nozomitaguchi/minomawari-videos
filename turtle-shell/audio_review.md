@@ -1,3 +1,3 @@
-# turtle-shell ナレーションの耳レビュー（クラウドの音声認識 SenseVoice）
+# turtle-shell ナレーションの耳レビュー（gemini-3.6-flash）
 
 33行のうち、問題 0行。 OK

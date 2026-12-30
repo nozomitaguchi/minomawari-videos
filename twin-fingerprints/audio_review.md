@@ -1,3 +1,3 @@
-# twin-fingerprints ナレーションの耳レビュー（クラウドの音声認識 SenseVoice）
+# twin-fingerprints ナレーションの耳レビュー（gemini-3.6-flash）
 
 31行のうち、問題 0行。 OK
