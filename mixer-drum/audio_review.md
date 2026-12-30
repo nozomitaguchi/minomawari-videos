@@ -1,3 +1,3 @@
-# mixer-drum ナレーションの耳レビュー（クラウドの音声認識 SenseVoice）
+# mixer-drum ナレーションの耳レビュー（gemini-3.6-flash）
 
 32行のうち、問題 0行。 OK
